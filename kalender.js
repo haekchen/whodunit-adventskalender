@@ -1,0 +1,330 @@
+/* ════════════════════════════════════════════════════════════════
+   GEMEINSAME KALENDER-LOGIK (für beide Versionen)
+   Datumssperre, geöffnete Türchen, Szenen-Dialog, Tag-24-Formular.
+   Hier musst du normalerweise nichts ändern.
+   ════════════════════════════════════════════════════════════════ */
+(function () {
+  "use strict";
+  const cfg = window.KALENDER;
+  const SPEICHER = {
+    geoeffnet: "adventskalender-" + cfg.jahr + "-geoeffnet",
+    theorie: "adventskalender-" + cfg.jahr + "-theorie",
+    teaser: "adventskalender-" + cfg.jahr + "-teaser",
+    simulation: "adventskalender-" + cfg.jahr + "-simulation",
+    papier: "adventskalender-" + cfg.jahr + "-papier",
+  };
+
+  /* ── Speicher (robust, falls der Browser ihn blockiert) ── */
+  function lies(key, fallback, store) {
+    try {
+      const v = (store || localStorage).getItem(key);
+      return v == null ? fallback : JSON.parse(v);
+    } catch (e) { return fallback; }
+  }
+  function schreib(key, wert, store) {
+    try { (store || localStorage).setItem(key, JSON.stringify(wert)); } catch (e) {}
+  }
+
+  /* ── Datum in deutscher Zeit ── */
+  function echtesHeute() {
+    const teile = new Intl.DateTimeFormat("de-DE", {
+      timeZone: "Europe/Berlin", year: "numeric", month: "numeric", day: "numeric",
+    }).formatToParts(new Date());
+    const get = (t) => Number(teile.find((p) => p.type === t).value);
+    return { jahr: get("year"), monat: get("month"), tag: get("day") };
+  }
+
+  // Simulation nur im Vorschau-Modus: "alle", "vorher" oder 1–24
+  function simulation() {
+    return cfg.vorschau ? lies(SPEICHER.simulation, "alle", sessionStorage) : null;
+  }
+
+  // Bleibt das Papier geöffneter Türchen stehen? Im Vorschau-Modus gilt die Wahl aus der Leiste.
+  function papierBleibt() {
+    const v = cfg.vorschau ? lies(SPEICHER.papier, null, sessionStorage) : null;
+    if (v === "bleibt") return true;
+    if (v === "kurz") return false;
+    return cfg.papierBleibt !== false;
+  }
+
+  function heute() {
+    const sim = simulation();
+    if (sim === "alle") return { jahr: cfg.jahr, monat: 12, tag: 31 };
+    if (sim === "vorher") return { jahr: cfg.jahr, monat: 11, tag: 30 };
+    if (typeof sim === "number") return { jahr: cfg.jahr, monat: 12, tag: sim };
+    return echtesHeute();
+  }
+
+  function freigeschaltet(n) {
+    const h = heute();
+    if (h.jahr > cfg.jahr) return true;
+    if (h.jahr < cfg.jahr) return false;
+    return h.monat === 12 && h.tag >= n;
+  }
+
+  function tageBis(n) {
+    const h = heute();
+    const a = Date.UTC(h.jahr, h.monat - 1, h.tag);
+    const b = Date.UTC(cfg.jahr, 11, n);
+    return Math.round((b - a) / 86400000);
+  }
+
+  function geoeffneteListe() { return lies(SPEICHER.geoeffnet, []); }
+  function geoeffnet(n) { return geoeffneteListe().includes(n) && freigeschaltet(n); }
+  function merkeGeoeffnet(n) {
+    const l = geoeffneteListe();
+    if (!l.includes(n)) { l.push(n); schreib(SPEICHER.geoeffnet, l); }
+  }
+
+  function gesperrtText(n) {
+    const t = tageBis(n);
+    const wann = n + ". Dezember";
+    if (t === 1) return "Dieses Türchen öffnet sich morgen, am " + wann + ".";
+    return "Dieses Türchen öffnet sich am " + wann + ". Noch " + t + " Tage.";
+  }
+
+  // Schiffsposition: von Ushuaia (Tag 0) bis Deception Island (Tag 24)
+  function position(tag) {
+    const t = Math.max(0, Math.min(24, tag)) / 24;
+    const lat = -54.8 + (-62.97 + 54.8) * t;
+    const lon = -68.3 + (-60.65 + 68.3) * t - Math.sin(t * Math.PI) * 2.2;
+    const grad = (w, pos, neg) => {
+      const a = Math.abs(w), g = Math.floor(a), m = Math.round((a - g) * 60);
+      return g + "°" + String(m).padStart(2, "0") + "′ " + (w < 0 ? neg : pos);
+    };
+    return grad(lat, "N", "S") + " · " + grad(lon, "O", "W");
+  }
+
+  function melde() { window.dispatchEvent(new CustomEvent("kalender:aenderung")); }
+
+  // Um Mitternacht automatisch neu prüfen
+  let letzterTag = JSON.stringify(echtesHeute());
+  setInterval(() => {
+    const jetzt = JSON.stringify(echtesHeute());
+    if (jetzt !== letzterTag) { letzterTag = jetzt; melde(); }
+  }, 60000);
+
+  /* ── Hilfen ── */
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  function absaetze(text) {
+    return String(text).trim().split(/\n\s*\n/).map((p) => "<p>" + esc(p.trim()).replace(/\n/g, "<br>") + "</p>").join("");
+  }
+  async function sha256(text) {
+    const daten = new TextEncoder().encode(text);
+    const hash = await crypto.subtle.digest("SHA-256", daten);
+    return Array.from(new Uint8Array(hash)).map((b) => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  function platzhalterTeaser() {
+    const svg =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">' +
+      '<rect width="600" height="400" fill="#1d2b3a"/>' +
+      '<g transform="translate(300 215)">' +
+      '<rect x="-110" y="-60" width="220" height="150" rx="6" fill="#b8323c"/>' +
+      '<rect x="-125" y="-95" width="250" height="45" rx="6" fill="#d1414b"/>' +
+      '<rect x="-14" y="-95" width="28" height="185" fill="#f1d38a"/>' +
+      '<path d="M0 -95 C -60 -170 -110 -110 0 -95 C 110 -110 60 -170 0 -95Z" fill="none" stroke="#f1d38a" stroke-width="14"/>' +
+      "</g>" +
+      '<text x="300" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#cfe0ee">Hier erscheint dein Teaserbild</text>' +
+      "</svg>";
+    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+  }
+
+  /* ── Tag 24: Formular & Codewort ── */
+  function tag24Html() {
+    return (
+      '<section class="raetsel" aria-labelledby="raetsel-titel">' +
+      '<h3 id="raetsel-titel">Deine Theorie</h3>' +
+      '<p class="raetsel-intro">Wer ist der Mörder, und wie wurde die Tat begangen? Schreib deine Vermutung auf und schick sie dem Kapitän.</p>' +
+      '<form id="theorie-form" class="raetsel-form" novalidate>' +
+      '<label for="theorie-wer">Wer war es?</label>' +
+      '<input id="theorie-wer" name="wer" type="text" autocomplete="off" required>' +
+      '<label for="theorie-wie">Wie wurde die Tat begangen?</label>' +
+      '<textarea id="theorie-wie" name="wie" rows="5" required></textarea>' +
+      '<p class="raetsel-fehler" id="theorie-fehler" hidden></p>' +
+      '<button type="submit" class="knopf">Theorie abschicken</button>' +
+      "</form>" +
+      '<div class="raetsel-eingang" id="theorie-eingang" hidden>' +
+      '<p class="raetsel-bestaetigung">Deine Theorie ist beim Kapitän eingegangen.</p>' +
+      '<blockquote class="raetsel-zitat" id="theorie-zitat"></blockquote>' +
+      '<form id="codewort-form" class="raetsel-form" novalidate>' +
+      '<label for="codewort">Hast du ein Codewort bekommen?</label>' +
+      '<div class="raetsel-zeile"><input id="codewort" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">' +
+      '<button type="submit" class="knopf">Einlösen</button></div>' +
+      '<p class="raetsel-fehler" id="codewort-fehler" hidden></p>' +
+      "</form>" +
+      "</div>" +
+      '<figure class="raetsel-teaser" id="teaser" hidden>' +
+      '<img id="teaser-bild" alt="Ein erster Blick auf dein Weihnachtsgeschenk">' +
+      "<figcaption>Ein erster Blick auf dein Weihnachtsgeschenk.</figcaption>" +
+      "</figure>" +
+      "</section>"
+    );
+  }
+
+  function tag24Verdrahten(root) {
+    const form = root.querySelector("#theorie-form");
+    const eingang = root.querySelector("#theorie-eingang");
+    const zitat = root.querySelector("#theorie-zitat");
+    const fehler = root.querySelector("#theorie-fehler");
+    const cform = root.querySelector("#codewort-form");
+    const cfehler = root.querySelector("#codewort-fehler");
+    const teaser = root.querySelector("#teaser");
+
+    function zeigeEingang(t) {
+      form.hidden = true;
+      eingang.hidden = false;
+      zitat.innerHTML = "<p><strong>" + esc(t.wer) + "</strong></p>" + absaetze(t.wie);
+    }
+    function zeigeTeaser() {
+      root.querySelector("#teaser-bild").src = cfg.tag24.teaserBild || platzhalterTeaser();
+      teaser.hidden = false;
+      cform.hidden = true;
+    }
+
+    const gespeichert = lies(SPEICHER.theorie, null);
+    if (gespeichert) zeigeEingang(gespeichert);
+    if (lies(SPEICHER.teaser, false)) zeigeTeaser();
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const wer = form.wer.value.trim();
+      const wie = form.wie.value.trim();
+      if (!wer || !wie) {
+        fehler.textContent = "Bitte füll beide Felder aus.";
+        fehler.hidden = false;
+        return;
+      }
+      fehler.hidden = true;
+      const theorie = { wer, wie, zeit: new Date().toISOString() };
+      if (cfg.tag24.formularAdresse) {
+        const knopf = form.querySelector("button");
+        knopf.disabled = true;
+        knopf.textContent = "Wird gesendet …";
+        try {
+          const r = await fetch(cfg.tag24.formularAdresse, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({ Mörder: wer, Tathergang: wie }),
+          });
+          if (!r.ok) throw new Error(r.status);
+        } catch (err) {
+          knopf.disabled = false;
+          knopf.textContent = "Theorie abschicken";
+          fehler.textContent = "Die Theorie konnte nicht gesendet werden. Prüf deine Internetverbindung und versuch es noch einmal.";
+          fehler.hidden = false;
+          return;
+        }
+      }
+      schreib(SPEICHER.theorie, theorie);
+      zeigeEingang(theorie);
+    });
+
+    cform.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const wort = root.querySelector("#codewort").value.trim().toLowerCase();
+      if (!wort) return;
+      let ok = false;
+      try { ok = (await sha256(wort)) === cfg.tag24.codewortHash; } catch (err) {}
+      if (ok) {
+        cfehler.hidden = true;
+        schreib(SPEICHER.teaser, true);
+        zeigeTeaser();
+      } else {
+        cfehler.textContent = "Dieses Codewort stimmt nicht.";
+        cfehler.hidden = false;
+      }
+    });
+  }
+
+  /* ── Szenen-Dialog ── */
+  let dialog = null;
+  function zeigeSzene(n, optionen) {
+    optionen = optionen || {};
+    const s = cfg.szenen[n - 1] || { titel: "", text: "" };
+    if (!dialog) {
+      dialog = document.createElement("dialog");
+      dialog.className = "szene-dialog";
+      dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+      dialog.addEventListener("close", () => { if (optionen.beimSchliessen) optionen.beimSchliessen(); });
+      document.body.appendChild(dialog);
+    }
+    const kopf = optionen.kopfzeile ? optionen.kopfzeile(n) : "Szene " + n + " · " + n + ". Dezember";
+    dialog.innerHTML =
+      '<article class="szene">' +
+      '<button type="button" class="szene-zu" aria-label="Schließen">×</button>' +
+      '<div class="szene-blatt">' +
+      "<header>" +
+      '<p class="szene-kopf">' + esc(kopf) + "</p>" +
+      "<h2>" + esc(s.titel) + "</h2>" +
+      "</header>" +
+      '<div class="szene-text">' + absaetze(s.text) + "</div>" +
+      (n === 24 ? tag24Html() : "") +
+      "</div></article>";
+    dialog.querySelector(".szene-zu").addEventListener("click", () => dialog.close());
+    if (n === 24) tag24Verdrahten(dialog);
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
+    dialog.querySelector(".szene").scrollTop = 0;
+  }
+
+  /* ── Hinweis-Toast ── */
+  let toast = null, toastTimer = null;
+  function hinweis(text) {
+    if (!toast) {
+      toast = document.createElement("div");
+      toast.className = "kalender-hinweis";
+      toast.setAttribute("role", "status");
+      document.body.appendChild(toast);
+    }
+    toast.textContent = text;
+    toast.classList.add("sichtbar");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("sichtbar"), 3200);
+  }
+
+  /* ── Vorschau-Leiste (nur wenn vorschau: true) ── */
+  // optionen.papier: zusätzlich den Schalter "Papier: bleibt / nur beim Öffnen" zeigen
+  function vorschauLeiste(optionen) {
+    if (!cfg.vorschau) return;
+    optionen = optionen || {};
+    const leiste = document.createElement("div");
+    leiste.className = "vorschau-leiste";
+    let opts = '<option value="alle">Alle Türchen frei</option><option value="vorher">30. November (vor dem Start)</option>';
+    for (let i = 1; i <= 24; i++) opts += '<option value="' + i + '">' + i + ". Dezember</option>";
+    leiste.innerHTML =
+      '<span>Vorschau</span><label for="vorschau-datum">Datum simulieren</label>' +
+      '<select id="vorschau-datum" aria-label="Datum simulieren">' + opts + "</select>" +
+      (optionen.papier
+        ? '<label class="vorschau-papier" for="vorschau-papier">Papier</label>' +
+          '<select id="vorschau-papier" aria-label="Papier"><option value="bleibt">bleibt</option>' +
+          '<option value="kurz">nur beim Öffnen</option></select>'
+        : "") +
+      '<button type="button" id="vorschau-reset">Zurücksetzen</button>';
+    document.body.appendChild(leiste);
+    const psel = leiste.querySelector("#vorschau-papier");
+    if (psel) {
+      psel.value = papierBleibt() ? "bleibt" : "kurz";
+      psel.addEventListener("change", () => { schreib(SPEICHER.papier, psel.value, sessionStorage); melde(); });
+    }
+    const sel = leiste.querySelector("#vorschau-datum");
+    sel.value = String(simulation());
+    sel.addEventListener("change", () => {
+      const v = sel.value;
+      schreib(SPEICHER.simulation, v === "alle" || v === "vorher" ? v : Number(v), sessionStorage);
+      melde();
+    });
+    leiste.querySelector("#vorschau-reset").addEventListener("click", () => {
+      schreib(SPEICHER.geoeffnet, []);
+      try { localStorage.removeItem(SPEICHER.theorie); localStorage.removeItem(SPEICHER.teaser); } catch (e) {}
+      melde();
+    });
+  }
+
+  window.Kalender = {
+    cfg, heute, freigeschaltet, tageBis, geoeffnet, merkeGeoeffnet,
+    gesperrtText, papierBleibt, zeigeSzene, hinweis, vorschauLeiste, esc, position,
+  };
+})();

@@ -1,0 +1,1433 @@
+<!doctype html>
+<html lang="de">
+<head>
+<!-- Automatisch erzeugt aus quelle/eismeer.html mit werkzeuge/build.py. Nicht von Hand bearbeiten. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1823">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1823'/%3E%3Cg stroke='%23e4eff5' stroke-width='4' stroke-linecap='round' fill='none'%3E%3Cpath d='M32 10v44M13 21l38 22M13 43l38-22'/%3E%3Cpath d='M25 13l7 6 7-6M25 51l7-6 7 6M12 29l9-2-3-8M52 35l-9 2 3 8M12 35l9 2-3 8M52 29l-9-2 3-8'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='4' fill='%23f3b862'/%3E%3C/svg%3E">
+<title>Albatros im Eismeer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Spectral:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* Basis wie in der Artifact-Vorschau (siehe werkzeuge/build.py) */
+  :root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  body { margin: 0; }
+</style>
+<style>
+  /* Layout: Vollbild-3D-Szene, darüber durchsichtige, aus dem Bild geschnittene Klappen wie bei
+     einem gedruckten Adventskalender: eckige Türchen in verschiedenen Größen und einige Doppeltüren,
+     frei verteilt auf einem feinen Raster (quer 24×12, hoch 14×26). Texte erscheinen als Logbuch. */
+  :root {
+    --nacht: #0b1823;
+    --see: #12324a;
+    --eis: #e4eff5;
+    --eis-gedaempft: #a9c2d2;
+    --glas: rgba(196, 222, 238, 0.13);
+    --glas-rand: rgba(220, 238, 248, 0.38);
+    --laterne: #f3b862;
+    --blut: #c2444b;
+    --papier: #f4ead0;
+    --papier-tief: #e4d3a6;
+    --tinte: #3a2716;
+    --tinte-hell: #6e5638;
+    --rotbraun: #8a3a22;
+    --leder: #5e3b22;
+    --leder-dunkel: #3a2313;
+    --f-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+    --f-text: "Spectral", Georgia, "Times New Roman", serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+    color-scheme: dark;
+  }
+  html, body { height: 100%; }
+  [hidden] { display: none !important; }
+  body {
+    background: var(--nacht);
+    color: var(--eis);
+    font-family: var(--f-text);
+    overflow: hidden;
+  }
+  #welt {
+    position: fixed; inset: 0; width: 100%; height: 100%; display: block;
+    background: linear-gradient(180deg, #1d3550 0%, #3e5670 52%, #0f2a3d 53%, #0b1823 100%);
+  }
+
+  .buehne {
+    position: relative; z-index: 1;
+    height: 100%; box-sizing: border-box;
+    display: flex; flex-direction: column; gap: clamp(10px, 2vh, 22px);
+    padding-block: clamp(12px, 3vh, 28px);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  body.mit-vorschau .buehne { padding-bottom: calc(clamp(12px, 3vh, 28px) + 52px); }
+
+  .kopf {
+    display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 6px 24px;
+    width: 100%; max-width: 1600px; margin-inline: auto;
+    text-shadow: 0 0 3px rgba(5, 14, 22, 0.55), 0 1px 12px rgba(5, 14, 22, 0.7);
+  }
+  .kopf h1 {
+    margin: 0; font-family: var(--f-display); font-weight: 600; font-style: italic;
+    font-size: clamp(1.7rem, 4.2vw, 2.9rem); line-height: 1; letter-spacing: 0.01em;
+  }
+  .kopf .unterzeile {
+    margin: 6px 0 0; font-family: var(--f-mono); font-size: 0.72rem;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--eis-gedaempft);
+  }
+  .position {
+    margin: 0; font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
+    color: var(--eis-gedaempft); font-variant-numeric: tabular-nums; text-align: right;
+  }
+  .position strong { color: var(--laterne); font-weight: 500; }
+
+  .raster {
+    flex: 1; min-height: 0;
+    width: 100%; max-width: 1600px; margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(24, minmax(0, 1fr));
+    grid-template-rows: repeat(12, minmax(0, 1fr));
+    gap: clamp(4px, 0.7vw, 10px);
+  }
+  @media (max-aspect-ratio: 1/1) {
+    .raster { grid-template-columns: repeat(14, minmax(0, 1fr)); grid-template-rows: repeat(26, minmax(0, 1fr)); gap: 4px; }
+  }
+
+  /* ── Türchen: aus dem Bild geschnittene Klappen ── */
+  .tuer {
+    grid-column: var(--qc) / span var(--qw); grid-row: var(--qr) / span var(--qh);
+    container-type: size;
+    display: grid; place-items: center;
+    border: 0; padding: 0; margin: 0; background: none; color: inherit; font: inherit;
+    cursor: pointer; min-width: 0; min-height: 0;
+  }
+  @media (max-aspect-ratio: 1/1) {
+    .tuer { grid-column: var(--pc) / span var(--pw); grid-row: var(--pr) / span var(--ph); }
+  }
+  /* Geschlossene Türchen verdecken nichts: nur eine feine Umrisslinie und eine umrissene Zahl.
+     Kein Füllton, kein Glas, kein Schatten, kein Leuchten. */
+  .tuer { --rand: rgba(255, 250, 235, 0.85); --rand-breite: 1px; }
+  .tuer.gesperrt { --rand: rgba(255, 250, 235, 0.7); }
+  .tuer:not(.gesperrt):not(.offen):hover { --rand: #fff; }
+  .tuer.heute { --rand: var(--laterne); }
+  .tuer.offen { --rand: rgba(255, 250, 235, 0.5); }
+  .tuer:focus-visible { outline: none; --rand: #fff; --rand-breite: 2px; }
+
+  /* Klassische, scharfkantige Rechtecke wie auf einem gedruckten Kalender */
+  /* Perspektive wächst mit der Tür, damit große Flügel (Tür 24) beim Aufklappen nicht riesig werden */
+  .form { position: relative; width: 100%; height: 100%; perspective: max(900px, 400cqmax); }
+  /* Offen ruht die Klappe fast hochkant; mit schwacher Perspektive bleibt davon nur ein schmaler
+     Papierstreifen neben der Tür, der weder Szene noch Nachbartürchen verdeckt. */
+  .tuer.offen .form { perspective: max(4000px, 2000cqmax); }
+
+  /* Die Öffnung hinter der Klappe hat die Farbe der Logbuchseiten.
+     Solange die Tür zu ist, wird sie gar nicht gemalt (auch nicht in Safari). */
+  .loch {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 50% 40%, var(--papier) 0%, var(--papier) 55%, var(--papier-tief) 100%);
+    box-shadow: inset 0 3px 12px rgba(58, 39, 22, 0.5), inset 0 0 0 1px rgba(58, 39, 22, 0.35);
+    display: grid; place-items: center;
+    visibility: hidden; opacity: 0;
+    transition: opacity 0.25s, visibility 0s linear 0.25s;
+  }
+  .loch-nr {
+    font-family: var(--f-display); font-style: italic; font-weight: 600;
+    font-size: clamp(1.05rem, 32cqmin, 3.4rem); line-height: 1; color: var(--tinte); opacity: 0.55;
+  }
+  .tuer--gross .loch-nr { font-size: clamp(1.8rem, 40cqmin, 5rem); }
+  .tuer.offen .loch { visibility: visible; opacity: 1; transition: opacity 0.25s, visibility 0s; }
+
+  /* Einfache Tür: ein Flügel, Scharnier links. Doppeltür: zwei Flügel, die sich in der Mitte
+     treffen und wie Fensterläden nach außen aufklappen (--s = Drehrichtung). */
+  .fluegel {
+    --s: -1;
+    position: absolute; inset: 0;
+    transform-origin: left center; transform-style: preserve-3d;
+    transition: transform 1s cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+  .fluegel-links { right: 50%; }
+  .fluegel-rechts { left: 50%; --s: 1; transform-origin: right center; }
+  .fluegel-vorne, .fluegel-hinten {
+    position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  }
+  /* Vorderseite: völlig durchsichtig, nur die Umrisslinie. Beim Öffnen trägt sie das
+     ausgeschnittene Stück der Szene (.abbild) und wird unsichtbar, sobald sie sich über 90° gedreht hat. */
+  .fluegel-vorne {
+    box-sizing: border-box; overflow: hidden; background: none; box-shadow: none;
+    border: var(--rand-breite) solid var(--rand);
+    display: grid; place-items: center;
+    transition: border-color 0.3s, visibility 0s linear 0.08s;
+  }
+  /* Doppeltür: die Mittellinie ist nur eine Linie (die des rechten Flügels), so fein wie der Umriss. */
+  .fluegel-links .fluegel-vorne { border-right-width: 0; }
+  .fluegel-vorne .abbild { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  /* Rückseite (Papier): erst sichtbar, wenn die Klappe weiter als 90° aufgedreht ist
+     (bei dieser Kurve nach ≈0,31 s), damit sie nie durch eine geschlossene Tür scheint. */
+  .fluegel-hinten {
+    transform: rotateY(180deg);
+    background: linear-gradient(90deg, var(--papier-tief), var(--papier) 70%);
+  }
+  .fluegel-rechts .fluegel-hinten { background: linear-gradient(270deg, var(--papier-tief), var(--papier) 70%); }
+  .fluegel-hinten {
+    box-shadow: inset 0 0 0 1px rgba(58, 39, 22, 0.35);
+    visibility: hidden;
+    transition: visibility 0s linear 0.08s;
+  }
+  .tuer.offen .fluegel-hinten { visibility: visible; transition-delay: 0.31s; }
+  .tuer.offen .fluegel-vorne { visibility: hidden; transition: border-color 0.3s, visibility 0s linear 0.31s; }
+  .tuer:not(.offen) .fluegel-vorne .abbild { display: none; }
+
+  /* Variante "Papier nur beim Öffnen" (papierBleibt: false): Nach dem Schließen der Szene
+     verblassen Papierloch, Papierstreifen und Szenenstück. Zurück bleibt nur eine Spur, die
+     nichts verdeckt: eine gestrichelte Haarlinie und die blasse, umrissene Zahl.
+     Wie .loch wird die Spur erst gemalt, wenn die Tür offen und verblasst ist. */
+  .tuer.offen.verblasst .loch,
+  .tuer.offen.verblasst .fluegel-hinten {
+    visibility: hidden; opacity: 0;
+    transition: opacity 0.9s ease, visibility 0s linear 0.9s;
+  }
+  .tuer.offen.verblasst .fluegel-vorne .abbild { opacity: 0; transition: opacity 0.9s ease; }
+  .spur {
+    position: absolute; inset: 0; box-sizing: border-box; pointer-events: none;
+    border: var(--rand-breite) dashed var(--rand);
+    display: grid; place-items: center;
+    visibility: hidden; opacity: 0;
+    transition: opacity 0.9s ease, visibility 0s linear 0.9s;
+  }
+  .tuer.offen.verblasst .spur { visibility: visible; opacity: 1; transition: opacity 0.9s ease, visibility 0s; }
+  .tuer.offen.verblasst { --rand: rgba(255, 250, 235, 0.42); }
+  .tuer.offen.verblasst:focus-visible { --rand: #fff; --rand-breite: 2px; }
+
+  .zahl {
+    position: relative;
+    font-family: var(--f-display); font-weight: 600; font-style: italic;
+    font-size: clamp(1.05rem, 32cqmin, 3.4rem); line-height: 1;
+    color: var(--rand); opacity: 0.45; text-shadow: none;
+    transition: color 0.3s;
+  }
+  @supports ((-webkit-text-stroke: 1px #fff) or (text-stroke: 1px #fff)) {
+    .zahl {
+      color: transparent; opacity: 1;
+      -webkit-text-fill-color: transparent;
+      -webkit-text-stroke: 1px var(--rand);
+      transition: -webkit-text-stroke-color 0.3s;
+    }
+  }
+  .tuer--gross .zahl { font-size: clamp(1.8rem, 40cqmin, 5rem); }
+  /* Doppeltür: die Zahl steht über der Mittellinie; jeder Flügel trägt seine Hälfte. */
+  .fluegel-links .zahl, .fluegel-rechts .zahl {
+    position: absolute; top: 0; bottom: 0; width: 200%;
+    display: grid; place-items: center;
+  }
+  .fluegel-links .zahl { left: 0; }
+  .fluegel-rechts .zahl { right: 0; }
+
+  .tuer.heute .fluegel-vorne { animation: gluehen 2.8s ease-in-out infinite; }
+  /* Ohne Klick (z. B. nach dem Neuladen) dreht die Klappe direkt in die Ruhelage;
+     diese Kurve überschreitet 90° ebenfalls nach ≈0,31 s. */
+  .tuer.offen .fluegel {
+    transform: rotateY(calc(var(--s) * 96deg));
+    transition: transform 0.85s cubic-bezier(0.2, 1, 0.2, 1);
+  }
+  /* Beim Öffnen per Klick: weit aufschwingen (kräftige Perspektive), dann schmal zurückpendeln.
+     Die 90°-Marke wird nach ≈0,30 s überschritten und danach nie wieder unterschritten. */
+  .tuer.offen.klappt .fluegel { transition: none; animation: aufklappen 1.2s both; }
+  .tuer.offen.klappt .form { animation: perspektive-ruhe 1.2s both; }
+  @keyframes aufklappen {
+    0%   { transform: rotateY(0deg); animation-timing-function: cubic-bezier(0.55, 0.3, 0.5, 1); }
+    42%  { transform: rotateY(calc(var(--s) * 122deg)); animation-timing-function: ease-in-out; }
+    72%  { transform: rotateY(calc(var(--s) * 93deg)); animation-timing-function: ease-in-out; }
+    100% { transform: rotateY(calc(var(--s) * 96deg)); }
+  }
+  @keyframes perspektive-ruhe {
+    0%, 40% { perspective: max(900px, 400cqmax); }
+    100%    { perspective: max(4000px, 2000cqmax); }
+  }
+  /* Aufgeklappte Flügel ragen über Nachbartürchen; sie dürfen deren Klicks nicht abfangen. */
+  .tuer.offen .fluegel { pointer-events: none; }
+  .tuer.wackeln .fluegel { animation: wackeln 0.45s; }
+
+  /* Heute: nur die Linie pulsiert leicht in Laternenfarbe – keine Leuchtfläche. */
+  @keyframes gluehen { 50% { border-color: rgba(243, 184, 98, 0.55); } }
+  @keyframes wackeln {
+    20% { transform: rotateY(calc(var(--s) * 7deg)); } 45% { transform: rotateY(calc(var(--s) * -3deg)); }
+    70% { transform: rotateY(calc(var(--s) * 3deg)); } 100% { transform: rotateY(0); }
+  }
+
+  /* ── Szenen-Dialog: aufgeschlagenes Logbuch ── */
+  .szene-dialog {
+    padding: 0; border: 0; background: transparent; color: var(--tinte);
+    width: min(1060px, calc(100% - 24px)); max-height: calc(100% - 32px);
+    overflow-y: auto; overscroll-behavior: contain;
+  }
+  .szene-dialog::backdrop { background: rgba(5, 14, 22, 0.6); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+  .szene-dialog[open] .szene { animation: aufschlagen 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .szene {
+    position: relative;
+    padding: clamp(10px, 1.8vw, 20px);
+    border-radius: 12px;
+    background:
+      radial-gradient(ellipse at 30% 20%, rgba(255, 210, 160, 0.12), transparent 60%),
+      radial-gradient(ellipse at 80% 90%, rgba(0, 0, 0, 0.25), transparent 55%),
+      linear-gradient(160deg, var(--leder) 0%, var(--leder-dunkel) 100%);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(0, 0, 0, 0.4), inset 0 2px 0 rgba(255, 220, 170, 0.15);
+  }
+  .szene::before {
+    content: ""; position: absolute; inset: 5px; border-radius: 9px; pointer-events: none;
+    border: 1.5px dashed rgba(226, 186, 128, 0.45);
+  }
+  .szene-blatt {
+    position: relative;
+    padding: clamp(26px, 4vw, 54px) clamp(22px, 4.4vw, 60px) clamp(26px, 3.6vw, 46px);
+    border-radius: 3px;
+    background:
+      radial-gradient(circle at 12% 88%, rgba(170, 130, 60, 0.1), transparent 18%),
+      radial-gradient(circle at 92% 8%, rgba(170, 130, 60, 0.08), transparent 15%),
+      linear-gradient(90deg, var(--papier-tief) 0%, var(--papier) 6%, var(--papier) 46%, #d8c697 49.3%, #a08756 50%, #d8c697 50.7%, var(--papier) 54%, var(--papier) 94%, var(--papier-tief) 100%);
+    box-shadow: 0 1px 0 #d6c595, 0 2px 0 #c3ae7c, 0 3px 0 #e2d3a6, 0 4px 0 #bda873, 0 6px 10px rgba(0, 0, 0, 0.35);
+    columns: 2; column-gap: clamp(56px, 8vw, 112px);
+  }
+  .szene header { display: grid; gap: 8px; margin-bottom: 18px; padding-right: 30px; break-inside: avoid; }
+  .szene-kopf {
+    margin: 0; font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--rotbraun);
+  }
+  .szene h2 {
+    margin: 0; font-family: var(--f-display); font-weight: 600; font-style: italic;
+    font-size: clamp(1.8rem, 4.2vw, 2.6rem); line-height: 1.05; text-wrap: balance; color: var(--tinte);
+  }
+  .szene-text { font-size: 1.04rem; line-height: 1.7; }
+  .szene-text p { margin: 0 0 1em; }
+  .szene-text p:first-child::first-letter {
+    font-family: var(--f-display); font-weight: 600; float: left;
+    font-size: 3.4em; line-height: 0.85; padding: 0.06em 0.08em 0 0; color: var(--rotbraun);
+  }
+  /* Schließen-Knopf: klebt beim Scrollen oben rechts im Dialog, nimmt keinen Platz ein */
+  .szene-zu {
+    --zu-abstand: clamp(18px, 2.6vw, 30px);
+    position: sticky; z-index: 3; top: 10px;
+    display: grid; place-items: center;
+    width: 36px; height: 36px; padding: 0;
+    margin: var(--zu-abstand) var(--zu-abstand) calc(-36px - var(--zu-abstand)) auto;
+    border: 1.5px solid rgba(58, 39, 22, 0.7); border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fffbea, var(--papier) 70%);
+    box-shadow: 0 1px 0 rgba(255, 250, 230, 0.6) inset, 0 2px 6px rgba(30, 18, 8, 0.45), 0 0 0 3px rgba(242, 232, 200, 0.55);
+    color: var(--tinte); font-family: var(--f-display); font-size: 1.45rem; line-height: 1; cursor: pointer;
+  }
+  .szene-zu:hover, .szene-zu:focus-visible { background: var(--papier-tief); outline: none; box-shadow: 0 2px 6px rgba(30, 18, 8, 0.45), 0 0 0 3px rgba(122, 51, 32, 0.55); }
+  @keyframes aufschlagen { from { opacity: 0; transform: translateY(20px) scale(0.97); } }
+  @media (max-width: 760px) {
+    .szene-blatt {
+      columns: 1;
+      background: linear-gradient(90deg, #b9a26f 0%, var(--papier-tief) 3%, var(--papier) 12%, var(--papier) 100%);
+    }
+  }
+
+  /* ── Tag 24 ── */
+  .raetsel { break-inside: avoid; margin-top: 18px; padding-top: 22px; border-top: 1px solid rgba(58, 39, 22, 0.4); display: grid; gap: 14px; }
+  .raetsel h3 { margin: 0; font-family: var(--f-display); font-style: italic; font-weight: 600; font-size: 1.8rem; color: var(--rotbraun); }
+  .raetsel-intro { margin: 0; line-height: 1.6; }
+  .raetsel-form { display: grid; gap: 8px; max-width: 640px; }
+  .raetsel-form label { font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tinte-hell); margin-top: 6px; }
+  .raetsel-form input, .raetsel-form textarea {
+    width: 100%; box-sizing: border-box; padding: 10px 12px;
+    font: inherit; font-size: 1rem; color: var(--tinte);
+    background: rgba(255, 252, 240, 0.7); border: 1px solid rgba(58, 39, 22, 0.45); border-radius: 2px;
+    resize: vertical;
+  }
+  .raetsel-form input:focus, .raetsel-form textarea:focus { outline: 2px solid var(--rotbraun); outline-offset: 1px; }
+  .raetsel-zeile { display: flex; gap: 8px; }
+  .raetsel-zeile input { flex: 1; min-width: 0; }
+  .knopf {
+    justify-self: start; margin-top: 8px; padding: 10px 18px;
+    font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--papier); background: var(--leder); border: 0; border-radius: 2px; cursor: pointer;
+  }
+  .raetsel-zeile .knopf { margin-top: 0; }
+  .knopf:hover { background: var(--rotbraun); }
+  .knopf:focus-visible { outline: 2px solid var(--rotbraun); outline-offset: 2px; }
+  .knopf:disabled { opacity: 0.6; cursor: wait; }
+  .raetsel-fehler { margin: 0; color: var(--rotbraun); }
+  .raetsel-eingang { display: grid; gap: 14px; }
+  .raetsel-bestaetigung { margin: 0; font-style: italic; }
+  .raetsel-zitat { margin: 0; padding: 12px 16px; border-left: 2px solid var(--rotbraun); background: rgba(230, 214, 168, 0.5); line-height: 1.6; }
+  .raetsel-zitat p { margin: 0 0 0.5em; }
+  .raetsel-teaser { margin: 0; display: grid; gap: 8px; max-width: 640px; animation: aufschlagen 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .raetsel-teaser img { width: 100%; border: 6px solid #fffdf5; box-shadow: 0 6px 18px rgba(58, 39, 22, 0.35); transform: rotate(-1deg); }
+  .raetsel-teaser figcaption { font-style: italic; color: var(--tinte-hell); }
+
+  /* ── Hinweis & Vorschau ── */
+  .kalender-hinweis {
+    position: fixed; z-index: 20; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
+    max-width: calc(100% - 32px); padding: 10px 16px;
+    background: rgba(5, 14, 22, 0.88); border: 1px solid var(--glas-rand); border-radius: 2px;
+    font-size: 0.95rem; transition: opacity 0.3s, transform 0.3s;
+  }
+  body.mit-vorschau .kalender-hinweis { bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+  .kalender-hinweis.sichtbar { opacity: 1; transform: translate(-50%, 0); }
+  .vorschau-leiste {
+    position: fixed; z-index: 15; left: 0; right: 0; bottom: 0;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px;
+    padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    background: rgba(5, 14, 22, 0.88); border-top: 1px dashed var(--laterne);
+    font-family: var(--f-mono); font-size: 0.75rem; color: var(--eis-gedaempft);
+  }
+  .vorschau-leiste span { color: var(--laterne); letter-spacing: 0.14em; text-transform: uppercase; }
+  .vorschau-leiste select, .vorschau-leiste button {
+    font: inherit; color: var(--eis); background: var(--see); border: 1px solid var(--glas-rand); border-radius: 2px; padding: 4px 8px;
+  }
+  .vorschau-leiste button { cursor: pointer; }
+  .vorschau-leiste select:focus-visible, .vorschau-leiste button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+  @media (max-width: 560px) {
+    body.mit-vorschau .buehne { padding-bottom: calc(clamp(12px, 3vh, 28px) + 84px); }
+    .position { text-align: left; }
+    .vorschau-leiste label:not(.vorschau-papier) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fluegel, .tuer.offen .fluegel, .fluegel-vorne, .fluegel-hinten, .loch, .kalender-hinweis { transition: none; }
+    .tuer.offen.verblasst .loch, .tuer.offen.verblasst .fluegel-hinten, .tuer.offen.verblasst .abbild,
+    .spur, .tuer.offen.verblasst .spur { transition: none; }
+    .tuer.heute .fluegel-vorne, .szene-dialog[open] .szene, .tuer.wackeln .fluegel,
+    .tuer.offen.klappt .fluegel, .tuer.offen.klappt .form, .raetsel-teaser { animation: none; }
+  }
+</style>
+</head>
+<body>
+<canvas id="welt" aria-hidden="true"></canvas>
+
+<main class="buehne">
+  <header class="kopf">
+    <div>
+      <h1 id="schiffsname">S.S. Albatros</h1>
+      <p class="unterzeile">Ein Adventskrimi in 24 Szenen</p>
+    </div>
+    <p class="position" id="position"></p>
+  </header>
+  <div class="raster" id="raster" role="list" aria-label="Adventskalender"></div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="szenen.js"></script>
+<script src="kalender.js"></script>
+<script>
+/* ════════════ Kalender-Oberfläche ════════════ */
+(function () {
+  const K = window.Kalender;
+  document.getElementById("schiffsname").textContent = K.cfg.schiff;
+
+  // Handplatzierte Türchen wie auf einem gedruckten Kalender.
+  // q = Querformat (24×12-Raster), p = Hochformat (14×26-Raster), jeweils [Spalte, Zeile, Breite, Höhe].
+  // d = Doppeltür. In der Mitte bleibt Platz für das Schiff; die 24 liegt groß direkt darunter.
+  const TUEREN = [
+    { n: 7,  q: [1, 1, 3, 2],    p: [1, 1, 3, 2] },
+    { n: 15, q: [5, 1, 2, 3],    p: [5, 1, 2, 3] },
+    { n: 2,  q: [7, 2, 2, 2],    p: [8, 1, 2, 2] },
+    { n: 19, q: [1, 4, 2, 3],    p: [12, 1, 3, 3] },
+    { n: 11, q: [3, 4, 2, 2],    p: [1, 4, 2, 3] },
+    { n: 13, q: [3, 7, 4, 3],    p: [4, 5, 4, 3], d: true },
+    { n: 4,  q: [6, 5, 3, 2],    p: [9, 4, 3, 2] },
+    { n: 9,  q: [1, 8, 2, 2],    p: [12, 6, 3, 2] },
+    { n: 1,  q: [1, 11, 3, 2],   p: [1, 8, 3, 2] },
+    { n: 20, q: [5, 11, 2, 2],   p: [1, 11, 2, 3] },
+    { n: 3,  q: [7, 8, 2, 4],    p: [12, 9, 2, 3] },
+    { n: 16, q: [17, 1, 2, 2],   p: [12, 13, 3, 2] },
+    { n: 12, q: [20, 1, 4, 2],   p: [10, 16, 4, 3], d: true },
+    { n: 17, q: [18, 4, 3, 3],   p: [1, 15, 2, 2] },
+    { n: 10, q: [22, 3, 3, 4],   p: [1, 18, 2, 3] },
+    { n: 5,  q: [17, 8, 2, 3],   p: [11, 20, 2, 2] },
+    { n: 6,  q: [20, 8, 4, 3],   p: [4, 23, 4, 3], d: true },
+    { n: 14, q: [19, 11, 2, 2],  p: [13, 20, 2, 3] },
+    { n: 8,  q: [22, 11, 3, 2],  p: [1, 22, 2, 2] },
+    { n: 21, q: [9, 1, 2, 2],    p: [9, 24, 2, 2] },
+    { n: 23, q: [15, 1, 2, 3],   p: [12, 24, 3, 2] },
+    { n: 18, q: [16, 5, 2, 2],   p: [9, 6, 2, 2] },
+    { n: 22, q: [12, 1, 2, 2],   p: [1, 25, 3, 2] },
+    { n: 24, q: [10, 9, 6, 4],   p: [4, 17, 6, 5], d: true, gross: true },
+  ];
+  const raster = document.getElementById("raster");
+  const tueren = {};
+
+  TUEREN.forEach((d) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "tuer" + (d.gross ? " tuer--gross" : "");
+    b.dataset.n = d.n;
+    ["c", "r", "w", "h"].forEach((k, i) => {
+      b.style.setProperty("--q" + k, d.q[i]);
+      b.style.setProperty("--p" + k, d.p[i]);
+    });
+    b.setAttribute("role", "listitem");
+    const fluegel = (art) =>
+      '<span class="fluegel' + art + '"><span class="fluegel-vorne"><span class="zahl">' + d.n + "</span></span>" +
+      '<span class="fluegel-hinten"></span></span>';
+    b.innerHTML =
+      '<span class="form">' +
+      '<span class="loch"><span class="loch-nr">' + d.n + "</span></span>" +
+      (d.d ? fluegel(" fluegel-links") + fluegel(" fluegel-rechts") : fluegel("")) +
+      '<span class="spur" aria-hidden="true"><span class="zahl">' + d.n + "</span></span>" +
+      "</span>";
+    b.addEventListener("click", () => klick(d.n, b));
+    raster.appendChild(b);
+    tueren[d.n] = b;
+  });
+
+  // Schneidet das aktuelle Bild der 3D-Szene genau dort aus, wo die Klappe liegt,
+  // damit beim Aufklappen ein Stück der Szene herausklappt.
+  // Bei Doppeltüren bekommt jeder Flügel sein eigenes Stück. Die Lage wird aus offsetLeft/-Width
+  // berechnet, damit auch schon aufgedrehte Flügel (nach dem Neuladen) das richtige Stück erhalten.
+  function abbild(b) {
+    b.querySelectorAll(".abbild").forEach((a) => a.remove());
+    // window.welt ist vor dem Start der 3D-Szene das <canvas id="welt"> selbst
+    if (!window.welt || typeof window.welt.ausschnitt !== "function") return;
+    const f = b.querySelector(".form").getBoundingClientRect();
+    b.querySelectorAll(".fluegel").forEach((fl) => {
+      const c = window.welt.ausschnitt({
+        left: f.left + fl.offsetLeft, top: f.top + fl.offsetTop,
+        width: fl.offsetWidth, height: fl.offsetHeight,
+      });
+      if (!c) return;
+      c.className = "abbild";
+      fl.querySelector(".fluegel-vorne").prepend(c);
+    });
+  }
+
+  // Türchen, die gerade frisch geöffnet wurden: Ihr Papier bleibt sichtbar, bis die Szene zu ist.
+  const frisch = new Set();
+  document.addEventListener("close", (e) => {
+    if (!e.target.classList || !e.target.classList.contains("szene-dialog") || !frisch.size) return;
+    frisch.clear();
+    aktualisieren();
+  }, true);
+
+  function aktualisieren() {
+    const h = K.heute();
+    const papierBleibt = K.papierBleibt();
+    const heuteTag = h.jahr === K.cfg.jahr && h.monat === 12 && h.tag <= 24 ? h.tag : null;
+    for (let n = 1; n <= 24; n++) {
+      const b = tueren[n];
+      const frei = K.freigeschaltet(n);
+      const offen = K.geoeffnet(n);
+      if (!offen) b.querySelectorAll(".abbild").forEach((a) => a.remove());
+      else if (!b.querySelector(".abbild")) abbild(b);
+      b.classList.toggle("gesperrt", !frei);
+      b.classList.toggle("offen", offen);
+      b.classList.toggle("verblasst", offen && !papierBleibt && !frisch.has(n));
+      b.classList.toggle("heute", n === heuteTag && !offen);
+      b.setAttribute("aria-label", "Türchen " + n + (offen ? ", geöffnet" : frei ? "" : ", noch verschlossen"));
+    }
+    zeigePosition();
+  }
+
+  function klick(n, b) {
+    if (!K.freigeschaltet(n)) {
+      b.classList.remove("wackeln"); void b.offsetWidth; b.classList.add("wackeln");
+      K.hinweis(K.gesperrtText(n));
+      return;
+    }
+    // Während die Klappe aufschwingt, zählen weitere Klicks nicht (Doppelklick).
+    if (b.dataset.oeffnet) return;
+    if (K.geoeffnet(n)) { K.zeigeSzene(n); return; }
+    b.dataset.oeffnet = "1";
+    abbild(b);
+    frisch.add(n);
+    K.merkeGeoeffnet(n);
+    b.classList.add("offen", "klappt");
+    b.classList.remove("heute");
+    setTimeout(() => b.classList.remove("klappt"), 1300);
+    const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    setTimeout(() => { delete b.dataset.oeffnet; K.zeigeSzene(n); aktualisieren(); }, ruhig ? 0 : 900);
+  }
+
+  function zeigePosition() {
+    let tage = 0;
+    for (let n = 1; n <= 24; n++) if (K.freigeschaltet(n)) tage = n;
+    const el = document.getElementById("position");
+    if (tage === 0) { el.innerHTML = "Ushuaia · <strong>Ablegen am 1. Dezember</strong>"; return; }
+    el.innerHTML = "<strong>Tag " + tage + "</strong> · " + K.position(tage);
+  }
+
+  window.addEventListener("kalender:aenderung", aktualisieren);
+  window.addEventListener("welt:bereit", aktualisieren);
+  if (K.cfg.vorschau) { document.body.classList.add("mit-vorschau"); K.vorschauLeiste({ papier: true }); }
+  aktualisieren();
+})();
+
+/* ════════════ 3D-Szene: Dampfboot im Eismeer ════════════ */
+(function () {
+  if (!window.THREE) return;
+  const canvas = document.getElementById("welt");
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+  } catch (e) { return; }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.05;
+  renderer.outputEncoding = THREE.sRGBEncoding;
+
+  const scene = new THREE.Scene();
+  const FOG = new THREE.Color(0x30465d);
+  scene.fog = new THREE.FogExp2(FOG, 0.0105);
+
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 1200);
+  const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Deterministisches Rauschen, damit doppelte Eckpunkte zusammenbleiben
+  function rausch(x, y, z, s) {
+    const v = Math.sin(x * 12.9898 + y * 78.233 + z * 37.719 + s * 4.1) * 43758.5453;
+    return v - Math.floor(v);
+  }
+  let saat = 1;
+  function zufall() { saat = (saat * 16807) % 2147483647; return (saat - 1) / 2147483646; }
+
+  /* ── Himmel mit tiefstehender Sonne und schwachem Polarlicht ── */
+  const SONNE = new THREE.Vector3(-0.75, 0.06, -0.66).normalize();
+
+  // Dunst-Farbe je Blickrichtung (Bildschirm-Farbraum, wie der Nebel in r128).
+  // Der Himmel und der Nebel benutzen dieselbe Funktion: weit entferntes Wasser
+  // geht dadurch nahtlos in den Himmel dahinter über, auch im Sonnenschein.
+  // Unterhalb des Horizonts bleibt die Farbe die des Horizonts.
+  const DUNST_GLSL = [
+    "vec3 dunstFarbe(vec3 d){",
+    "  const vec3 SONNE = vec3(" + SONNE.x.toFixed(5) + "," + SONNE.y.toFixed(5) + "," + SONNE.z.toFixed(5) + ");",
+    "  float h = max(d.y, 0.0);",
+    "  vec3 c = mix(vec3(0.19,0.27,0.36), vec3(0.16,0.25,0.37), smoothstep(0.0,0.18,h));",
+    "  c = mix(c, vec3(0.05,0.10,0.18), smoothstep(0.18,0.75,h));",
+    "  float s = max(dot(normalize(vec3(d.x, h, d.z)), SONNE), 0.0);",
+    "  float glut = (0.35 + 0.65 * smoothstep(0.0, 0.08, h)) * (1.0 - smoothstep(0.0,0.35,h));",
+    "  c = mix(c, vec3(0.60,0.42,0.30), clamp(pow(s, 8.0) * 0.5 * glut, 0.0, 1.0));",
+    "  c += vec3(1.0,0.8,0.58) * pow(s, 60.0) * 0.34 * (0.35 + 0.65 * smoothstep(0.0, 0.08, h));",
+    "  return c;",
+    "}",
+  ].join("\n");
+  // Nebel nimmt die Himmelsfarbe in Blickrichtung statt einer festen Farbe an
+  (function () {
+    const C = THREE.ShaderChunk;
+    if (C.fog_fragment.indexOf("fogColor, fogFactor") < 0) return;
+    C.fog_pars_vertex = "#ifdef USE_FOG\n\tvarying vec3 vDunstRichtung;\n#endif\n" + C.fog_pars_vertex;
+    C.fog_vertex = C.fog_vertex + "\n#ifdef USE_FOG\n\tvDunstRichtung = ( vec4( mvPosition.xyz, 0.0 ) * viewMatrix ).xyz;\n#endif";
+    C.fog_pars_fragment = C.fog_pars_fragment + "\n#ifdef USE_FOG\nvarying vec3 vDunstRichtung;\n" + DUNST_GLSL + "\n#endif";
+    C.fog_fragment = C.fog_fragment.replace("fogColor, fogFactor", "dunstFarbe( normalize( vDunstRichtung ) ), fogFactor");
+  })();
+  const himmel = new THREE.Mesh(
+    new THREE.SphereGeometry(600, 48, 24),
+    new THREE.ShaderMaterial({
+      side: THREE.BackSide, depthWrite: false,
+      uniforms: { uZeit: { value: 0 } },
+      vertexShader: "varying vec3 vDir; void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+      fragmentShader: [
+        "varying vec3 vDir; uniform float uZeit;",
+        DUNST_GLSL,
+        "void main(){",
+        "  float h = vDir.y;",
+        "  vec3 c = dunstFarbe(vDir);",
+        "  float band = smoothstep(0.22,0.40,h) * (1.0 - smoothstep(0.45,0.8,h));",
+        "  float w = 0.5 + 0.5*sin(vDir.x*5.0 + sin(vDir.z*3.0 + uZeit*0.07)*2.0 + uZeit*0.05);",
+        "  c += vec3(0.15,0.55,0.42) * band * pow(w, 3.0) * 0.22;",
+        "  gl_FragColor = vec4(c, 1.0);",
+        "}",
+      ].join("\n"),
+    })
+  );
+  himmel.material.fog = false;
+  scene.add(himmel);
+
+  /* ── Licht ── */
+  scene.add(new THREE.HemisphereLight(0xa9c3da, 0x0e1a24, 0.5));
+  const sonne = new THREE.DirectionalLight(0xffc89a, 1.0);
+  sonne.position.copy(SONNE).multiplyScalar(80).setY(22);
+  scene.add(sonne);
+
+  /* ── Wasser ── */
+  const V = 1.6; // Fahrtgeschwindigkeit (Wasser zieht am Schiff vorbei)
+  const wasserGeo = new THREE.PlaneGeometry(260, 260, 120, 120);
+  wasserGeo.rotateX(-Math.PI / 2);
+  const wasserPos = wasserGeo.attributes.position;
+  // Gitterpunkte leicht verschieben: sonst bilden die flachen Dreiecke lange, gerade
+  // Streifen, die in der Perspektive wie Lichtstrahlen zusammenlaufen
+  for (let j = 0; j < wasserPos.count; j++) {
+    const x = wasserPos.getX(j), z = wasserPos.getZ(j);
+    if (Math.abs(x) > 129 || Math.abs(z) > 129) continue;
+    wasserPos.setX(j, x + (rausch(x, 0, z, 7) - 0.5) * 1.5);
+    wasserPos.setZ(j, z + (rausch(z, 0, x, 3) - 0.5) * 1.5);
+  }
+  const wasserBasis = Float32Array.from(wasserPos.array);
+  const MEER_TIEFE = -0.5; // Höhe der äußeren, glatten Meeresfläche (unter den Wellentälern)
+  const wasserRand = new Float32Array(wasserPos.count); // 1 = volle Wellen, 0 = glatt am Rand
+  for (let j = 0; j < wasserPos.count; j++) {
+    const r = Math.max(Math.abs(wasserBasis[j * 3]), Math.abs(wasserBasis[j * 3 + 2]));
+    const k = Math.min(Math.max((r - 96) / 34, 0), 1);
+    wasserRand[j] = 1 - k * k * (3 - 2 * k);
+  }
+  const wasserMat = new THREE.MeshPhongMaterial({
+    color: 0x0b263a, specular: 0x2a2418, shininess: 400, flatShading: true,
+  });
+  // Glanz begrenzen: bei tiefer Sonne macht der Fresnel-Anteil jede Facette fast weiß.
+  // So bleibt es ein warmes Glitzern statt einer Fläche, die das Bild überstrahlt.
+  wasserMat.onBeforeCompile = (sh) => {
+    sh.fragmentShader = sh.fragmentShader.replace("#include <aomap_fragment>",
+      "reflectedLight.directSpecular = min(reflectedLight.directSpecular * 0.4, vec3(0.18, 0.105, 0.04));\n#include <aomap_fragment>");
+  };
+  const wasser = new THREE.Mesh(wasserGeo, wasserMat);
+  scene.add(wasser);
+  // Weites, glattes Meer bis in den Dunst, damit nirgends eine Kante zu sehen ist
+  const fernMeerGeo = new THREE.PlaneGeometry(1100, 1100, 1, 1);
+  fernMeerGeo.rotateX(-Math.PI / 2);
+  const fernMeer = new THREE.Mesh(fernMeerGeo, wasserMat);
+  fernMeer.position.y = MEER_TIEFE;
+  scene.add(fernMeer);
+  function welle(x, z, t) {
+    const zz = z - t * V;
+    return 0.22 * Math.sin(0.16 * x + 0.55 * t) +
+           0.16 * Math.sin(0.21 * zz + 0.9 * t) +
+           0.07 * Math.sin(0.55 * (x + zz) + 1.7 * t);
+  }
+
+  /* ── Eisschollen ── */
+  const eisMat = new THREE.MeshStandardMaterial({ color: 0xe8f2f7, roughness: 0.85, flatShading: true });
+  const eisBlau = new THREE.MeshStandardMaterial({ color: 0x9fc6d8, roughness: 0.8, flatShading: true });
+  const schollen = [];
+  for (let i = 0; i < 80; i++) {
+    const r = 0.5 + Math.pow(zufall(), 1.8) * 2.6;
+    const geo = new THREE.CylinderGeometry(r, r * 1.08, 0.32 + zufall() * 0.2, 9, 1);
+    const p1 = zufall() * 6.28, p2 = zufall() * 6.28;
+    const pos = geo.attributes.position;
+    for (let j = 0; j < pos.count; j++) {
+      const x = pos.getX(j), z = pos.getZ(j);
+      const a = Math.atan2(z, x);
+      const f = 1 + 0.22 * Math.sin(3 * a + p1) + 0.12 * Math.sin(5 * a + p2);
+      pos.setX(j, x * f); pos.setZ(j, z * f * (0.7 + 0.3 * Math.sin(p1)));
+    }
+    geo.computeVertexNormals();
+    const m = new THREE.Mesh(geo, zufall() > 0.85 ? eisBlau : eisMat);
+    let x;
+    do { x = (zufall() - 0.5) * 120; } while (Math.abs(x) < 4.2);
+    // Fahrrinne für das (größere) Schiff freihalten: nach außen schieben, je nach Schollengröße
+    const rinne = 3.4 + r * 1.4;
+    x = Math.sign(x) * (rinne + (Math.abs(x) - 4.2) * (60 - rinne) / (60 - 4.2));
+    m.position.set(x, 0, (zufall() - 0.5) * 140);
+    m.rotation.y = zufall() * 6.28;
+    m.userData.phase = zufall() * 6.28;
+    scene.add(m);
+    schollen.push(m);
+  }
+
+  /* ── Eisberge (Tafeleisberge und zerklüftete) ── */
+  const bergMat = new THREE.MeshStandardMaterial({ color: 0xf2f8fb, roughness: 0.9, flatShading: true });
+  const berge = [];
+  for (let i = 0; i < 12; i++) {
+    let geo;
+    const tafel = i % 3 !== 0;
+    if (tafel) {
+      geo = new THREE.BoxGeometry(1, 1, 1, 5, 3, 5);
+      const pos = geo.attributes.position;
+      for (let j = 0; j < pos.count; j++) {
+        const x = pos.getX(j), y = pos.getY(j), z = pos.getZ(j);
+        const n = rausch(x, y, z, i);
+        if (y < 0.49) { pos.setX(j, x * (0.92 + n * 0.16)); pos.setZ(j, z * (0.92 + rausch(z, x, y, i) * 0.16)); }
+        pos.setY(j, y + (y > 0.49 ? (n - 0.5) * 0.03 : 0));
+      }
+      geo.scale(10 + zufall() * 16, 4 + zufall() * 3, 8 + zufall() * 10);
+    } else {
+      geo = new THREE.IcosahedronGeometry(1, 1);
+      const pos = geo.attributes.position;
+      for (let j = 0; j < pos.count; j++) {
+        const x = pos.getX(j), y = pos.getY(j), z = pos.getZ(j);
+        const f = 0.75 + rausch(x, y, z, i) * 0.5;
+        pos.setXYZ(j, x * f, Math.max(y, -0.3) * f * 1.4, z * f);
+      }
+      geo.scale(5 + zufall() * 4, 5 + zufall() * 4, 5 + zufall() * 4);
+    }
+    geo.computeVertexNormals();
+    const m = new THREE.Mesh(geo, bergMat);
+    const seite = i % 2 ? 1 : -1;
+    m.position.set(seite * (42 + zufall() * 50), tafel ? 1.2 : 0.5, (zufall() - 0.5) * 260);
+    m.rotation.y = zufall() * 6.28;
+    scene.add(m);
+    berge.push(m);
+  }
+
+  /* ── Das Dampfboot: kleiner Polar-Expeditionsdampfer um 1910 ──
+     Modell in Schiffseinheiten (Bug bei -z), über SK auf Szenengröße gebracht.
+     Alles Unbewegliche wird zu wenigen Meshes zusammengefasst (Farben als
+     Eckpunktfarben), damit das Schiff auch auf Telefonen nur wenige Zeichenaufrufe kostet. */
+  const SK = 1.25;
+  const schiff = new THREE.Group();
+  schiff.scale.setScalar(SK);
+  scene.add(schiff);
+
+  const FB = {
+    rumpf: 0x09090a, pass: 0x5f2119, unter: 0x3a1a15, zier: 0xcdbf9f,
+    schanz: 0xc4b89e, kappe: 0x4b3726, aufbau: 0xdec8a0, dach: 0x3d3027,
+    mast: 0x8a6942, rahe: 0x45352a, segel: 0xc2b496, nest: 0x4a3828,
+    schorn: 0xb08647, schwarz: 0x131416, eisen: 0x2c2e30, messing: 0x8e7140,
+    boot: 0xdcd3bf, plane: 0x8f8670, glas: 0x26323b, tuer: 0x55402d,
+    luke: 0x5a4430, persenning: 0x58584a, rot: 0x6a231b,
+    warm: 0xffcf86, warmMatt: 0xe9a85c, backbord: 0xb0372a, steuerbord: 0x3f9a5a,
+    tau: 0x2a2520, reling: 0x9c937f,
+  };
+
+  // eigener Zufall, damit die übrige Szene unverändert bleibt
+  let sSaat = 11;
+  function sZufall() { sSaat = (sSaat * 16807) % 2147483647; return (sSaat - 1) / 2147483646; }
+
+  // Das bläuliche Himmelslicht färbt die Schattenseiten des Schiffs kalt grau. Für die Schiffs-
+  // materialien wird es neutralisiert, damit Creme, Ocker, Schwarz und Rotbraun bei jedem
+  // Winkel dieselben Farben bleiben; Eis und Wasser behalten das kalte Licht.
+  function neutralesUmgebungslicht(mat) {
+    mat.onBeforeCompile = (sh) => {
+      sh.fragmentShader = sh.fragmentShader.replace("#include <lights_fragment_maps>",
+        "#if defined( RE_IndirectDiffuse )\n\tirradiance *= vec3(1.38, 1.0, 0.76);\n#endif\n#include <lights_fragment_maps>");
+      // Weniger Glanz, sonst wirkt der schwarze Rumpf auf der Sonnenseite warmgrau
+      sh.fragmentShader = sh.fragmentShader.replace("#include <aomap_fragment>",
+        "reflectedLight.directSpecular *= 0.3;\n#include <aomap_fragment>");
+    };
+    return mat;
+  }
+  const festTeile = [], lichtTeile = [], linienPos = [], linienFarbe = [];
+  const _farbe = new THREE.Color(), _m = new THREE.Matrix4(), _q = new THREE.Quaternion();
+  const _e = new THREE.Euler(), _a = new THREE.Vector3(), _b = new THREE.Vector3();
+  const _mitte = new THREE.Vector3(), _hoch = new THREE.Vector3(0, 1, 0), EINS = new THREE.Vector3(1, 1, 1);
+
+  // Geometrie ohne Index, gedreht (Euler XYZ) und verschoben
+  function form(geo, x, y, z, rx, ry, rz) {
+    const g = geo.index ? geo.toNonIndexed() : geo;
+    _e.set(rx || 0, ry || 0, rz || 0);
+    _m.makeRotationFromEuler(_e).setPosition(x || 0, y || 0, z || 0);
+    g.applyMatrix4(_m);
+    return g;
+  }
+  function fest(g, farbe) { g.userData.farbe = farbe; festTeile.push(g); return g; }
+  function leuchte(g, farbe) { g.userData.farbe = farbe; lichtTeile.push(g); return g; }
+  // Rundholz oder Rohr von a nach b (r1 bei a, r2 bei b)
+  function stab(a, b, r1, r2, farbe, seg) {
+    _a.set(a[0], a[1], a[2]); _b.set(b[0], b[1], b[2]);
+    const g = new THREE.CylinderGeometry(r2, r1, _a.distanceTo(_b), seg || 6, 1).toNonIndexed();
+    _q.setFromUnitVectors(_hoch, _mitte.subVectors(_b, _a).normalize());
+    _m.compose(_mitte.addVectors(_a, _b).multiplyScalar(0.5), _q, EINS);
+    g.applyMatrix4(_m);
+    return fest(g, farbe);
+  }
+  function linie(a, b, farbe) {
+    linienPos.push(a[0], a[1], a[2], b[0], b[1], b[2]);
+    _farbe.setHex(farbe);
+    linienFarbe.push(_farbe.r, _farbe.g, _farbe.b, _farbe.r, _farbe.g, _farbe.b);
+  }
+  function verschmelze(liste) {
+    let n = 0;
+    liste.forEach((g) => { n += g.attributes.position.count; });
+    const pos = new Float32Array(n * 3), col = new Float32Array(n * 3);
+    let o = 0;
+    liste.forEach((g) => {
+      const p = g.attributes.position;
+      pos.set(p.array, o * 3);
+      if (g.attributes.color) col.set(g.attributes.color.array, o * 3);
+      else { _farbe.setHex(g.userData.farbe); for (let i = 0; i < p.count; i++) _farbe.toArray(col, (o + i) * 3); }
+      o += p.count;
+      g.dispose();
+    });
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    g.setAttribute("color", new THREE.BufferAttribute(col, 3));
+    g.computeVertexNormals();
+    return g;
+  }
+
+  /* Rumpf: Spanten entlang u (0 = Steven, 1 = Heck), mit Sprung, erhöhter Back
+     und Poop, gebogenem Vorsteven und überhängendem, rundem Heck */
+  const Z0 = -4.2, LANG = 8.0, BREIT = 1.2, KIEL = -0.55;
+  const BACK = 0.2, POOP = 0.86;
+  function sprung(u) { // Oberkante Schanzkleid
+    if (u < BACK) return 1.42 + 0.25 * Math.pow(1 - u / BACK, 2);
+    if (u > POOP) return 1.3 + 0.08 * Math.pow((u - POOP) / (1 - POOP), 2);
+    return 1.0 + 0.1 * Math.pow((u - 0.55) / 0.35, 2);
+  }
+  function deckHoehe(u) { return sprung(u) - (u < BACK || u > POOP ? 0.22 : 0.3); }
+  function plan(u) {
+    if (u < 0.36) { const k = 1 - u / 0.36; return 1 - k * k; }
+    if (u > 0.78) { const k = (u - 0.78) / 0.22; return Math.sqrt(Math.max(0, 1 - k * k)); }
+    return 1;
+  }
+  function enden(u) { return Math.max(0, 1 - u / 0.3) + Math.max(0, (u - 0.7) / 0.3); }
+  // Glatte Bezugslinie für die Spantform: Back und Poop sind nur aufgesetzt, die Bordwand springt nicht
+  function linie0(u) { return 1.02 + 0.65 * Math.pow(Math.max(0, 1 - u / 0.45), 2) + 0.3 * Math.pow(Math.max(0, (u - 0.7) / 0.3), 2); }
+  function tiefe(u, y) { const o = linie0(u); return Math.min(1, Math.max(0, (o - y) / (o - KIEL))); }
+  function rumpfX(u, y) { return BREIT * plan(u) * (1 - (0.62 + 0.3 * enden(u)) * Math.pow(tiefe(u, y), 2.4)); }
+  function rumpfZ(u, y) {
+    const d = tiefe(u, y);
+    return Z0 + u * LANG + 0.55 * Math.pow(d, 1.4) * Math.max(0, 1 - u / 0.3) - 0.85 * Math.pow(d, 0.7) * Math.max(0, (u - 0.72) / 0.28);
+  }
+  const uVon = (z) => (z - Z0) / LANG;
+  // Lage auf der Bordwand: x-Abstand und Drehung, damit Teile flach anliegen
+  function bordwand(z, y) {
+    const u = uVon(z);
+    const st = (rumpfX(u + 0.004, y) - rumpfX(u - 0.004, y)) / (0.008 * LANG);
+    return { x: rumpfX(u, y), w: Math.atan(st) };
+  }
+
+  const U = [];
+  for (let i = 0; i <= 32; i++) U.push(i / 32);
+  U.push(BACK - 0.0015, BACK + 0.0015, POOP - 0.0015, POOP + 0.0015);
+  U.sort((p, q) => p - q);
+  const ringe = (u) => { const o = sprung(u); return [o, o - 0.07, deckHoehe(u), 0.46, 0.25, -0.04, -0.3, KIEL]; };
+  const bandFarbe = [FB.zier, FB.rumpf, FB.rumpf, FB.rumpf, FB.pass, FB.unter, FB.unter];
+  const SCHANZ = 0.05;
+  const rumpfPos = [], rumpfCol = [];
+  function drei(p, farbe) { // Viereck aus 4 Punkten als 2 Dreiecke
+    rumpfPos.push(...p[0], ...p[1], ...p[2], ...p[0], ...p[2], ...p[3]);
+    _farbe.setHex(farbe);
+    for (let k = 0; k < 6; k++) rumpfCol.push(_farbe.r, _farbe.g, _farbe.b);
+  }
+  const deckPos = [], deckUV = [];
+  function deckPunkt(x, y, z) { deckPos.push(x, y, z); deckUV.push(x / 0.96, z / 2); }
+  for (let i = 0; i < U.length - 1; i++) {
+    const u0 = U[i], u1 = U[i + 1];
+    const r0 = ringe(u0), r1 = ringe(u1);
+    const P = (u, y, s) => [s * rumpfX(u, y), y, rumpfZ(u, y)];
+    const innen = (u, y, s) => [s * Math.max(0, rumpfX(u, y) - SCHANZ), y, rumpfZ(u, y)];
+    [-1, 1].forEach((s) => {
+      for (let r = 0; r < 7; r++) drei([P(u0, r0[r], s), P(u1, r1[r], s), P(u1, r1[r + 1], s), P(u0, r0[r + 1], s)], bandFarbe[r]);
+      // Innenseite des Schanzkleids und Deckel
+      drei([innen(u0, r0[0], s), innen(u1, r1[0], s), innen(u1, r1[2], s), innen(u0, r0[2], s)], FB.schanz);
+      drei([P(u0, r0[0], s), P(u1, r1[0], s), innen(u1, r1[0], s), innen(u0, r0[0], s)], FB.kappe);
+    });
+    drei([P(u0, KIEL, -1), P(u1, KIEL, -1), P(u1, KIEL, 1), P(u0, KIEL, 1)], FB.unter);
+    // Deck (leicht gewölbt), nicht über die Stufen von Back und Poop
+    if ((u0 < BACK && u1 > BACK) || (u0 < POOP && u1 > POOP)) continue;
+    const d0 = r0[2], d1 = r1[2];
+    const a0 = innen(u0, d0, -1), b0 = innen(u0, d0, 1), a1 = innen(u1, d1, -1), b1 = innen(u1, d1, 1);
+    const m0 = [0, d0 + 0.03, a0[2]], m1 = [0, d1 + 0.03, a1[2]];
+    [[a0, m0, m1, a1], [m0, b0, b1, m1]].forEach((q) => {
+      [q[0], q[1], q[2], q[0], q[2], q[3]].forEach((p) => deckPunkt(p[0], p[1], p[2]));
+    });
+  }
+  const rumpfGeo = new THREE.BufferGeometry();
+  rumpfGeo.setAttribute("position", new THREE.Float32BufferAttribute(rumpfPos, 3));
+  rumpfGeo.setAttribute("color", new THREE.Float32BufferAttribute(rumpfCol, 3));
+  festTeile.push(rumpfGeo);
+
+  // Deck mit Planken (Leinwand-Textur)
+  function plankenTextur() {
+    const c = document.createElement("canvas");
+    c.width = 128; c.height = 256;
+    const g = c.getContext("2d");
+    for (let i = 0; i < 8; i++) {
+      const fuge = Math.floor(sZufall() * 128);
+      for (let k = 0; k < 2; k++) {
+        const h = 0.88 + sZufall() * 0.2;
+        g.fillStyle = "rgb(" + Math.round(150 * h) + "," + Math.round(118 * h) + "," + Math.round(84 * h) + ")";
+        const y = fuge + k * 128;
+        g.fillRect(i * 16, y, 16, 128);
+        g.fillRect(i * 16, y - 256, 16, 128);
+        g.fillStyle = "rgba(52,36,24,0.55)";
+        g.fillRect(i * 16, y % 256, 16, 1);
+      }
+      g.fillStyle = "rgba(46,32,20,0.8)";
+      g.fillRect(i * 16, 0, 1, 256);
+    }
+    const t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+    return t;
+  }
+  const deckGeo = new THREE.BufferGeometry();
+  deckGeo.setAttribute("position", new THREE.Float32BufferAttribute(deckPos, 3));
+  deckGeo.setAttribute("uv", new THREE.Float32BufferAttribute(deckUV, 2));
+  deckGeo.computeVertexNormals();
+  schiff.add(new THREE.Mesh(deckGeo, neutralesUmgebungslicht(new THREE.MeshStandardMaterial({ map: plankenTextur(), roughness: 0.92, flatShading: true, side: THREE.DoubleSide }))));
+
+  // Querschotten an Back und Poop, mit Tür und Bullaugen
+  [[BACK, 1], [POOP, -1]].forEach(([ub, r]) => {
+    const z = Z0 + ub * LANG;
+    const unten = deckHoehe(ub + r * 0.0015), oben = deckHoehe(ub - r * 0.0015);
+    const xw = rumpfX(ub, (unten + oben) / 2) - SCHANZ;
+    fest(form(new THREE.BoxGeometry(xw * 2, oben - unten + 0.02, 0.04), 0, (unten + oben) / 2, z), FB.aufbau);
+    const th = Math.min(0.36, oben - unten - 0.04);
+    fest(form(new THREE.BoxGeometry(0.24, th, 0.02), 0, unten + th / 2, z + r * 0.025), FB.tuer);
+    [-1, 1].forEach((s) => leuchte(form(new THREE.CircleGeometry(0.04, 8), s * xw * 0.5, unten + (oben - unten) * 0.55, z + r * 0.022), FB.warm));
+    // Geländer an der offenen Kante
+    const yr = oben + 0.24;
+    linie([-xw, yr, z], [xw, yr, z], FB.reling);
+    linie([-xw, oben + 0.12, z], [xw, oben + 0.12, z], FB.reling);
+    for (let k = 0; k <= 6; k++) { const x = -xw + (2 * xw * k) / 6; linie([x, oben, z], [x, yr, z], FB.reling); }
+  });
+
+  /* Mittschiffs: Deckshaus, Ruderhaus, Brückennocken */
+  const DH = { y0: 0.66, y1: 1.4, z0: -0.5, z1: 2.0, b: 0.75 };
+  const BD = 1.45; // Bootsdeck (Dach des Deckshauses)
+  fest(form(new THREE.BoxGeometry(DH.b * 2, DH.y1 - DH.y0, DH.z1 - DH.z0), 0, (DH.y0 + DH.y1) / 2, (DH.z0 + DH.z1) / 2), FB.aufbau);
+  fest(form(new THREE.BoxGeometry(1.62, 0.05, 2.62), 0, 1.425, 0.75), FB.dach);
+  // Türen und Fenster am Deckshaus
+  [-1, 1].forEach((s) => {
+    const x = s * (DH.b + 0.012);
+    fest(form(new THREE.BoxGeometry(0.02, 0.5, 0.26), x, DH.y0 + 0.27, 0.25), FB.tuer);
+    [-0.2, 0.7, 1.15, 1.6].forEach((z, k) => {
+      const g = form(new THREE.PlaneGeometry(0.15, 0.17), x, 1.1, z, 0, s * Math.PI / 2, 0);
+      if ((k + (s > 0 ? 1 : 0)) % 3 === 2) fest(g, FB.glas); else leuchte(g, FB.warmMatt);
+    });
+  });
+  fest(form(new THREE.BoxGeometry(0.26, 0.5, 0.02), 0, DH.y0 + 0.27, DH.z0 - 0.012), FB.tuer);
+  [-1, 1].forEach((s) => leuchte(form(new THREE.PlaneGeometry(0.15, 0.17), s * 0.45, 1.1, DH.z0 - 0.012), FB.warmMatt));
+  // Ruderhaus mit erleuchteten Fenstern
+  fest(form(new THREE.BoxGeometry(1.24, 0.6, 0.8), 0, BD + 0.3, -0.05), FB.aufbau);
+  fest(form(new THREE.BoxGeometry(1.42, 0.05, 0.98), 0, BD + 0.625, -0.07), FB.dach);
+  for (let i = -2; i <= 2; i++) leuchte(form(new THREE.PlaneGeometry(0.17, 0.2), i * 0.23, BD + 0.37, -0.457), FB.warm);
+  [-1, 1].forEach((s) => {
+    [-0.27, 0.05].forEach((z) => leuchte(form(new THREE.PlaneGeometry(0.17, 0.2), s * 0.622, BD + 0.37, z, 0, Math.PI / 2, 0), FB.warm));
+  });
+  fest(form(new THREE.BoxGeometry(0.24, 0.46, 0.02), 0, BD + 0.23, 0.357), FB.tuer);
+  // Brückennocken mit Seitenlaternen
+  fest(form(new THREE.BoxGeometry(2.36, 0.04, 0.34), 0, BD - 0.02, -0.3), FB.dach);
+  [-1, 1].forEach((s) => {
+    fest(form(new THREE.BoxGeometry(0.03, 0.16, 0.18), s * 1.16, BD + 0.08, -0.3), FB.schwarz);
+    leuchte(form(new THREE.BoxGeometry(0.035, 0.07, 0.07), s * 1.15, BD + 0.1, -0.36), s < 0 ? FB.backbord : FB.steuerbord);
+    const yr = BD + 0.24;
+    linie([s * 0.62, yr, -0.47], [s * 1.18, yr, -0.47], FB.reling);
+    linie([s * 1.18, yr, -0.47], [s * 1.18, yr, -0.13], FB.reling);
+    linie([s * 1.18, yr, -0.13], [s * 0.8, yr, -0.13], FB.reling);
+    [0.62, 0.9, 1.18].forEach((x) => linie([s * x, BD, -0.47], [s * x, yr, -0.47], FB.reling));
+    linie([s * 1.18, BD, -0.13], [s * 1.18, yr, -0.13], FB.reling);
+  });
+  // Geländer um das Bootsdeck
+  {
+    const x = 0.8, za = 0.36, zb = 2.04, yr = BD + 0.22;
+    [[[-x, za], [-x, zb]], [[-x, zb], [x, zb]], [[x, zb], [x, za]]].forEach(([p, q]) => {
+      linie([p[0], yr, p[1]], [q[0], yr, q[1]], FB.reling);
+      linie([p[0], yr - 0.11, p[1]], [q[0], yr - 0.11, q[1]], FB.reling);
+      const n = Math.max(1, Math.round(Math.hypot(q[0] - p[0], q[1] - p[1]) / 0.28));
+      for (let k = 0; k <= n; k++) {
+        const xx = p[0] + ((q[0] - p[0]) * k) / n, zz = p[1] + ((q[1] - p[1]) * k) / n;
+        linie([xx, BD, zz], [xx, yr, zz], FB.reling);
+      }
+    });
+  }
+
+  /* Schornstein mit schwarzer Kappe, Dampfpfeife und Abdampfrohr */
+  const SN = 0.08, SH = 2.0, SZ = 0.95;
+  const schornAchse = (h) => [0, BD + h * Math.cos(SN), SZ + h * Math.sin(SN)];
+  {
+    let p = schornAchse(SH / 2);
+    fest(form(new THREE.CylinderGeometry(0.3, 0.33, SH, 14, 1, true), p[0], p[1], p[2], SN), FB.schorn);
+    p = schornAchse(SH - 0.17);
+    fest(form(new THREE.CylinderGeometry(0.305, 0.305, 0.34, 14, 1, true), p[0], p[1], p[2], SN), FB.schwarz);
+    p = schornAchse(SH - 0.02);
+    fest(form(new THREE.TorusGeometry(0.305, 0.022, 4, 14), p[0], p[1], p[2], Math.PI / 2 + SN), FB.schwarz);
+    p = schornAchse(SH - 0.25);
+    fest(form(new THREE.CircleGeometry(0.3, 14), p[0], p[1], p[2], -Math.PI / 2 + SN), FB.schwarz);
+    p = schornAchse(0.06);
+    fest(form(new THREE.CylinderGeometry(0.36, 0.38, 0.12, 14), p[0], p[1], p[2], SN), FB.schorn);
+    // Dampfpfeife vorn, Abdampfrohr achtern
+    stab([0, BD, SZ - 0.38], [0, BD + 1.95, SZ - 0.38 + 0.16], 0.024, 0.024, FB.schorn, 5);
+    stab([0, BD + 1.95, SZ - 0.38 + 0.16], [0, BD + 2.1, SZ - 0.37 + 0.17], 0.045, 0.04, FB.messing, 6);
+    stab([0, BD, SZ + 0.4], [0, BD + 2.08, SZ + 0.4 + 0.17], 0.034, 0.034, FB.schorn, 5);
+    // Abspannungen
+    [-1, 1].forEach((s) => {
+      const q = schornAchse(1.55);
+      linie([s * 0.22, q[1], q[2]], [s * 0.78, BD, 0.42], FB.tau);
+      linie([s * 0.22, q[1], q[2]], [s * 0.78, BD, 1.9], FB.tau);
+    });
+  }
+  const RAUCH_QUELLE = schornAchse(SH + 0.1);
+
+  // Lüfter: Rohr, Bogen, Kopf mit roter Innenseite (dreh: Blickrichtung des Kopfes)
+  function luefter(x, z, h, r, dreh) {
+    const R = r * 1.25;
+    const teile = [
+      [form(new THREE.CylinderGeometry(r, r * 1.15, h, 8, 1, true), 0, BD + h / 2, 0), FB.aufbau],
+      [form(new THREE.TorusGeometry(R, r, 6, 5, Math.PI / 2), -R, BD + h, 0), FB.aufbau],
+      [form(new THREE.CylinderGeometry(r * 1.75, r * 1.1, r * 1.3, 9, 1, true), -R - r * 0.65, BD + h + R, 0, 0, 0, Math.PI / 2), FB.aufbau],
+      [form(new THREE.CircleGeometry(r * 1.65, 9), -R - r * 1.25, BD + h + R, 0, 0, -Math.PI / 2, 0), FB.rot],
+    ];
+    teile.forEach(([g, f]) => { g.rotateY(dreh); g.translate(x, 0, z); fest(g, f); });
+  }
+  luefter(-0.48, 0.55, 0.5, 0.075, -Math.PI / 2);
+  luefter(0.48, 0.55, 0.5, 0.075, -Math.PI / 2);
+  luefter(-0.42, 1.55, 0.36, 0.06, Math.PI / 2);
+  luefter(0.42, 1.55, 0.36, 0.06, Math.PI / 2);
+
+  // Oberlichter (Glasdach als Prisma)
+  function oberlicht(x, y, z, b, l) {
+    fest(form(new THREE.BoxGeometry(b, 0.1, l), x, y + 0.05, z), FB.luke);
+    const g = new THREE.CylinderGeometry(b * 0.56, b * 0.56, l * 0.94, 3, 1);
+    g.rotateY(Math.PI); g.rotateX(Math.PI / 2); g.scale(1, 0.5, 1);
+    fest(form(g, x, y + 0.1 + b * 0.14, z), 0x3c4a52);
+  }
+  oberlicht(0, BD, 1.62, 0.44, 0.5);
+  oberlicht(0, deckHoehe(0.93) + 0.01, 3.2, 0.4, 0.42);
+
+  /* Rettungsboote in Davits */
+  [-1, 1].forEach((s) => {
+    const x = s * 0.97, y = 1.68, z = 1.2;
+    const rumpfB = new THREE.SphereGeometry(1, 10, 4, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2);
+    rumpfB.scale(0.22, 0.2, 0.6);
+    fest(form(rumpfB, x, y, z), FB.boot);
+    const pl = new THREE.CircleGeometry(1, 10);
+    pl.rotateX(-Math.PI / 2); pl.scale(0.21, 1, 0.58);
+    fest(form(pl, x, y + 0.01, z), FB.plane);
+    const first = new THREE.CylinderGeometry(0.06, 0.06, 1.0, 3, 1);
+    first.rotateX(Math.PI / 2); first.rotateZ(Math.PI); first.scale(1.4, 0.8, 1);
+    fest(form(first, x, y + 0.03, z), FB.plane);
+    [-0.42, 0.42].forEach((dz) => {
+      stab([s * 0.74, BD, z + dz], [s * 0.74, BD + 0.62, z + dz], 0.026, 0.022, FB.aufbau, 5);
+      stab([s * 0.74, BD + 0.62, z + dz], [x, BD + 0.58, z + dz], 0.022, 0.02, FB.aufbau, 5);
+      linie([x, BD + 0.57, z + dz], [x, y + 0.02, z + dz * 0.9], FB.tau);
+    });
+  });
+
+  /* Vorschiff: Luke, Winde, Ankerspill, Anker */
+  {
+    const yd = deckHoehe(uVon(-1.2));
+    fest(form(new THREE.BoxGeometry(0.9, 0.2, 0.7), 0, yd + 0.08, -1.2), FB.luke);
+    fest(form(new THREE.BoxGeometry(0.94, 0.04, 0.74), 0, yd + 0.19, -1.2), FB.persenning);
+    for (let k = -1; k <= 1; k++) linie([-0.47, yd + 0.212, -1.2 + k * 0.22], [0.47, yd + 0.212, -1.2 + k * 0.22], 0x3a3a30);
+    const yw = deckHoehe(uVon(-1.8));
+    stab([-0.24, yw + 0.17, -1.8], [0.24, yw + 0.17, -1.8], 0.085, 0.085, FB.eisen, 8);
+    [-1, 1].forEach((s) => fest(form(new THREE.BoxGeometry(0.04, 0.24, 0.26), s * 0.28, yw + 0.12, -1.8), FB.eisen));
+    fest(form(new THREE.BoxGeometry(0.14, 0.16, 0.22), 0.42, yw + 0.08, -1.8), FB.eisen);
+  }
+  {
+    const zs = -3.45, ys = deckHoehe(uVon(zs));
+    stab([-0.3, ys + 0.1, zs], [0.3, ys + 0.1, zs], 0.08, 0.08, FB.eisen, 8);
+    [-1, 1].forEach((s) => {
+      fest(form(new THREE.BoxGeometry(0.06, 0.18, 0.16), s * 0.34, ys + 0.09, zs), FB.eisen);
+      stab([s * 0.15, ys, -3.05], [s * 0.15, ys + 0.2, -3.05], 0.035, 0.035, FB.eisen, 6); // Poller
+      // Klüse und Anker an der Bordwand
+      const zk = -3.6, yk = 1.18;
+      const bw = bordwand(zk, yk);
+      const xk = s * (bw.x + 0.012), wk = s * bw.w;
+      fest(form(new THREE.CylinderGeometry(0.07, 0.07, 0.03, 10, 1), xk, yk, zk, 0, wk, Math.PI / 2), FB.eisen);
+      fest(form(new THREE.CircleGeometry(0.048, 10), xk + s * 0.017, yk, zk, 0, s * Math.PI / 2 + wk, 0), FB.schwarz);
+      const ba = bordwand(zk, yk - 0.25);
+      const xa = s * (ba.x + 0.03), wa = s * ba.w;
+      fest(form(new THREE.BoxGeometry(0.04, 0.36, 0.045), xa, yk - 0.24, zk, 0, wa, 0), FB.eisen);
+      fest(form(new THREE.BoxGeometry(0.04, 0.05, 0.28), xa, yk - 0.42, zk, 0, wa, 0), FB.eisen);
+      [-1, 1].forEach((t) => fest(form(new THREE.BoxGeometry(0.04, 0.12, 0.05), xa, yk - 0.37, zk + t * 0.13, 0, wa, 0), FB.eisen));
+      fest(form(new THREE.BoxGeometry(0.04, 0.035, 0.2), xa, yk - 0.08, zk, 0, wa, 0), FB.eisen);
+      // Ankerkette vom Spill zur Klüse
+      linie([s * 0.25, ys + 0.1, zs], [s * (bw.x - 0.08), ys + 0.02, zk], 0x1c1c1c);
+    });
+  }
+  // Klüverbaum
+  const KB = [0, 1.98, -5.0];
+  stab([0, 1.5, -3.9], KB, 0.055, 0.032, FB.mast, 6);
+
+  /* Masten, Rahen, Krähennest, Gaffel */
+  const VM = -2.25, HM = 2.35;
+  stab([0, 0.7, VM], [0, 4.7, VM], 0.075, 0.058, FB.mast, 8);
+  stab([0, 4.45, VM], [0, 6.1, VM], 0.045, 0.028, FB.mast, 6);
+  fest(form(new THREE.CylinderGeometry(0.18, 0.15, 0.32, 10, 1, true), 0, 4.66, VM), FB.nest);
+  fest(form(new THREE.CircleGeometry(0.16, 10), 0, 4.52, VM, -Math.PI / 2), FB.nest);
+  stab([-1.3, 3.7, VM + 0.09], [1.3, 3.7, VM + 0.09], 0.032, 0.032, FB.rahe, 5);
+  stab([-1.12, 3.64, VM + 0.11], [1.12, 3.64, VM + 0.11], 0.062, 0.062, FB.segel, 6);
+  stab([-0.95, 5.28, VM + 0.07], [0.95, 5.28, VM + 0.07], 0.026, 0.026, FB.rahe, 5);
+  stab([-0.8, 5.23, VM + 0.09], [0.8, 5.23, VM + 0.09], 0.046, 0.046, FB.segel, 6);
+  stab([0, 0.72, HM], [0, 4.3, HM], 0.07, 0.055, FB.mast, 8);
+  stab([0, 4.1, HM], [0, 5.4, HM], 0.04, 0.026, FB.mast, 6);
+  stab([0, 3.0, HM + 0.08], [0, 3.78, HM + 1.5], 0.03, 0.024, FB.rahe, 5);
+  stab([0, 1.72, HM + 0.08], [0, 1.66, 3.36], 0.034, 0.03, FB.rahe, 5);
+  stab([0, 1.79, HM + 0.16], [0, 1.73, 3.22], 0.064, 0.05, FB.segel, 6);
+  // Flaggenstock am Heck
+  const FS = [0, 2.3, 3.66];
+  stab([0, 1.06, 3.66], FS, 0.022, 0.016, FB.mast, 5);
+
+  /* Takelage */
+  function wanten(zm, yTop, zs) {
+    [-1, 1].forEach((s) => {
+      const fuesse = zs.map((z) => { const u = uVon(z), y = sprung(u); return [s * (rumpfX(u, y) - 0.02), y, z]; });
+      const kopf = [s * 0.07, yTop, zm];
+      fuesse.forEach((f) => linie(kopf, f, FB.tau));
+      // Webeleinen zwischen den Wanten
+      for (let k = 1; k <= 7; k++) {
+        const t = k / 8.5;
+        const pts = fuesse.map((f) => [f[0] + (kopf[0] - f[0]) * t, f[1] + (kopf[1] - f[1]) * t, f[2] + (kopf[2] - f[2]) * t]);
+        for (let j = 0; j < pts.length - 1; j++) linie(pts[j], pts[j + 1], FB.tau);
+      }
+    });
+  }
+  wanten(VM, 4.5, [VM - 0.3, VM, VM + 0.3]);
+  wanten(HM, 4.08, [HM - 0.3, HM, HM + 0.28]);
+  [-1, 1].forEach((s) => {
+    linie([s * 0.03, 6.0, VM], [s * 0.18, 4.82, VM], FB.tau);
+    linie([s * 0.03, 5.3, HM], [s * 0.15, 4.2, HM], FB.tau);
+    const ub = uVon(3.2);
+    linie([0, 5.35, HM], [s * (rumpfX(ub, sprung(ub)) - 0.03), sprung(ub), 3.2], FB.tau);
+    linie([s * 1.3, 3.7, VM + 0.09], [0, 4.42, VM], FB.tau);
+    linie([s * 0.95, 5.28, VM + 0.07], [0, 6.02, VM], FB.tau);
+  });
+  linie([0, 6.06, VM], KB, FB.tau);
+  linie([0, 4.42, VM], [0, sprung(0) - 0.02, Z0 + 0.02], FB.tau);
+  linie(KB, [0, 0.22, rumpfZ(0, 0.22)], FB.tau);
+  linie([0, 6.06, VM], [0, 5.36, HM], FB.tau);
+  linie([0, 5.2, HM], [0, 3.78, HM + 1.5], FB.tau);
+  linie([0, 5.3, HM], [0, 1.66, 3.34], FB.tau);
+
+  /* Bullaugen: die meisten erleuchtet */
+  function bullauge(z, y, s, an) {
+    const bw = bordwand(z, y);
+    const g = form(new THREE.CircleGeometry(0.046, 8), s * (bw.x + 0.006), y, z, 0, s * (Math.PI / 2 + bw.w), 0);
+    if (an) leuchte(g, FB.warm); else fest(g, FB.glas);
+  }
+  [-1, 1].forEach((s) => {
+    for (let z = -2.0; z <= 2.45; z += 0.37) bullauge(z, 0.47, s, sZufall() > 0.25);
+    [-3.15, -2.85].forEach((z) => bullauge(z, 1.02, s, true));
+    [2.95, 3.25].forEach((z) => bullauge(z, 0.86, s, sZufall() > 0.3));
+  });
+
+  // Schiffsname am Bug
+  {
+    const c = document.createElement("canvas");
+    c.width = 256; c.height = 40;
+    const g = c.getContext("2d");
+    g.fillStyle = "#d8cbaa";
+    g.font = "bold 30px Georgia, 'Times New Roman', serif";
+    g.textAlign = "center"; g.textBaseline = "middle";
+    if ("letterSpacing" in g) g.letterSpacing = "4px";
+    g.fillText("ALBATROS", 128, 22);
+    const tex = new THREE.CanvasTexture(c);
+    tex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+    const mat = neutralesUmgebungslicht(new THREE.MeshStandardMaterial({ map: tex, transparent: true, roughness: 0.8, flatShading: true, side: THREE.DoubleSide, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }));
+    [-1, 1].forEach((s) => {
+      const zn = -3.3, yn = 1.3, bw = bordwand(zn, yn);
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(0.86, 0.134), mat);
+      m.position.set(s * (bw.x + 0.008), yn, zn);
+      m.rotation.y = s * (Math.PI / 2 + bw.w);
+      schiff.add(m);
+    });
+  }
+
+  // Laterne im Vormast (Dampferlicht)
+  const LATERNE = [0, 3.32, VM - 0.11];
+  leuchte(form(new THREE.SphereGeometry(0.075, 8, 6), LATERNE[0], LATERNE[1], LATERNE[2]), 0xffd28a);
+  fest(form(new THREE.CylinderGeometry(0.05, 0.08, 0.05, 8), LATERNE[0], LATERNE[1] + 0.09, LATERNE[2]), FB.schwarz);
+
+  // Flagge am Heck (bewegt sich im Wind)
+  const flaggeGeo = new THREE.PlaneGeometry(0.56, 0.36, 8, 1);
+  flaggeGeo.rotateY(-Math.PI / 2);
+  flaggeGeo.translate(FS[0], FS[1] - 0.2, FS[2] + 0.29);
+  const flaggeBasis = flaggeGeo.attributes.position.array.slice();
+  _farbe.setHex(FB.rot);
+  flaggeGeo.setAttribute("color", new THREE.Float32BufferAttribute(new Array(flaggeBasis.length).fill(0).map((_, i) => _farbe.toArray()[i % 3]), 3));
+  const flagge = new THREE.Mesh(flaggeGeo); // Material wie der übrige Schiffskörper, s. unten
+  schiff.add(flagge);
+  function flaggeWehen(t) {
+    const a = flaggeGeo.attributes.position.array;
+    for (let i = 0; i < a.length; i += 3) {
+      const k = (flaggeBasis[i + 2] - FS[2]) / 0.58;
+      a[i] = flaggeBasis[i] + Math.sin(t * 5.5 - k * 5) * 0.06 * k;
+      a[i + 1] = flaggeBasis[i + 1] - k * k * 0.04;
+    }
+    flaggeGeo.attributes.position.needsUpdate = true;
+  }
+
+  // Zusammenfassen: ein Mesh für alles Feste, eins für Lichter, eine Linienmenge
+  const schiffMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.8, metalness: 0, flatShading: true, side: THREE.DoubleSide });
+  neutralesUmgebungslicht(schiffMat);
+  schiff.add(new THREE.Mesh(verschmelze(festTeile), schiffMat));
+  flagge.material = schiffMat;
+  schiff.add(new THREE.Mesh(verschmelze(lichtTeile), new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide })));
+  const linienGeo = new THREE.BufferGeometry();
+  linienGeo.setAttribute("position", new THREE.Float32BufferAttribute(linienPos, 3));
+  linienGeo.setAttribute("color", new THREE.Float32BufferAttribute(linienFarbe, 3));
+  schiff.add(new THREE.LineSegments(linienGeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.85 })));
+
+  const laternenLicht = new THREE.PointLight(0xffb866, 0.9, 8, 2);
+  laternenLicht.position.set(LATERNE[0], LATERNE[1], LATERNE[2]);
+  schiff.add(laternenLicht);
+  const deckLicht = new THREE.PointLight(0xffc27a, 0.35, 5, 2);
+  deckLicht.position.set(0, 1.9, -1.3);
+  schiff.add(deckLicht);
+
+  /* ── Rauch, Kielwasser, Schnee ── */
+  function weicheTextur() {
+    const c = document.createElement("canvas");
+    c.width = c.height = 64;
+    const g = c.getContext("2d");
+    const grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    grad.addColorStop(0, "rgba(255,255,255,1)");
+    grad.addColorStop(0.4, "rgba(255,255,255,0.55)");
+    grad.addColorStop(1, "rgba(255,255,255,0)");
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 64, 64);
+    return new THREE.CanvasTexture(c);
+  }
+  const weich = weicheTextur();
+
+  const rauch = [];
+  // Einzelne, verschieden große Rauchwolken statt einer durchgehenden Röhre
+  const RAUCH_N = 26, RAUCH_DAUER = 4;
+  for (let i = 0; i < RAUCH_N; i++) {
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: weich, color: 0x50565c, transparent: true, depthWrite: false, opacity: 0 }));
+    s.userData.alter = (i / RAUCH_N) * RAUCH_DAUER;
+    s.userData.x = zufall() - 0.5; s.userData.y = zufall(); s.userData.g = 0.8 + zufall() * 0.5;
+    s.material.rotation = zufall() * 6.28;
+    scene.add(s);
+    rauch.push(s);
+  }
+  const kiel = [];
+  const kielGeo = new THREE.PlaneGeometry(1, 1);
+  kielGeo.rotateX(-Math.PI / 2);
+  // Kurze, weiche V-Spur aus vielen schwachen, leicht verstreuten Schaumflocken
+  const KIEL_N = 56, KIEL_DAUER = 3.2;
+  for (let i = 0; i < KIEL_N; i++) {
+    const m = new THREE.Mesh(kielGeo, new THREE.MeshBasicMaterial({ map: weich, color: 0xc4d6de, transparent: true, depthWrite: false, opacity: 0 }));
+    m.userData.alter = (i / KIEL_N) * KIEL_DAUER;
+    m.userData.seite = i % 2 ? 1 : -1;
+    m.userData.j = zufall() - 0.5;
+    m.rotation.y = zufall() * 6.28;
+    scene.add(m);
+    kiel.push(m);
+  }
+
+  const SCHNEE = 1400;
+  const schneeGeo = new THREE.BufferGeometry();
+  const schneePos = new Float32Array(SCHNEE * 3);
+  for (let i = 0; i < SCHNEE; i++) {
+    schneePos[i * 3] = (zufall() - 0.5) * 70;
+    schneePos[i * 3 + 1] = zufall() * 30;
+    schneePos[i * 3 + 2] = (zufall() - 0.5) * 70;
+  }
+  schneeGeo.setAttribute("position", new THREE.BufferAttribute(schneePos, 3));
+  const schnee = new THREE.Points(schneeGeo, new THREE.PointsMaterial({
+    map: weich, color: 0xffffff, size: 0.22, transparent: true, opacity: 0.85, depthWrite: false,
+  }));
+  // Flocken direkt vor der Kamera würden sonst zu großen, leuchtenden Scheiben
+  schnee.material.onBeforeCompile = (sh) => {
+    sh.vertexShader = sh.vertexShader.replace("#include <fog_vertex>",
+      "gl_PointSize = min(gl_PointSize, " + (8 * renderer.getPixelRatio()).toFixed(1) + ");\n#include <fog_vertex>");
+  };
+  scene.add(schnee);
+
+  /* ── Größe & Kamera ── */
+  // Abstand und Höhe der Kamera: das Schiff füllt das Bild, bleibt aber bei jedem Winkel ganz sichtbar
+  let radius = 15, kameraHoehe = 10;
+  function groesse() {
+    const w = window.innerWidth, h = window.innerHeight;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    radius = camera.aspect < 1 ? 15 + (1 - camera.aspect) * 33 : 15;
+    kameraHoehe = camera.aspect < 1 ? 10 + (1 - camera.aspect) * 4 : 10;
+  }
+  window.addEventListener("resize", groesse);
+  groesse();
+
+  const tmp = new THREE.Vector3();
+  const uhr = new THREE.Clock();
+  let t = 0, bilder = 0;
+
+  // Für die Klappen: Ausschnitt des aktuellen Bildes als eigene Leinwand
+  window.welt = {
+    ausschnitt(r) {
+      if (!r.width || !r.height) return null;
+      renderer.render(scene, camera);
+      const pr = renderer.getPixelRatio();
+      const c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(r.width * pr));
+      c.height = Math.max(1, Math.round(r.height * pr));
+      try {
+        c.getContext("2d").drawImage(canvas, r.left * pr, r.top * pr, r.width * pr, r.height * pr, 0, 0, c.width, c.height);
+      } catch (e) { return null; }
+      return c;
+    },
+  };
+
+  function schritt() {
+    const dt = Math.min(uhr.getDelta(), 0.05);
+    t += dt;
+    himmel.material.uniforms.uZeit.value = t;
+
+    // Wellen
+    const a = wasserPos.array;
+    for (let i = 0, j = 0; i < a.length; i += 3, j++) {
+      const f = wasserRand[j];
+      a[i + 1] = f > 0 ? welle(wasserBasis[i], wasserBasis[i + 2], t) * f + MEER_TIEFE * (1 - f) : MEER_TIEFE;
+    }
+    wasserPos.needsUpdate = true;
+
+    // Schiff schaukelt
+    // Der Wasserpass (rotbraunes Band) liegt in der Wasserlinie: das Schiff folgt den Wellen
+    // fast ganz und liegt so tief, dass der Rumpf darunter immer im Wasser steckt.
+    schiff.position.y = welle(0, 0, t) * 0.9 - 0.18;
+    schiff.rotation.z = Math.sin(t * 0.8) * 0.035;
+    schiff.rotation.x = (welle(0, -3, t) - welle(0, 3, t)) * 0.12;
+    flaggeWehen(t);
+
+    // Eis treibt vorbei
+    schollen.forEach((m) => {
+      m.position.z += V * dt;
+      if (m.position.z > 70) m.position.z -= 140;
+      m.position.y = welle(m.position.x, m.position.z, t) + 0.05;
+      m.rotation.x = Math.sin(t * 0.9 + m.userData.phase) * 0.04;
+    });
+    berge.forEach((m) => {
+      m.position.z += V * dt;
+      if (m.position.z > 130) m.position.z -= 260;
+    });
+
+    // Rauch aus dem Schornstein
+    tmp.set(RAUCH_QUELLE[0], RAUCH_QUELLE[1], RAUCH_QUELLE[2]);
+    schiff.localToWorld(tmp);
+    rauch.forEach((s) => {
+      s.userData.alter += dt;
+      let age = s.userData.alter;
+      if (age > RAUCH_DAUER) {
+        age = s.userData.alter = 0;
+        s.userData.x = Math.random() - 0.5; s.userData.y = Math.random(); s.userData.g = 0.8 + Math.random() * 0.5;
+      }
+      const k = age / RAUCH_DAUER;
+      const ud = s.userData;
+      s.position.set(
+        tmp.x + (ud.x * (0.1 + age * 0.45) + Math.sin(age * 1.3 + ud.y * 6) * 0.2 * k) * SK,
+        tmp.y + age * (0.8 + ud.y * 0.35) * SK,
+        tmp.z + age * (0.9 + ud.y * 0.5) * SK);
+      const g = (0.5 + k * 2.4) * ud.g * SK;
+      s.scale.set(g, g, 1);
+      s.material.opacity = Math.min(k * 8, 1) * Math.pow(1 - k, 1.3) * 0.38;
+    });
+
+    // Kielwasser
+    kiel.forEach((m) => {
+      m.userData.alter += dt;
+      let age = m.userData.alter;
+      if (age > KIEL_DAUER) { age = m.userData.alter = 0; m.userData.j = Math.random() - 0.5; }
+      const k = age / KIEL_DAUER;
+      const z = 3.15 * SK + age * V;
+      const x = (m.userData.seite * (0.35 + age * 0.5) + m.userData.j * (0.2 + k * 0.6)) * SK;
+      m.position.set(x, welle(x, z, t) + 0.06, z);
+      const g = (0.5 + k * 1.5) * SK;
+      m.scale.set(g, 1, g);
+      m.material.opacity = Math.min(k * 8, 1) * Math.pow(1 - k, 1.5) * 0.2;
+    });
+
+    // Schnee
+    const sp = schneeGeo.attributes.position.array;
+    for (let i = 0; i < sp.length; i += 3) {
+      sp[i + 1] -= dt * 1.1;
+      sp[i] += Math.sin(t * 0.5 + i) * dt * 0.2;
+      sp[i + 2] += dt * 0.6;
+      if (sp[i + 1] < 0) sp[i + 1] += 30;
+      if (sp[i + 2] > 35) sp[i + 2] -= 70;
+    }
+    schneeGeo.attributes.position.needsUpdate = true;
+
+    // Kamera kreist langsam von oben um das Schiff
+    const w = ruhig ? 0.6 : t * 0.045 + 0.6;
+    camera.position.set(Math.sin(w) * radius, kameraHoehe, Math.cos(w) * radius);
+    camera.lookAt(0, 2.5, -0.3);
+    schnee.position.set(camera.position.x * 0.5, 0, camera.position.z * 0.5);
+
+    renderer.render(scene, camera);
+    if (++bilder === 20) window.dispatchEvent(new CustomEvent("welt:bereit"));
+    requestAnimationFrame(schritt);
+  }
+  requestAnimationFrame(schritt);
+})();
+</script>
+</body>
+</html>
