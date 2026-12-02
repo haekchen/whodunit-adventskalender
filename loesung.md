@@ -27,7 +27,7 @@
 
 ## The killing
 
-- Robert and Lisa sneak away to a private spot on the **icy deck**.
+- **During dinner**, Robert and Lisa sneak away to a private spot on the **icy deck**. Lisa should be serving; Martin brings the dessert instead.
 - ❓ *Suggestion:* the suitcase is there too, because Robert hid it there or is moving it. That's how Lisa sees it and asks who it's for.
 - Argument. Lisa **shoves** him. He slips on the ice, falls and hits his head.
 - **Half accident, half intent.** Lisa flees. She doesn't notice Henry.
@@ -46,7 +46,7 @@
 - Because of that, **Robert's broken watch stays on the body.** It shows the real time of death.
 
 ### Henry's false time of death
-- The next morning Henry examines the body and gives a **later time of death**: one when Lisa was demonstrably somewhere else.
+- The next morning Henry examines the body and gives a **later time of death**, late in the night instead of during dinner: a time when Lisa was demonstrably somewhere else.
 - ❓ *Suggestion:* after the killing, Lisa goes somewhere with people (crew mess, bar) and **acts normal**. She's an actress, and that's her alibi without her planning it.
 - **The watch:** It shows the truth, but the trope is so overused that the reader won't believe it. Henry can use that: *"A broken watch? That's the oldest trick in the book. Anyone can set a watch."* The truth is out in the open and gets dismissed.
 
@@ -63,6 +63,7 @@
 - Translucent clue: in his narration Frank describes the sound but misreads it (e.g. "ice in the rigging" or "a loose block"). Only later does the reader connect it to the cane.
 - He finds the body minutes after the killing, and **the suitcase.** He takes it.
 - He doesn't know Henry is hiding a few metres away.
+- Afterwards he goes to the dining room, where dessert is already being served. Rhodes, who secretly knows about the blackmail, sounds him out. **Door 12 tells this night with a gap** where the body and the suitcase should be. The seams: the missing time, his cold hands and wet sleeves.
 - **He can't report the body:** he'd have to explain why he was there, and he has the suitcase. So he stays silent and lets someone else find the body in the morning. ❓ Who?
 - **When Henry announces the time of death, Frank knows he's lying**, because he saw the body earlier. But he can't say so without exposing himself.
 - Frank's dilemma: he knows the doctor is lying, so does he think Henry is the killer?

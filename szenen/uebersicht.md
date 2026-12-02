@@ -26,20 +26,20 @@ Solution: [../loesung.md](../loesung.md) · Knowledge: [../wissen.md](../wissen.
 
 | Door | Narrator | What happens | Planted / clues |
 |---|---|---|---|
-| **10** | Lisa | **Murder night.** Robert and Lisa on the icy deck. The suitcase is there. *"Who is it for?"* "For Julia." The shove. Her narration blurs: *"He slipped. The ice. I ran."* Then the lounge, late drinks, acting normal. | The trigger · half accident · her alibi begins · unreliable to herself · (Henry and Frank stay invisible) |
+| **10** | Lisa | **Murder night, during dinner.** Robert and Lisa slip away to the icy deck. The suitcase is there. *"Who is it for?"* "For Julia." The shove. Her narration blurs: *"He slipped. The ice. I ran."* Then the lounge, late drinks, acting normal. | The trigger · half accident · her alibi begins · unreliable to herself · (Henry and Frank stay invisible) |
 
 ## Act 3 – Investigation
 
 | Door | Narrator | What happens | Planted / clues |
 |---|---|---|---|
 | **11** | Martin | Dawn. **Martin finds the body.** Henry examines it: **false time of death.** The broken watch shows another time. Henry: *"Oldest trick in the book."* Frank's coin stops. | The watch (dismissed) · Henry sweats · Frank knows Henry is lying |
-| **12** | Frank | Radio: no help for days. Frank leads the investigation. He says he was on the bridge all night: *"Only the ice in the rigging, tapping."* | **Frank's lie** (planted) · the tapping, misread |
+| **12** ✅ | Frank | **Frank's night.** On the bridge when dinner has just started. Steps and voices on the deck below: a man and a woman. Then a muffled, wooden sound. He goes to look. **Gap.** Then the dining room: they're already on dessert. Rhodes invites him over and sounds him out. *"I don't gamble. I own the house."* | **Frank's gap** (the missing time: dinner had just started → dessert) · cold hands, wet sleeves, *"You look frozen, Captain."* · the cane, misread as ice in the rigging · the room feels emptier than usual · Martin brings the dessert (the stewardess is missing) · Rhodes already knows (fishing) · **Kimberley:** Rhodes talks about the mines and "being firm with the men" while Martin clears the plates. Martin lingers (first seed for door 18) |
 | **13** | Julia | Grief, warm and ambiguous. She reveals **Robert was a journalist**. She saw him with Lisa and with Sabrina, so she's the obvious suspect. She vouches that Lisa served her drinks in the lounge late that night. | Journalist revealed · Julia as suspect · **Julia gives her rival an alibi** (irony) |
 | **14** | Henry | Henry narrates his night: *"I went to bed early."* (lie). The false time window falls on **Albert**, who was seen wandering. Henry lets it happen. | Henry's lie (planted) · cost of the cover-up · Henry looks nervous |
 | **15** | Lisa | Self-deception: maybe Robert got up again. She doesn't correct the doctor. Rhodes corners her: *"You heard nothing, did you?"* Henry brings tea. | Lisa's hope · Rhodes's threat · Henry's quiet care |
 | **16** | Sabrina | Sabrina tells Martin and Frank about Robert's suitcase. Now everyone looks for it. Strain between her and Martin. | The suitcase becomes known · Frank stays very calm (translucent) |
 | **17** | Albert | Albert under suspicion: the time window, then the gun is found. He still insists the case is safe. | Albert's lie holds, barely · the gun as a red herring |
-| **18** | Martin | Martin learns **Rhodes owns the mines** (❓ how). His anger nearly breaks. Rhodes sees the miner's token. | Martin's motive against Rhodes · Martin as suspect |
+| **18** | Martin | Martin learns **Rhodes owns the mines** (❓ how; first seed: he overheard "Kimberley" in door 12). His anger nearly breaks. Rhodes sees the miner's token. | Martin's motive against Rhodes · Martin as suspect |
 | **19** | Lisa | **Albert falls.** Rhodes exposes him: Albert gave the case to Robert days ago, and **Rhodes knew before the murder.** *"Then where is it now?"* | Narrators can lie · Rhodes's fresh motive · the case is missing |
 | **20** | Julia | Julia searches Robert's things and finds his notes. **The diamonds were for her**, to keep her life. Tragic, and it mirrors Lisa's trigger. | Robert's motive revealed · Julia's grief deepens · echo of door 10 |
 | **21** | Henry | Chess with Frank. The standoff: each knows a piece of the other's secret. Neither speaks. | Tension · Henry knows Frank took the case |
