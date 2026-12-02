@@ -10,6 +10,7 @@ Scenes are **not structured yet**. The solution is in [loesung.md](loesung.md) (
 - **Time:** around 1970 – gem-quality lab-grown diamonds are brand new, Antarctic tourist cruises have only just begun.
 - **Ship:** the luxury steamer **S.S. Albatros**, from Ushuaia across the Drake Passage to Antarctica.
 - **Situation:** Mr. Rhodes secretly chartered the whole ship for a meeting with Albert Bosch. Most of the crew was sent on paid leave. Aboard are only the essential crew and the Ashbys. They travel on tickets Julia's parents had booked long before the charter, which the company couldn't cancel.
+- **Afterwards:** the ship is brought to **Port Stanley (Falkland Islands)**, where the police take everyone's statement. Every scene is one of these testimonies (revealed only in door 24).
 - **Isolation:** days away from help, radio only, storms. A nearly empty luxury ship with bare corridors and closed cabins.
 
 ### The core conflict

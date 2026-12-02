@@ -132,6 +132,11 @@ The reader should **notice that something is a clue** but **not be able to read 
 
 - **Language: English.**
 - **One scene per door**, readable in about 3 minutes (roughly 400–700 words). *(suggestion)*
+- **Frame (revealed only in door 24): every scene is a testimony to the police in Port Stanley (Falkland Islands)**, given after the voyage. Narrators speak in the past tense to someone listening. They never name the listener until door 24.
+  - **Exception: Robert.** He is dead and can't testify. If his scene exists, it is **his notebook**, filed as evidence.
+  - **Seed the frame very subtly**, throughout the texts: at most one hint per scene, and **only in what the narrator says**. Never physical hints of the interview room (no "Could I have some water? Thank you.").
+  - Examples: *"I remember that, because it was the last quiet morning we had."* (door 1) · *"I told your colleague already."* · *"You'll want to write this down."* · a single "you" aimed at the listener.
+  - Before door 24 these read as style. Afterwards the reader recognises them.
 - **First person throughout. The narrator changes from scene to scene.**
   - Each scene is told by **one** character. The narrator's name appears at the top of the scene.
   - Each narrator **only knows what they could know.**

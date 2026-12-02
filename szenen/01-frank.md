@@ -36,7 +36,7 @@ A floe slid past to starboard. Then another. Small ones. Grey in the half-light.
 
 I checked our course twice. Then I set the autopilot, the old gyro we call Iron Mike, and pinched out my cigarette.
 
-Seven o'clock. Time for chess.
+Seven o'clock. Time for chess. I remember that, because it was the last quiet morning we had.
 
 ---
 

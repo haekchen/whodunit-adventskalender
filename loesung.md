@@ -10,6 +10,13 @@
 
 ---
 
+## How the solution is told
+
+- There is no detective on board. Every door is a **testimony to the police in Port Stanley (Falklands)**.
+- In the middle of door 24 the narration switches: Lisa's testimony ends, two policemen remain. One is certain what happened. The reveal after door 24 is his explanation.
+
+---
+
 ## The trigger
 
 - Lisa gave Robert the secret of the meeting, out of love, in pillow talk.
