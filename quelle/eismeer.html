@@ -54,7 +54,7 @@
 
   .kopf {
     display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 6px 24px;
-    width: 100%; max-width: 1600px; margin-inline: auto;
+    width: 100%;
     text-shadow: 0 0 3px rgba(5, 14, 22, 0.55), 0 1px 12px rgba(5, 14, 22, 0.7);
   }
   /* Schiffsname nur für Screenreader, nicht sichtbar */
@@ -68,24 +68,19 @@
   }
   .position strong { color: var(--laterne); font-weight: 500; }
 
-  /* Der Rahmen nimmt den freien Platz unter dem Kopf ein; darin steht das Raster mittig.
-     Alle Türchen sind gleich groß (Breite --b, Seitenverhältnis --v) und so bemessen, dass das
-     ganze Raster ohne Scrollen hineinpasst; rundherum bleibt etwas Luft für die Szene. */
+  /* Der Rahmen nimmt den ganzen freien Platz unter dem Kopf ein; die Türchen dehnen sich
+     gleichmäßig darüber aus und füllen die Seite ohne Scrollen. */
   .raster-rahmen {
     flex: 1; min-height: 0;
-    width: 100%; max-width: 1600px; margin-inline: auto;
-    box-sizing: border-box; padding: clamp(2px, 1.2vmin, 14px) clamp(0px, 2vw, 32px);
-    container-type: size;
-    display: grid; place-items: center;
+    width: 100%;
+    display: grid;
   }
   .raster {
-    --spalten: 6; --zeilen: 4; --v: 0.86;
+    --spalten: 6; --zeilen: 4;
     --g: clamp(8px, 2.1vmin, 22px);
-    --b: min((100cqw - (var(--spalten) - 1) * var(--g)) / var(--spalten),
-             (100cqh - (var(--zeilen) - 1) * var(--g)) / var(--zeilen) * var(--v));
     display: grid;
-    grid-template-columns: repeat(var(--spalten), var(--b));
-    grid-auto-rows: calc(var(--b) / var(--v));
+    grid-template-columns: repeat(var(--spalten), 1fr);
+    grid-template-rows: repeat(var(--zeilen), 1fr);
     gap: var(--g);
   }
   @media (max-aspect-ratio: 1/1) {
