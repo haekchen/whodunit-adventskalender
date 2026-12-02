@@ -33,7 +33,9 @@
 - Henry saw the two of them sneaking away. Jealousy made him follow them, and that's how he learns about the affair on the night of the murder.
 - He witnesses the killing. Lisa doesn't notice him.
 - **Out of love he starts covering it up** (e.g. removing traces of Lisa, making it look like a drunken fall).
-- **Frank approaches.** Henry has to hide and get away before he's finished.
+- **His cane taps on the deck.** That tapping is what makes Frank come over (see Frank).
+- **Frank approaches.** Henry has to stop before he's finished. **He can't run with his cane**, so he hides nearby, holds still, and has to watch.
+- **Henry sees Frank find the body and take the suitcase.** From now on Henry knows Frank's secret.
 - Because of that, **Robert's broken watch stays on the body.** It shows the real time of death.
 
 ### Henry's false time of death
@@ -50,11 +52,21 @@
 
 ## Frank: the second witness to the scene
 
-- ❓ *Why he's nearby:* e.g. Sabrina told him about the suitcase (their bond of respect), or he's on his night round.
+- **Why he comes:** he hears an odd **tapping on the deck** (Henry's cane) and goes to see what it is.
+- Translucent clue: in his narration Frank describes the sound but misreads it (e.g. "ice in the rigging" or "a loose block"). Only later does the reader connect it to the cane.
 - He finds the body minutes after the killing, and **the suitcase.** He takes it.
+- He doesn't know Henry is hiding a few metres away.
 - **He can't report the body:** he'd have to explain why he was there, and he has the suitcase. So he stays silent and lets someone else find the body in the morning. ❓ Who?
 - **When Henry announces the time of death, Frank knows he's lying**, because he saw the body earlier. But he can't say so without exposing himself.
 - Frank's dilemma: he knows the doctor is lying, so does he think Henry is the killer?
+
+### The standoff between Henry and Frank
+| | Knows about the other | Doesn't know |
+|---|---|---|
+| **Henry** | Frank took the suitcase | That Frank knows the time of death is false |
+| **Frank** | Henry's time of death is a lie | That Henry saw him take the suitcase |
+
+Each holds a piece of the other's secret, and neither can speak without exposing himself.
 
 ---
 
@@ -99,7 +111,7 @@ The reader first trusts every narrator. Then the narrators fall one after anothe
 ## Open points
 
 - Who falls into Henry's false time window: Martin, Frank or Albert?
-- Why is Frank near the scene?
+- Which illness does Henry have (suggestion: childhood polio)?
 - Who finds the body in the morning?
 - Is the suitcase at the scene of the killing (and is that how Lisa learns it's for Julia)?
 - Does Lisa find out about Sabrina (first crack)?

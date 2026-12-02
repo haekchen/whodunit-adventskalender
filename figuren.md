@@ -9,7 +9,7 @@ Scenes are **not structured yet**. The solution is in [loesung.md](loesung.md) (
 
 - **Time:** around 1970 – gem-quality lab-grown diamonds are brand new, Antarctic tourist cruises have only just begun.
 - **Ship:** the luxury steamer **S.S. Albatros**, from Ushuaia across the Drake Passage to Antarctica.
-- **Situation:** Mr. Rhodes secretly chartered the whole ship for a meeting with Albert Bosch. Most of the crew was sent on paid leave. Aboard are only the essential crew and the Ashbys, who had booked before the charter and could not be removed.
+- **Situation:** Mr. Rhodes secretly chartered the whole ship for a meeting with Albert Bosch. Most of the crew was sent on paid leave. Aboard are only the essential crew and the Ashbys. They travel on tickets Julia's parents had booked long before the charter, which the company couldn't cancel.
 - **Isolation:** days away from help, radio only, storms. A nearly empty luxury ship with bare corridors and closed cabins.
 
 ### The core conflict
@@ -51,7 +51,7 @@ Albert has made a secret breakthrough in lab-grown diamonds, which threatens Rho
 - He never told her he was fired.
 
 **The story / the blackmail**
-- Heard about the charter when Julia mentioned it at a family dinner and booked tickets before the charter was final.
+- Heard about the charter at a family dinner with Julia's parents (see Julia). It was his idea to take over the parents' tickets.
 - Learned what the meeting was about from Lisa in pillow talk, then blackmailed Albert for the suitcase.
 - **Whether he would still publish is left open, even to himself.** It is never stated outright.
 
@@ -78,9 +78,12 @@ Albert has made a secret breakthrough in lab-grown diamonds, which threatens Rho
 - On the nearly empty ship she becomes the social centre.
 
 **Connection to the meeting**
-- At a **family dinner** her father mentioned over dessert that a friend (a banker or the shipping line's owner) was talking about a "mysterious South African who's rented a whole ship to the Antarctic."
+- Her **parents had booked two tickets** for the Antarctic cruise months ago, long before the charter.
+- At a **family dinner** her father complained over dessert: a "mysterious South African" had rented the whole ship, and the company wanted to buy back their tickets. The parents didn't want to travel on a nearly empty ship anymore.
 - To her it was gossip. Robert, the quiet listener, caught it immediately.
-- She mentioned it **by chance, without knowing what it meant.**
+- Robert talked her into it ("a second honeymoon"), and **Julia begged her parents for the tickets.** Two weeks before departure the names on the tickets were changed.
+- She passed it on **by chance, without knowing what it meant.**
+- *Clue:* Frank notices in scene 1 that the names on the tickets were changed at short notice ("Family, the company said. A gift.").
 
 **Robert's secret**
 - She senses something is off, but can't name it.
@@ -139,8 +142,10 @@ Albert has made a secret breakthrough in lab-grown diamonds, which threatens Rho
 
 **Look**
 - Thin, with glasses he keeps pushing up and a cardigan under his uniform jacket. **Always slightly cold.**
+- Walks with a **wooden cane.** An illness limits his ability to walk (❓ which one; suggestion: childhood polio, common around 1950, just before the vaccine).
 
 **Backstory**
+- His illness is **the reason he wanted to become a doctor** in the first place.
 - Just finished medical school.
 - Took the ship job to see the world, and because he isn't 100% sure he wants to be a doctor for the next ten-plus years.
 

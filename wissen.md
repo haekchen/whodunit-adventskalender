@@ -10,7 +10,7 @@ What happens on the night of the murder (Lisa, Henry, Frank) is in [loesung.md](
 
 | # | Secret | Knows from the start | Learns before the murder | Suspects / rumour |
 |---|---|---|---|---|
-| 1 | **There's a secret meeting** | Rhodes, Albert, Robert (via Julia's dinner remark) | The rumour spreads to everyone (see below) | Julia: ambiguous |
+| 1 | **There's a secret meeting** | Rhodes, Albert, Robert (via the family dinner; takes over the parents' tickets) | The rumour spreads to everyone (see below) | Julia: ambiguous |
 | 2 | **What the meeting is about** (lab diamonds, money for silence) | Rhodes, Albert | Lisa (serves at the meeting), Robert (from Lisa) | Henry (from talking chemistry with Albert) |
 | 3 | **The suitcase holds diamonds** | Rhodes, Albert | Lisa (meeting), Robert, Sabrina (from Robert, without their origin) | — |
 | 4 | **Robert is blackmailing Albert / has the suitcase** | — | Robert, Albert, Rhodes (**before the murder, but the reader only learns this after it**) | — |

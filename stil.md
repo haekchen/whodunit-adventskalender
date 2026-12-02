@@ -122,6 +122,7 @@ The reader should **notice that something is a clue** but **not be able to read 
 | Robert's ink stain, his questions, his observant manner | — | Revealed as a journalist |
 | Henry & Frank's chess game | Scene 2 | Frank's gambling (details to come) |
 | Lisa's singing in the lounge | — | How Robert won her over |
+| Henry's wooden cane | Early (his look) | Murder night: its tapping draws Frank to the scene; Henry can't run and has to hide and watch |
 | Robert's broken watch | Murder night | Shows the real time of death. Dismissed as an overused trope. |
 | Robert's silver flask | — | None. **Stays barely mentioned**, never emphasised. |
 
