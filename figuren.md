@@ -1,7 +1,7 @@
 # Cast – Whodunit aboard the S.S. Albatros
 
 Working document for the characters of the advent calendar mystery.
-Plot, scenes and the identity of the killer are **not decided yet**.
+Scenes are **not structured yet**. The solution is in [loesung.md](loesung.md) (spoiler).
 
 ---
 

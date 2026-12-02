@@ -2,6 +2,7 @@
 
 Knowledge map **up to the night of the murder**. Characters: see [figuren.md](figuren.md), style: see [stil.md](stil.md).
 Points that aren't decided yet are marked ❓.
+What happens on the night of the murder (Lisa, Henry, Frank) is in [loesung.md](loesung.md).
 
 ---
 

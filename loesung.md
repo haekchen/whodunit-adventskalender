@@ -1,0 +1,108 @@
+# The solution – Whodunit aboard the S.S. Albatros
+
+⚠ **SPOILER. For the author only.** Characters: [figuren.md](figuren.md) · Style: [stil.md](stil.md) · Knowledge: [wissen.md](wissen.md)
+
+---
+
+## In one sentence
+
+**Lisa killed Robert, half by accident, out of a broken heart. Henry saw it and covers for her with a false time of death. Frank was there minutes later, took the suitcase, and knows the doctor is lying, but can't say so without exposing himself.**
+
+---
+
+## The trigger
+
+- Lisa gave Robert the secret of the meeting, out of love, in pillow talk.
+- Robert used it to blackmail Albert for the suitcase.
+- On the night of the murder she learns **why**: the diamonds are **for Julia**, to keep up the life Julia grew up with. Robert will never leave his wife.
+- What Lisa gave out of love, he uses for his wife. **She was the key, and never part of the future.**
+- First crack shortly before: the flirtation with Sabrina (❓ whether and how Lisa finds out). The breaking point: his commitment to Julia.
+
+## The killing
+
+- Robert and Lisa sneak away to a private spot on the **icy deck**.
+- ❓ *Suggestion:* the suitcase is there too, because Robert hid it there or is moving it. That's how Lisa sees it and asks who it's for.
+- Argument. Lisa **shoves** him. He slips on the ice, falls and hits his head.
+- **Half accident, half intent.** Lisa flees. She doesn't notice Henry.
+- She can almost convince herself it was an accident, so she is unreliable to herself too.
+
+---
+
+## Henry: the witness
+
+- Henry saw the two of them sneaking away. Jealousy made him follow them, and that's how he learns about the affair on the night of the murder.
+- He witnesses the killing. Lisa doesn't notice him.
+- **Out of love he starts covering it up** (e.g. removing traces of Lisa, making it look like a drunken fall).
+- **Frank approaches.** Henry has to hide and get away before he's finished.
+- Because of that, **Robert's broken watch stays on the body.** It shows the real time of death.
+
+### Henry's false time of death
+- The next morning Henry examines the body and gives a **later time of death**: one when Lisa was demonstrably somewhere else.
+- ❓ *Suggestion:* after the killing, Lisa goes somewhere with people (crew mess, bar) and **acts normal**. She's an actress, and that's her alibi without her planning it.
+- **The watch:** It shows the truth, but the trope is so overused that the reader won't believe it. Henry can use that: *"A broken watch? That's the oldest trick in the book. Anyone can set a watch."* The truth is out in the open and gets dismissed.
+
+### The cost of the cover-up
+- Henry's false time falls into a window when **someone else has no alibi**. That person becomes the prime suspect. ❓ Martin, Frank or Albert.
+- **It also makes Henry suspicious**: his nerves, his tells (sweating, glasses, fleeing into science), his eagerness about the time of death, maybe no alibi of his own for the false window.
+- Readers will suspect Henry, which is **half right**: he isn't the killer but the witness.
+
+---
+
+## Frank: the second witness to the scene
+
+- ❓ *Why he's nearby:* e.g. Sabrina told him about the suitcase (their bond of respect), or he's on his night round.
+- He finds the body minutes after the killing, and **the suitcase.** He takes it.
+- **He can't report the body:** he'd have to explain why he was there, and he has the suitcase. So he stays silent and lets someone else find the body in the morning. ❓ Who?
+- **When Henry announces the time of death, Frank knows he's lying**, because he saw the body earlier. But he can't say so without exposing himself.
+- Frank's dilemma: he knows the doctor is lying, so does he think Henry is the killer?
+
+---
+
+## Lisa's self-deception
+
+- Lisa knows when she left Robert.
+- Henry's later time of death offers her a comforting lie: **maybe Robert got up again, and someone else killed him later.**
+- She half believes it. Her narration after the murder is coloured by that hope, and she doesn't correct the doctor.
+- She doesn't know Henry saw anything.
+
+---
+
+## The cascade of unreliable narrators
+
+The reader first trusts every narrator. Then the narrators fall one after another:
+
+1. **Albert falls.** He narrates as if he still has the suitcase, keeping his bluff going for the reader too. Then it comes out that he had to give it to Robert. → *Narrators can lie.*
+   - Rhodes knew the truth all along (see [wissen.md](wissen.md)).
+2. **The suitcase is missing.** Who has it?
+3. **Frank falls.** He has the suitcase. His narration of the night doesn't hold, and he admits he found the body earlier.
+4. **That means Henry's time of death is wrong.** The spotlight turns to Henry. He looks like the killer.
+5. **The truth (reveal after door 24):** Henry is the witness and protector. Lisa did it.
+
+❓ Which of these steps happen before door 24, and which only in the reveal, is still to decide when structuring the scenes.
+
+---
+
+## Red herrings this creates
+
+| Who | Looks guilty because… | Truth |
+|---|---|---|
+| **Henry** | Nerves, false time of death, no alibi | Witness, covers out of love |
+| **Frank** | Has the suitcase, lies about the night | Thief, not killer |
+| **Albert** | Gun, lies about the suitcase | Bluffing out of fear |
+| **Person in the false time window** (❓) | No alibi when Henry says he died | Innocent, victim of the cover-up |
+| **Julia** | Saw Robert with Lisa and Sabrina | Innocent |
+| **Rhodes** | Knew about the blackmail before the murder | Innocent (of this murder) |
+| **Martin** | Anger, Robert hit on Sabrina | Innocent |
+
+---
+
+## Open points
+
+- Who falls into Henry's false time window: Martin, Frank or Albert?
+- Why is Frank near the scene?
+- Who finds the body in the morning?
+- Is the suitcase at the scene of the killing (and is that how Lisa learns it's for Julia)?
+- Does Lisa find out about Sabrina (first crack)?
+- Where is Lisa during the false time window (her unplanned alibi)?
+- What exactly does Henry remove or change before Frank comes?
+- Which reveals happen before door 24?

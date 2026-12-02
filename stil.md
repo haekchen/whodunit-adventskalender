@@ -122,6 +122,7 @@ The reader should **notice that something is a clue** but **not be able to read 
 | Robert's ink stain, his questions, his observant manner | — | Revealed as a journalist |
 | Henry & Frank's chess game | Scene 2 | Frank's gambling (details to come) |
 | Lisa's singing in the lounge | — | How Robert won her over |
+| Robert's broken watch | Murder night | Shows the real time of death. Dismissed as an overused trope. |
 | Robert's silver flask | — | None. **Stays barely mentioned**, never emphasised. |
 
 ---
@@ -132,7 +133,11 @@ The reader should **notice that something is a clue** but **not be able to read 
 - **One scene per door**, readable in about 3 minutes (roughly 400–700 words). *(suggestion)*
 - **First person throughout. The narrator changes from scene to scene.**
   - Each scene is told by **one** character. The narrator's name appears at the top of the scene.
-  - Each narrator **only knows what they could know**, and every narrator may hold something back. But a narrator **never lies outright to the reader** (fair play). This also applies to the killer when they narrate: they leave things out, but every sentence they say is true.
+  - Each narrator **only knows what they could know.**
+  - **Lisa is the main narrator** (she narrates most often).
+  - **Narrators are unreliable, and the reader doesn't know it at first.** They may lie, leave things out and deceive themselves.
+  - **Fair play:** every lie must be **detectable in hindsight**: contradicted by another narrator, a physical fact, or a small inconsistency. On a second read, the reader finds the cracks. Changing narrators is ideal for this: two characters describe the same moment, and the details don't match.
+  - **Late in the story a narrator is exposed as unreliable** (first Albert, then Frank). That shows the reader it's possible, and from then on they doubt every narrator.
   - The narrator's voice follows the voice table in section 2. The reader should know who is speaking within the first lines.
   - The tells in section 3 still apply: a narrator describes their own body **without explaining it**, and reads the others' tells, sometimes wrongly. (Henry doesn't say "I'm sweating because I love her." He says "The lounge was cold. My collar was damp anyway.")
   - **Robert can only narrate before his death.**
