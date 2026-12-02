@@ -228,9 +228,9 @@ Albert has made a secret breakthrough in lab-grown diamonds, which threatens Rho
 - Rich guests have always had their secrets, and **looking away is part of the job.**
 - That's why he notices Albert's gun and says nothing.
 
-**Gun**
-- Carries his own gun out of old veteran habit.
-- → **Two guns on board** (Albert's and Frank's), useful later for confusion and suspicion.
+**Veteran's understanding**
+- From his war experience, Frank understands a man who carries a gun "just in case." That's another reason he says nothing about Albert's.
+- Frank himself does **not** carry a gun (or at least it is never clearly stated).
 
 **Relationships**
 - **Henry:** daily chess game, the old man against the young one.

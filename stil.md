@@ -116,7 +116,6 @@ The reader should **notice that something is a clue** but **not be able to read 
 | Element | Planted in | Payoff |
 |---|---|---|
 | Albert's handgun | — | open |
-| Frank's handgun | — | open |
 | Frank's coin | — | Poker addiction (+ more?) |
 | Martin's miner's token | — | Rhodes recognises it? |
 | The suitcase of diamonds | — | open |
