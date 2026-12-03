@@ -86,7 +86,7 @@ Each door: ~400–700 words · **one real clue** · at most one frame hint (only
    - **Rhodes:** "Never looks at whoever is serving him. Useful."
    - **Albert:** "The case. Never more than an arm's length. Bosch? Check the name."
    - **Frank:** "Asks nothing. Coin over the knuckles. Plays cards?"
-   - **Henry:** "Kind. Reads *Science*. Watches the stewardess when he thinks no one is looking." (Robert sees it and doesn't care — his blind spot is what it *means*.)
+   - **Henry:** "Kind. Reads *Science*. Passed the lounge after midnight — the doctor in the corridor outside, no book, no reason. Said he couldn't sleep." (A tell, but **not stated**: Henry is just somewhere near where Lisa sings at night. Never "watches her". Robert notes it and moves on — his blind spot is what it *means*.)
    - **Martin:** "Brass token on a cord. Numbered."
    - **Sabrina:** "The mechanic. Wouldn't look at me."
 2. **Julia**, softer entries. She laughed at dinner and the whole empty room turned to her. "J. thinks this is a holiday. Let her."
