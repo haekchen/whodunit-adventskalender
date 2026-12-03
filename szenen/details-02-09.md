@@ -63,7 +63,7 @@ Each door: ~400–700 words · **one real clue** · at most one frame hint (only
 4. Henry can't help it and asks clever questions about high pressure. Albert's vanity beats his seasickness. *"Careful? My papers were careful because my editors are fools."* Then: *"Some results are not for journals, Doctor."* He turns his ring and stops talking.
 5. Henry puts it together quietly: carbon, pressure, a diamond magnate in a white suit. He doesn't say it. He talks to himself about lattice structures instead.
 6. **Robert** comes in for pills for Julia. Easy, likeable, makes Henry laugh. He asks Albert two polite questions and remembers both answers. Henry notices an ink stain on Robert's middle finger and files it under "writes letters." He likes him.
-7. Lisa puts her head in for aspirin, tired from a late night. Henry gives her the aspirin and the last of the ginger tea. His collar is damp. The infirmary is cold.
+7. Lisa puts her head in for aspirin, tired from a late night. Henry gives her the aspirin and the last of the ginger tea. No comment, no tells (kept small after door 1).
 
 **Lines**
 - Henry: *"Under enough pressure, anything turns into something else."* (meant as chemistry)
