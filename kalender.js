@@ -260,7 +260,7 @@
     const kopf = optionen.kopfzeile ? optionen.kopfzeile(n) : "Szene " + n + " · " + n + ". Dezember";
     dialog.innerHTML =
       '<article class="szene">' +
-      '<button type="button" class="szene-zu" aria-label="Schließen">×</button>' +
+      '<button type="button" class="szene-zu" aria-label="Schließen"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2L12 12M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>' +
       '<div class="szene-blatt">' +
       "<header>" +
       '<p class="szene-kopf">' + esc(kopf) + "</p>" +
