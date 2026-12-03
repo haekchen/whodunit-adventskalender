@@ -80,11 +80,11 @@ The coin went over my knuckles while I waited. Over and back. Over and back. An 
 
 "I don't read *Science*."
 
-"You should." He pushed up his glasses. "Someone has been putting carbon under pressure. Enormous pressure, tens of thousands of atmospheres. And heat. And the atoms just —" He moved a knight without looking. "They rearrange themselves. Into something else entirely."
+"You should." He pushed up his glasses. "Someone has been putting carbon under pressure. Enormous pressure, tens of thousands of atmospheres. And heat. And the atoms just…" He moved a knight without looking. "They rearrange themselves. Into something else entirely."
 
 "Into what?"
 
-"That's the interesting part. Nobody says it outright. There's a German at some laboratory in America. His last papers were very —" He searched for the word. "Careful. As if he were leaving something out."
+"That's the interesting part. Nobody says it outright. There's a German at some laboratory in America. His last papers were very…" He searched for the word. "Careful. As if he were leaving something out."
 
 I was interested. Honestly, I was. The boy talks about science the way some men talk about horses. His eyes light up. His hands move. He forgets to be cold.
 
@@ -122,7 +122,7 @@ He didn't answer straight away. He took off his glasses, cleaned them on his car
 
 "Someone."
 
-"A woman. I've — for a while now. I've thought about her for a while."
+"A woman. I've… for a while now. I've thought about her for a while."
 
 "Does she know?"
 
@@ -130,13 +130,13 @@ He didn't answer straight away. He took off his glasses, cleaned them on his car
 
 "Why not?"
 
-"Because she wouldn't —" He stopped. Started again. "She wouldn't feel the same. I'm fairly sure. I'm almost certain, actually."
+"Because she wouldn't…" He stopped. Started again. "She wouldn't feel the same. I'm fairly sure. I'm almost certain, actually."
 
 "Who is she?"
 
 He picked up one of my captured pawns and turned it in his fingers.
 
-"She's — it doesn't matter who. She's very —"
+"She's… it doesn't matter who. She's very…"
 
 He didn't finish.
 

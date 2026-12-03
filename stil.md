@@ -11,6 +11,7 @@ The rules every scene follows. Characters: see [figuren.md](figuren.md).
 - Short and clear. One thought per sentence.
 - Simple words. No nested clauses, no showing off.
 - If a sentence has to be read twice, rewrite it.
+- No em dashes (—) in the text. Use a comma instead. Broken-off speech gets an ellipsis (…). Scene titles may keep the em dash.
 - Rhythm comes from mixing short and very short, not from long sentences.
 
 > ✗ *Henry, who had not slept well because the ship had been rolling through the night, entered the lounge, where Frank was already waiting at the chessboard.*

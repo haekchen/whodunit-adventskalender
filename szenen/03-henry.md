@@ -44,7 +44,7 @@ He opened one eye. For a second the green went out of him.
 
 I sat down on the stool beside his bunk. I couldn't help it. I asked him about the press. The anvils. Whether the catalyst was still iron, or something new. He answered. At first in single words. Then in sentences. Then he was sitting halfway up, drawing a lattice in the air with one finger, and his seasickness had been forgotten by both of us.
 
-"Anybody can make grit," he said. "Grit is for drills. Grit is for industry. But to grow a stone. Clear. Large. A stone you could not tell apart from—"
+"Anybody can make grit," he said. "Grit is for drills. Grit is for industry. But to grow a stone. Clear. Large. A stone you could not tell apart from…"
 
 He stopped.
 
