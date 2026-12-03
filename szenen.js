@@ -48,37 +48,415 @@ window.KALENDER = {
   /* ── Die 24 Szenen ─────────────────────────────────────────────
      Jede Szene hat einen Titel und einen Text.
      Leere Zeilen im Text werden zu Absätzen.
-     Den Text zwischen die beiden ` (Backticks) schreiben.        */
+     *Wort* wird kursiv, eine Zeile nur mit --- wird zum Szenenwechsel.
+     Den Text zwischen die beiden ` (Backticks) schreiben.
+     Optional: audio: "szenen/audio/01-frank.mp3" → im Dialog erscheint
+     ein Player zum Vorlesen. Ohne audio gibt es keinen Player.    */
   szenen: [
   // ───────── Szene 1 ─────────
   {
-    titel: "Cupidatat aliqua",
+    titel: "Frank",
+    audio: "szenen/audio/01-frank.mp3",
     text: `
-Esse sit amet sunt duis adipiscing quis in sit anim commodo ut dolor consectetur. Ullamco amet et consectetur aute laboris sit sunt irure elit est labore velit velit. Est sit irure in exercitation sit labore dolor aute qui sed aliqua ullamco do duis elit irure. Aute sunt fugiat tempor adipiscing in irure velit incididunt quis adipiscing aute.
+The sea was black at five in the morning. Black, and very still.
 
-Sit voluptate ut ea fugiat duis laboris cupidatat ad aliquip in id aliquip quis enim et non. Nulla cupidatat et consectetur irure enim consequat ea deserunt minim. Aliqua reprehenderit amet elit commodo ullamco eiusmod occaecat minim do id ea ullamco dolor laborum.
+I had the bridge to myself. On any other voyage there would have been a helmsman beside me. A mate with a thermos. A boy from the radio room, asking about the weather. Not this time. This time it was me, the wheel, and the hum of the engines coming up through my boots.
 
-Irure non deserunt sunt ad minim nulla veniam reprehenderit ea in proident aliquip amet culpa consectetur. Ex nulla cillum amet sit excepteur nulla enim esse irure fugiat sunt. Aliqua pariatur nostrud deserunt cillum veniam ipsum est aliquip veniam eiusmod voluptate elit ea sit.
+Ushuaia was eight hours behind us. Ahead lay the Drake Passage. After that, the ice.
+
+I lit a cigarette and tapped the barometer. It had dropped overnight. Not much. Just enough to notice.
+
+Thirty-one years at sea teaches you to read weather the way you read a man across a card table. This morning the sky was clean. The water was flat. The wind had gone somewhere and hadn't come back. Everything looked fine.
+
+That was what I didn't like about it.
+
+The sea had a good hand. It was just waiting to show it.
+
+---
+
+Three weeks ago the company had called. The whole ship was chartered. Every cabin but one. A private party, they said. No name. The money came through a bank in London. The instructions came through a lawyer. The lawyer told me nothing I couldn't have read off the envelope.
+
+Then they sent the crew home. Paid leave, all of them. Stewards, deckhands, the second cook, the boys from the engine room. What was left of us fit around one table. Me. The doctor. A cook. A stewardess. And one mechanic who knew these engines better than the men who built them.
+
+The *Albatros* was made for a hundred guests. This voyage she carried a handful.
+
+They had come aboard late last night, after dark. I hadn't seen their faces. I'd seen their luggage. Good leather. Heavy trunks. And one small silver case that its owner wouldn't let the porter touch.
+
+I didn't ask. You don't ask. Rich people have their reasons, and their reasons are none of my business. That's half of this job. The other half is bringing them home again.
+
+The one cabin that wasn't chartered had been booked months ago, long before any of this. An older couple from London. The company couldn't cancel them without a lawsuit, so the cabin stayed theirs.
+
+Then, two weeks ago, the names on the tickets changed. A younger couple came aboard instead. Family, the company said. A gift.
+
+I wondered who gives away a cruise to a ghost ship. And who takes it.
+
+A floe slid past to starboard. Then another. Small ones. Grey in the half-light.
+
+I checked our course twice. Then I set the autopilot, the old gyro we call Iron Mike, and pinched out my cigarette.
+
+Seven o'clock. Time for chess. I remember that, because it was the last quiet morning we had.
+
+---
+
+The passenger lounge was built for dancing. Chandeliers. A bar long enough to sleep on. Forty armchairs in red velvet. This morning two of them were in use.
+
+I set up the board by the window. White for him. He always gets white. He insists it's fair, because I always lose anyway.
+
+I heard him before I saw him.
+
+Tap. A step. Tap. A step.
+
+You get to know that rhythm on a ship this quiet.
+
+Henry Ward came in with his stick and his cold hands and a magazine under his arm. He's twenty-five and looks younger. Thin as a pencil. His glasses slide down his nose whenever he looks at the board, which is often. He wears a grey cardigan under his uniform jacket, and he is always cold. Always.
+
+The stick is plain wood, dark with use. The handle is worn pale where his hand goes. He doesn't talk about why he needs it. I don't ask. See above.
+
+"Morning, Captain."
+
+"Doc."
+
+He hooked the stick over the arm of his chair and sat down carefully. Then he opened with the king's pawn. He always does.
+
+We've played every morning since he came aboard. I have won once. On my birthday, last month. He swears he didn't let me.
+
+He's a terrible liar. It's one of the things I like about him.
+
+---
+
+I play chess the way I play everything else. I watch the man, not the board. A man's face tells you what he's holding.
+
+Henry's face told me nothing. He wasn't thinking about me. He was thinking about the board, and the board doesn't care how you look at it.
+
+Chess has no bluffing.
+
+Maybe that's why I lose.
+
+The coin went over my knuckles while I waited. Over and back. Over and back. An old silver dollar, worn smooth. I've had it longer than I've had this ship.
+
+"Did you see the new *Science*?" Henry asked.
+
+"I don't read *Science*."
+
+"You should." He pushed up his glasses. "Someone has been putting carbon under pressure. Enormous pressure, tens of thousands of atmospheres. And heat. And the atoms just —" He moved a knight without looking. "They rearrange themselves. Into something else entirely."
+
+"Into what?"
+
+"That's the interesting part. Nobody says it outright. There's a German at some laboratory in America. His last papers were very —" He searched for the word. "Careful. As if he were leaving something out."
+
+I was interested. Honestly, I was. The boy talks about science the way some men talk about horses. His eyes light up. His hands move. He forgets to be cold.
+
+But his knight was sitting on a square where it attacked my rook and my queen at the same time. And I hadn't seen it coming.
+
+The coin stopped.
+
+"Shall we make it interesting?" I said.
+
+It came out before I thought about it. Henry laughed.
+
+"With what? My salary?"
+
+I laughed too. A second late.
+
+I moved my queen. Lost the rook. Looked at the board. Looked at him. He was gazing out of the window at the ice, his chin on his hand.
+
+He wasn't even looking at the game. And he was still beating me.
+
+"Can we play?" I said. It came out harder than I meant.
+
+He blinked. "Sorry. Sorry, Captain."
+
+"Your head's not even in the game, and you're still beating me."
+
+"It isn't." He paused. "In the game, I mean."
+
+"Then where is it?"
+
+---
+
+He didn't answer straight away. He took off his glasses, cleaned them on his cardigan, and put them back on. They slid down again at once.
+
+"There's someone," he said.
+
+"Someone."
+
+"A woman. I've — for a while now. I've thought about her for a while."
+
+"Does she know?"
+
+"No."
+
+"Why not?"
+
+"Because she wouldn't —" He stopped. Started again. "She wouldn't feel the same. I'm fairly sure. I'm almost certain, actually."
+
+"Who is she?"
+
+He picked up one of my captured pawns and turned it in his fingers.
+
+"She's — it doesn't matter who. She's very —"
+
+He didn't finish.
+
+The lounge was cold enough to see your breath near the windows. Henry's collar was dark with sweat.
+
+"Very what?" I said.
+
+"Alive," he said, finally. Then he went red to the ears, as if he had said something indecent.
+
+I didn't push any further. I'm not a cruel man. Not before breakfast, anyway.
+
+But I sat there and wondered. Ten minutes earlier, this boy had explained to me how atoms rearrange themselves under pressure. Fluently. Without taking a breath. He can tell you the name of every bone in your hand and what happens to each one when you break it.
+
+And he couldn't finish one sentence about a girl.
+
+He put the pawn down. Then he moved his queen, without looking.
+
+"Mate," he said. Quietly. Like an apology.
+
+---
+
+I went back up to the bridge before eight.
+
+Iron Mike had held the course. The sea was still flat. The sky was still clean.
+
+The barometer had dropped again.
+
+I put the coin back in my pocket. It sat next to an envelope from my bank. I hadn't opened that yet.
+
+It could wait. Most things can, at sea.
 `,
   },
   // ───────── Szene 2 ─────────
   {
-    titel: "Ex elit elit",
+    titel: "Lisa",
+    audio: "szenen/audio/02-lisa.mp3",
     text: `
-Exercitation anim officia ea consectetur eiusmod nisi exercitation aute magna deserunt sed sunt laboris. Magna pariatur ullamco veniam fugiat deserunt nostrud laborum labore do consectetur tempor do labore cillum labore. Ea culpa in tempor dolore aliqua lorem do. Duis quis voluptate irure ad est sed nulla qui commodo est voluptate esse fugiat.
+The crew mess on the *Albatros* has one long table, bolted to the floor. Forty chairs. That first morning, three of them were taken.
 
-Mollit officia cupidatat est officia fugiat proident aute exercitation exercitation exercitation exercitation adipiscing ex velit. Sit incididunt amet ut nisi eiusmod elit minim reprehenderit sit adipiscing lorem irure do. Adipiscing est quis voluptate ipsum amet officia ut voluptate nostrud do velit dolore laborum veniam reprehenderit.
+Martin sat at the end by the galley door, so he could get up for the coffee. Sabrina sat beside him, already in her coveralls. I sat across from them in my uniform, because I was on at eight and I hate to rush.
+
+Three people at a table for forty. In a film, that's the shot just before something happens.
+
+"Four guests," I said. "A whole ship for four guests. Who does that?"
+
+"Rich men," Martin said.
+
+He poured me coffee. That was all. With Martin, one sentence is a speech.
+
+"No, no, no. Rich men take a suite. Rich men bring a mistress and twelve suitcases." I put my cup down. "This is something else. A prince in exile. Or a bride who ran away from her wedding, and her father has sent men to bring her back."
+
+Sabrina looked at her plate. "We took on fuel for twice the distance."
+
+"What does that mean?"
+
+"Means we're going further. Or coming back slower. Or..."
+
+She didn't finish. She never does, unless it's about engines.
+
+Her rag was hanging out of the pocket of Martin's apron. Not her pocket. His. I looked at it, then at my coffee, and I smiled into the cup. On a ship everybody knows everything. The trick is to know it politely.
+
+Then, from the corridor: tap. A step. Tap. A step.
+
+Henry came in late, with his stick and a magazine under his arm. His cheeks were pink from the cold upstairs.
+
+"Sorry. Chess ran long."
+
+"Did you win?" I asked.
+
+"I always win. That's why it runs long. The captain doesn't like to lose quickly." He hooked his stick over a chair and sat down next to Martin. "What are we talking about?"
+
+"The guests," I said. "I say it's a runaway bride."
+
+"Hm." He buttered his toast. He took his time with it, the way he takes his time with everything that isn't a person. "Nobody pays for ninety-six empty beds to be comfortable. You pay for that to be alone."
+
+"So?"
+
+"So it isn't a holiday." He took a bite. "It's a meeting."
+
+Nobody said anything for a moment. Martin stopped stirring his coffee.
+
+"A meeting." I threw up my hands. "Henry. You've ruined it. A meeting is the most boring thing in the world."
+
+He laughed. "Your bride would need a very big wedding, Lisa. That's all I'm saying."
+
+Then he opened his magazine and started telling Martin about carbon. Martin listened the way a wall listens. I went up to set the tables.
+
+---
+
+The dining room seats a hundred and twenty. For lunch I laid one table. It looked like a little island in a sea of white cloth.
+
+Mr. Rhodes came in first. A white suit. In Antarctica. *Dios mío.* Silver hair, a cigar, and the walk of a man who has never once waited for a door to open. He didn't ask my name. He called me "the pretty one" and pointed at his glass.
+
+Then the German. Dr. Bosch. Bald, a little moustache, a bow tie so stiff it could stand up without him. He had a small silver case with him and put it on the chair beside him, like a guest. When I reached across to pour his water, he put his hand flat on top of it.
+
+"Do not touch that."
+
+"I wasn't going to, sir."
+
+He tasted the soup. "It's cold."
+
+"It's vichyssoise, sir. It's meant to be."
+
+He looked at me as if I had invented cold soup to insult him personally.
+
+The young couple came in last. The Ashbys. He held the door for her, and she came through it laughing at something he had said. Dark blue dress. Pearls. She smelled of lilies, the expensive kind that don't grow anywhere near the sea.
+
+"You must be Lisa," she said, before I could open my mouth. "Thank you. You're very kind."
+
+I was charmed. Of course I was. In my whole life, guests have called me *miss*, or *girl*, or nothing at all.
+
+Later she asked me to thank Martin for the soup. By name. And to tell Sabrina the cabin heating was working beautifully now. Sabrina never comes up from the engine room. I don't think any of the guests had seen her once.
+
+I thought: what a lovely woman. She takes an interest.
+
+Her husband hardly said a word through the whole meal. He let her talk, and Mr. Rhodes talk, and even Dr. Bosch talk, which nobody else managed. He just sat there and listened, turning his glass slowly by the stem.
+
+Once, when I looked up from the bread basket, he was already looking at me.
+
+---
+
+At night the lounge belongs to me.
+
+Forty red armchairs. Chandeliers turned down low. The bar to polish, a hundred glasses to dry. Nobody to see.
+
+So I sing. I always have. An old bolero my mother used to sing in the kitchen in Valparaíso, too slow and too sad. I sang it to the chandeliers. I sang it to the empty chairs. I put my hand on my heart for the last line, because there is no point singing a bolero if you don't put your hand on your heart.
+
+Then I bowed to nobody, and somebody said:
+
+"What were you thinking about?"
+
+I nearly dropped the glass.
+
+He was in the armchair in the far corner, where the lamp was off. Mr. Ashby. I had no idea how long he had been there. Long enough.
+
+"I'm sorry, sir. I didn't know anyone..."
+
+"Don't be sorry. Just now. When you sang. What were you thinking about?"
+
+I gave him the answer from a film first. Love, the sea, something like that. He waited. He didn't say anything, he just waited, and somehow I heard myself tell him the truth.
+
+Buenos Aires. A real stage, with a real curtain. My name outside, in lights, spelled right.
+
+"Buenos Aires," he said, slowly. "And after that?"
+
+"Everywhere."
+
+"Everywhere," he said, as if he wanted to remember the word exactly. Then he stood up, wished me goodnight, and went.
+
+He didn't touch me. He didn't even shake my hand.
+
+You'll want to know when it started. It started there.
 `,
   },
   // ───────── Szene 3 ─────────
   {
-    titel: "Aute sit",
+    titel: "Henry",
+    audio: "szenen/audio/03-henry.mp3",
     text: `
-Ex enim consectetur do adipiscing sint minim sint dolore ex culpa nulla eiusmod consequat ipsum. Est est consequat quis do nulla duis anim ipsum occaecat consequat. Esse officia consectetur nulla qui dolore consequat quis anim eiusmod veniam cupidatat. Duis duis cupidatat commodo minim velit labore voluptate proident non occaecat. Proident et sunt exercitation sint proident labore incididunt consequat ea veniam. Ipsum non magna ex dolore incididunt nulla reprehenderit.
+The Drake Passage is the roughest water on earth. That isn't a figure of speech. Nothing stands between the Pacific and the Atlantic down there. No land to break the waves. They come round the bottom of the world and keep coming.
 
-Proident id excepteur veniam laborum quis consectetur labore adipiscing labore ex incididunt minim ut ex. Mollit voluptate culpa lorem ex anim esse veniam proident esse consectetur culpa cillum elit anim nostrud non. Ex deserunt tempor laboris non velit minim consectetur proident est excepteur. Aliquip exercitation sint est consectetur excepteur eiusmod eiusmod sed ipsum do in mollit aliquip. Do voluptate sunt reprehenderit ex cillum id veniam do aute aute sed ipsum lorem proident excepteur esse adipiscing.
+We were in it by the second morning.
 
-Officia incididunt sunt officia ut ipsum dolore ut aliqua commodo et occaecat in ad. Duis ullamco culpa sed sit anim sint veniam mollit aliquip cillum in. Ullamco sunt anim deserunt commodo sed duis do consequat commodo ipsum officia nisi cupidatat tempor reprehenderit. Cupidatat proident do tempor do ex voluptate excepteur.
+The infirmary has six bunks. By ten o'clock, four were full. That made it the busiest room on the ship.
+
+I like the infirmary in a storm. Everything has a place, and everything in its place is strapped down. The bottles sit in racks. The instruments sit in trays with lips around the edge. You hold the rail with one hand and do your work with the other.
+
+Everyone else on board was learning to walk that day. I'd had practice.
+
+---
+
+The worst patient was in bunk two.
+
+He was green. Properly green, the colour of old pea soup. He was sweating through a starched collar he refused to take off. And he was polite in the way some men are polite when they would like you dead.
+
+"This is intolerable," he said. "Is there nothing you can give me?"
+
+"There is. You won't like it."
+
+"I don't like any of this."
+
+He had brought a small silver case down with him. It lay on the blanket next to him, and his hand lay on the handle. Every time the ship rolled, the hand closed.
+
+I wrote his name on the card. *Bosch, A.* Then I stopped and looked at it.
+
+I knew that name. I had read it a dozen times. Short papers, very dense, on carbon under extreme pressure. Fifty thousand atmospheres. Fourteen hundred degrees. The man who wrote them knew more about what happens to carbon than anyone alive. And for two years now, he'd been writing less and less.
+
+"Dr. Bosch," I said. "The Dr. Bosch? High-pressure synthesis?"
+
+He opened one eye. For a second the green went out of him.
+
+"You read the literature."
+
+"Every month. The last paper especially. You stopped right before the interesting part."
+
+"Did I."
+
+"The growth rates. You gave figures for the small crystals and nothing for the large ones. It was very..." I looked for a polite word. "Careful."
+
+"Careful." He gave a short laugh, without much breath behind it. "My papers are careful, Doctor, because my editors are fools. And my employers are worse."
+
+I sat down on the stool beside his bunk. I couldn't help it. I asked him about the press. The anvils. Whether the catalyst was still iron, or something new. He answered. At first in single words. Then in sentences. Then he was sitting halfway up, drawing a lattice in the air with one finger, and his seasickness had been forgotten by both of us.
+
+"Anybody can make grit," he said. "Grit is for drills. Grit is for industry. But to grow a stone. Clear. Large. A stone you could not tell apart from—"
+
+He stopped.
+
+He looked at me. He looked at the case. He turned the ring on his finger once, all the way round.
+
+"Some results," he said, "are not for journals."
+
+Then he lay back down and closed his eyes, and he was green again.
+
+---
+
+I went to the dispensary and measured out his dose. The ship dropped into a trough. Bottles chimed in their racks. I held the rail and thought.
+
+Carbon. Pressure. A man who used to publish and stopped. A silver case he wouldn't let go of, even while he was being sick.
+
+And a whole ship chartered for four guests. I had called it a meeting at breakfast, to tease Lisa. It didn't feel like a joke anymore.
+
+I didn't say any of it. Not to anyone. It was a theory, and theories are cheap. I told myself it was the most interesting thing on the ship.
+
+---
+
+At eleven, Mr. Ashby put his head round the door.
+
+"Sorry. Is this where the drowning go?"
+
+"Only the ones who can still walk."
+
+He laughed. He had a good laugh. Quiet, but it made you want to hear it again.
+
+"My wife," he said. "She's asked me to tell you she's dying. She'd also like it on record that this cruise was my idea."
+
+I gave him two tablets in an envelope and told him to make her drink water, even if she threw it straight back up. He listened carefully. He repeated it back to me. Two tablets, water, even if.
+
+While I wrote the label, he stood by bunk two and talked to Dr. Bosch. Two questions, very polite. Where he lived. Where he worked. I don't think anyone had asked Dr. Bosch a polite question all morning. He answered both.
+
+When Mr. Ashby took the envelope, I saw his hand. There was an ink stain on his middle finger. Deep, old, the kind you get from a fountain pen that leaks. A man who writes a lot of letters home, I thought.
+
+I'm a doctor. I notice hands. I'm afraid that's all it was.
+
+He thanked me and said I should come and play cards with them, when the sea let us. I said I would. I meant it. I liked him.
+
+---
+
+In the afternoon Lisa came by for aspirin. Her head, she said. She'd been up late. She was humming, but quietly, as if even that hurt.
+
+I gave her the aspirin, and the last of the ginger tea.
+
+---
+
+The storm went on all night.
+
+I lay in my bunk with the light off and listened to the ship. The groan of the hull. The engines labouring up each wave and coasting down the other side.
+
+I kept thinking about carbon. About how ordinary it is. Soot. Pencil lead. The black on the bottom of a pan. And how, if you press it hard enough and long enough, the atoms give up. They let go of everything they were. And they become something else. Something hard and clear, and very valuable.
+
+I thought it was the most interesting thing on the ship.
+
+I was wrong about that.
 `,
   },
   // ───────── Szene 4 ─────────

@@ -19,6 +19,7 @@ Die Seite ist rein statisch und läuft auf GitHub Pages.
 ## szenen.js bearbeiten
 
 - **Die 24 Szenen**: Text der einzelnen Türchen.
+  Optional `audio: "szenen/audio/01-frank.mp3"`: Dann zeigt die Szene einen Player zum Anhören (MP3 in `szenen/audio/` legen).
 - **`schiff`**: Name des Dampfboots (Überschrift).
 - **`vorschau`**: `true` = Testmodus: unten erscheint eine Testleiste, alle Türchen
   lassen sich öffnen und ein Datum lässt sich simulieren.

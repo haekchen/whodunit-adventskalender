@@ -284,6 +284,26 @@
     font-family: var(--f-display); font-weight: 600; float: left;
     font-size: 3.4em; line-height: 0.85; padding: 0.06em 0.08em 0 0; color: var(--rotbraun);
   }
+  /* Szenenwechsel (--- im Text) */
+  .szenenwechsel { border: 0; margin: 0.4em 0 1.1em; overflow: visible; text-align: center; color: var(--tinte-hell); }
+  .szenenwechsel::before { content: "⁂"; font-family: var(--f-display); font-size: 1.3rem; }
+  /* Vorlese-Player unter dem Titel */
+  .szene-audio {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    font-family: var(--f-mono); font-size: 0.74rem; letter-spacing: 0.04em; color: var(--tinte-hell);
+  }
+  .szene-audio button {
+    min-width: 40px; height: 32px; padding: 0 9px;
+    border: 1.5px solid rgba(58, 39, 22, 0.7); border-radius: 16px;
+    background: radial-gradient(circle at 35% 30%, #fffbea, var(--papier) 70%);
+    box-shadow: 0 1px 0 rgba(255, 250, 230, 0.6) inset, 0 1px 3px rgba(30, 18, 8, 0.3);
+    color: var(--tinte); font: inherit; cursor: pointer;
+  }
+  .szene-audio .audio-spielen { color: var(--rotbraun); font-size: 0.9rem; }
+  .szene-audio button:hover, .szene-audio button:focus-visible { background: var(--papier-tief); outline: none; box-shadow: 0 0 0 3px rgba(122, 51, 32, 0.55); }
+  .szene-audio input { flex: 1 1 120px; min-width: 0; margin: 0; accent-color: var(--rotbraun); cursor: pointer; }
+  .szene-audio input:focus-visible { outline: 2px solid var(--rotbraun); outline-offset: 3px; }
+  .szene-audio .audio-zeit { font-variant-numeric: tabular-nums; white-space: nowrap; }
   /* Schließen-Knopf: klebt beim Scrollen oben rechts im Dialog, nimmt keinen Platz ein */
   .szene-zu {
     --zu-abstand: clamp(18px, 2.6vw, 30px);

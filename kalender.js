@@ -109,7 +109,9 @@
     return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
   function absaetze(text) {
-    return String(text).trim().split(/\n\s*\n/).map((p) => "<p>" + esc(p.trim()).replace(/\n/g, "<br>") + "</p>").join("");
+    // *kursiv* und eine Zeile "---" (Szenenwechsel); erst escapen, dann <em> einsetzen
+    return String(text).trim().split(/\n\s*\n/).map((p) => p.trim() === "---" ? '<hr class="szenenwechsel">' :
+      "<p>" + esc(p.trim()).replace(/\*([^*\n]+)\*/g, "<em>$1</em>").replace(/\n/g, "<br>") + "</p>").join("");
   }
   async function sha256(text) {
     const daten = new TextEncoder().encode(text);
@@ -248,9 +250,13 @@
       dialog = document.createElement("dialog");
       dialog.className = "szene-dialog";
       dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
-      dialog.addEventListener("close", () => { if (optionen.beimSchliessen) optionen.beimSchliessen(); });
+      dialog.addEventListener("close", () => {
+        audioStoppen();
+        if (optionen.beimSchliessen) optionen.beimSchliessen();
+      });
       document.body.appendChild(dialog);
     }
+    audioStoppen(); // ein entferntes <audio> spielt sonst weiter
     const kopf = optionen.kopfzeile ? optionen.kopfzeile(n) : "Szene " + n + " · " + n + ". Dezember";
     dialog.innerHTML =
       '<article class="szene">' +
@@ -259,15 +265,55 @@
       "<header>" +
       '<p class="szene-kopf">' + esc(kopf) + "</p>" +
       "<h2>" + esc(s.titel) + "</h2>" +
+      (s.audio ? audioHtml(s.audio) : "") +
       "</header>" +
       '<div class="szene-text">' + absaetze(s.text) + "</div>" +
       (n === 24 ? tag24Html() : "") +
       "</div></article>";
     dialog.querySelector(".szene-zu").addEventListener("click", () => dialog.close());
     if (n === 24) tag24Verdrahten(dialog);
+    if (s.audio) audioVerdrahten(dialog.querySelector(".szene-audio"));
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
     dialog.querySelector(".szene").scrollTop = 0;
+  }
+
+  /* ── Vorlese-Player im Szenen-Dialog ── */
+  function audioStoppen() {
+    if (dialog) dialog.querySelectorAll("audio").forEach((a) => a.pause());
+  }
+  function audioHtml(datei) {
+    return '<div class="szene-audio">' +
+      '<audio preload="metadata" src="' + esc(datei) + '"></audio>' +
+      '<button type="button" data-schritt="-15" aria-label="15 Sekunden zurück">−15</button>' +
+      '<button type="button" class="audio-spielen" aria-label="Abspielen">▶︎</button>' +
+      '<button type="button" data-schritt="15" aria-label="15 Sekunden vor">+15</button>' +
+      '<input type="range" min="0" max="0" step="1" value="0" aria-label="Position in der Aufnahme">' +
+      '<span class="audio-zeit">0:00 / 0:00</span>' +
+      "</div>";
+  }
+  function audioVerdrahten(box) {
+    const a = box.querySelector("audio"), spielen = box.querySelector(".audio-spielen");
+    const balken = box.querySelector("input"), zeit = box.querySelector(".audio-zeit");
+    const mmss = (t) => Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
+    const dauer = () => (isFinite(a.duration) ? a.duration : 0);
+    const zeigen = () => {
+      balken.max = Math.floor(dauer());
+      balken.value = a.currentTime;
+      zeit.textContent = mmss(a.currentTime) + " / " + mmss(dauer());
+      balken.setAttribute("aria-valuetext", zeit.textContent);
+    };
+    const knopf = () => {
+      spielen.textContent = a.paused ? "▶︎" : "❚❚";
+      spielen.setAttribute("aria-label", a.paused ? "Abspielen" : "Pause");
+    };
+    ["loadedmetadata", "durationchange", "timeupdate", "seeked"].forEach((e) => a.addEventListener(e, zeigen));
+    ["play", "pause"].forEach((e) => a.addEventListener(e, knopf));
+    spielen.addEventListener("click", () => (a.paused ? a.play().catch(() => hinweis("Die Aufnahme lässt sich nicht abspielen.")) : a.pause()));
+    box.querySelectorAll("[data-schritt]").forEach((b) => b.addEventListener("click", () => {
+      a.currentTime = Math.max(0, Math.min(dauer(), a.currentTime + Number(b.dataset.schritt)));
+    }));
+    balken.addEventListener("input", () => { a.currentTime = Number(balken.value); });
   }
 
   /* ── Hinweis-Toast ── */
