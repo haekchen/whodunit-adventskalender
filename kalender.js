@@ -109,9 +109,16 @@
     return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
   function absaetze(text) {
-    // *kursiv* und eine Zeile "---" (Szenenwechsel); erst escapen, dann <em> einsetzen
-    return String(text).trim().split(/\n\s*\n/).map((p) => p.trim() === "---" ? '<hr class="szenenwechsel">' :
-      "<p>" + esc(p.trim()).replace(/\*([^*\n]+)\*/g, "<em>$1</em>").replace(/\n/g, "<br>") + "</p>").join("");
+    // **fett**, *kursiv*, ~~durchgestrichen~~, eine Zeile "---" (Szenenwechsel) und ein Absatz nur aus █-Zeilen
+    // (geschwärzt: ein Balken pro Zeile, so lang wie die Zeile); erst escapen, dann Tags einsetzen
+    return String(text).trim().split(/\n\s*\n/).map((p) => {
+      p = p.trim();
+      if (p === "---") return '<hr class="szenenwechsel">';
+      if (/^[█\s]+$/.test(p)) return '<p class="geschwaerzt" role="img" aria-label="Several lines crossed out">' +
+        p.split(/\n/).map((z) => '<span style="width:' + Math.min(z.trim().length * 2.6, 100) + '%"></span>').join("") + "</p>";
+      return "<p>" + esc(p).replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>").replace(/\*([^*\n]+)\*/g, "<em>$1</em>")
+        .replace(/~~([^~\n]+)~~/g, "<s>$1</s>").replace(/\n/g, "<br>") + "</p>";
+    }).join("");
   }
   async function sha256(text) {
     const daten = new TextEncoder().encode(text);

@@ -301,6 +301,12 @@
   /* Szenenwechsel (--- im Text) */
   .szenenwechsel { border: 0; margin: 0.4em 0 1.1em; overflow: visible; text-align: center; color: var(--tinte-hell); }
   .szenenwechsel::before { content: "⁂"; font-family: var(--f-display); font-size: 1.3rem; }
+  /* Beginnt die Szene mit einer fetten Überschrift (Notizbuch), keine Initiale */
+  .szene-text p:first-child:has(> strong:only-child)::first-letter {
+    font: inherit; float: none; padding: 0; color: inherit;
+  }
+  /* Geschwärzte Zeilen (Absatz nur aus █ im Text) */
+  .geschwaerzt span { display: block; height: 1.05em; margin: 0.3em 0; background: #1b1b1f; border-radius: 3px 1px 4px 2px; }
   /* Vorlese-Player unter dem Titel */
   .szene-audio {
     display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
