@@ -34,11 +34,9 @@ He knew everything. The stones. The press. Mr. Rhodes, and the sum, and what the
 
 His terms were simple. The case, or the story. The story would go to his old newspaper, and from there to every newspaper. My employers would read it. Mr. Rhodes would read it. Everyone would read it, and I would be finished in an afternoon.
 
-Above us, on the promenade deck, a window stood open. Cigar smoke came out of it and down over the stern. I remember that, because I detest cigars and the wind was bringing it straight to me. The ship has a hundred windows and someone always leaves one open. The cold costs fuel. Nobody here cares about fuel.
+I let him finish. It was not a pleasant place to listen. The wind came round the stern in gusts. The engines are loudest there, a dull thumping under the boards. Someone above us had left a window open, and somebody's cigar came down on the wind. Everything about that morning offended me.
 
-I let him finish.
-
-Then I told him he could go to the devil. *Zum Teufel*, I said, because in English it does not have the same weight. I told him that a man who earns his living from keyholes should take care which doors he listens at. I told him that I had dealt with greater men than a scribbler on his honeymoon, and that I would not be spoken to in this way.
+Then I told him he could go to the devil. *Zum Teufel*, I said. I told him that a man who earns his living from keyholes should take care which doors he listens at. I told him that I had dealt with greater men than a scribbler on his honeymoon, and that I would not be spoken to in this way.
 
 Then I turned and walked off, and left him standing at the rail.
 
