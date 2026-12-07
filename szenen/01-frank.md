@@ -80,11 +80,11 @@ The coin went over my knuckles while I waited. Over and back. Over and back. An 
 
 "I don't read *Science*."
 
-"You should." He pushed up his glasses. "Someone has been putting carbon under pressure. Enormous pressure, tens of thousands of atmospheres. And heat. And the atoms just…" He moved a knight without looking. "They rearrange themselves. Into something else entirely."
+"You should." He pushed up his glasses. "There's a paper on graphite. Pressed at fifty kilobars, fifteen hundred degrees, with molten metal as a solvent." He moved a knight without looking. "Graphite is soft because its layers slide over each other. Squeeze it hard enough and the layers give up. They lock into a cubic lattice instead."
 
 "Into what?"
 
-"That's the interesting part. Nobody says it outright. There's a German at some laboratory in America. His last papers were very…" He searched for the word. "Careful. As if he were leaving something out."
+"That's the interesting part. Nobody says it outright. They've made grit like that for fifteen years, for drill bits. But there's a German at an industrial lab in America whose last papers were very…" He searched for the word. "Careful. As if he were leaving something out."
 
 I was interested. Honestly, I was. The boy talks about science the way some men talk about horses. His eyes light up. His hands move. He forgets to be cold.
 

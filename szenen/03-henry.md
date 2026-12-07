@@ -22,11 +22,11 @@ He was green. Properly green, the colour of old pea soup. He was sweating throug
 
 "I don't like any of this."
 
-He had brought a small silver case down with him, not unlike the emergency case on the shelf by my door. It lay on the blanket next to him, and his hand lay on the handle. Every time the ship rolled, the hand closed.
+He had brought a small silver case down with him, not unlike my emergency case. It lay on the blanket next to him, and his hand lay on the handle. Every time the ship rolled, the hand closed.
 
 I wrote his name on the card. *Bosch, A.* Then I stopped and looked at it.
 
-I knew that name. I had read it a dozen times. Short papers, very dense, on carbon under extreme pressure. Fifty thousand atmospheres. Fourteen hundred degrees. The man who wrote them knew more about what happens to carbon than anyone alive. And for two years now, he'd been writing less and less.
+I knew that name. I had read it a dozen times. Short papers, very dense, on the conversion of graphite at high pressure. Phase diagrams. Solvent catalysts. Growth rates at fifty-five kilobars. The man who wrote them knew more about what happens to carbon than anyone alive. And for two years now, he'd been writing less and less.
 
 "Dr. Bosch," I said. "The Dr. Bosch? High-pressure synthesis?"
 
@@ -42,7 +42,7 @@ He opened one eye. For a second the green went out of him.
 
 "Careful." He gave a short laugh, without much breath behind it. "My papers are careful, Doctor, because my editors are fools. And my employers are worse."
 
-I sat down on the stool beside his bunk. I couldn't help it. I asked him about the press. The anvils. Whether the catalyst was still iron, or something new. He answered. At first in single words. Then in sentences. Then he was sitting halfway up, drawing a lattice in the air with one finger, and his seasickness had been forgotten by both of us.
+I sat down on the stool beside his bunk. I couldn't help it. I asked him about the press. Whether he still used an iron-nickel solvent. How he held the temperature steady for days at a time, when everyone else lost their crystals after hours. He answered. At first in single words. Then in sentences. Then he was sitting halfway up, drawing a lattice in the air with one finger, and his seasickness had been forgotten by both of us.
 
 "Anybody can make grit," he said. "Grit is for drills. Grit is for industry. But to grow a stone. Clear. Large. A stone you could not tell apart from…"
 
@@ -58,7 +58,7 @@ Then he lay back down and closed his eyes, and he was green again.
 
 I went to the dispensary and measured out his dose. The ship dropped into a trough. Bottles chimed in their racks. I held the rail and thought.
 
-Carbon. Pressure. A man who used to publish and stopped. A silver case he wouldn't let go of, even while he was being sick.
+Graphite. A press. A man who used to publish and stopped. A silver case he wouldn't let go of, even while he was being sick.
 
 And a whole ship chartered for four guests. I had called it a meeting at breakfast, to tease Lisa. It didn't feel like a joke anymore.
 
@@ -98,7 +98,7 @@ The storm went on all night.
 
 I lay in my bunk with the light off and listened to the ship. The groan of the hull. The engines labouring up each wave and coasting down the other side.
 
-I kept thinking about carbon. About how ordinary it is. Soot. Pencil lead. The black on the bottom of a pan. And how, if you press it hard enough and long enough, the atoms give up. They let go of everything they were. And they become something else. Something hard and clear, and very valuable.
+I kept thinking about graphite. About how ordinary it is. Pencil lead. The grey on your fingers after an exam. And how, if you press it hard enough and long enough, the atoms give up. They let go of everything they were. And they become something else. Something hard and clear, and very valuable.
 
 I thought it was the most interesting thing on the ship.
 
