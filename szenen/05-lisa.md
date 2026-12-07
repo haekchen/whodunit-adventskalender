@@ -18,7 +18,7 @@ Mr. Ashby stood at the rail beside her. She had her arm through his. He was look
 
 He didn't look at me once.
 
-That was right. That was how it should be. In the films the lovers never look at each other in public. That's how you know.
+That was right. That was how it should be. In the films they never look at each other in public. That's how you know.
 
 I took the coffee tray back inside.
 
@@ -102,7 +102,7 @@ They talked as if I were one.
 
 Dr. Bosch turned the ring on his finger. Once, all the way round.
 
-"My employers pay me a clerk's wage," he said. "Whatever I discover, they will take the credit. Their name on the patent. My name nowhere." He said it very flat, as if he had said it to himself many times. "You are offering a sum I would need three lives to earn."
+"My employers pay me a clerk's wage," he said. "Whatever I discover, they will take the credit. Their name on the patent. My name nowhere." He said it very flat, as if he had said it to himself many times. "Offer me a sum I would need three lives to earn and nobody will hear of my breakthrough."
 
 Mr. Rhodes smiled.
 
@@ -130,11 +130,7 @@ He said it very kindly. I don't know why it made me cold.
 
 "The samples stay with me until the money has cleared."
 
-"You don't trust me."
-
-"I don't trust anyone. It is a habit of my country." Dr. Bosch put his hand flat on the case. "Of my old country."
-
-Mr. Rhodes drew on his cigar. "Then show me."
+Mr. Rhodes drew on his cigar. "Okay, then show me."
 
 Dr. Bosch put the silver case on the table and unlocked it with a small key from his watch chain. Before he lifted the lid, he looked at me.
 
