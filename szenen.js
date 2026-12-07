@@ -553,6 +553,7 @@ I shouldn't.
   // ───────── Szene 5 ─────────
   {
     titel: "Lisa",
+    audio: "szenen/audio/05-lisa.mp3",
     text: `
 The morning after the storm was like the first morning of a new film.
 
