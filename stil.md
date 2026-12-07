@@ -132,7 +132,7 @@ The reader should **notice that something is a clue** but **not be able to read 
 ## 8. Format for the calendar
 
 - **Language: English.**
-- **One scene per door**, readable in about 3 minutes (roughly 400–700 words). *(suggestion)*
+- **One scene per door**, roughly 1,000–2,000 words. Going over is fine.
 - **Frame (revealed only in door 24): every scene is a testimony to the police in Port Stanley (Falkland Islands)**, given after the voyage. Narrators speak in the past tense to someone listening. They never name the listener until door 24.
   - **Exception: Robert.** He is dead and can't testify. If his scene exists, it is **his notebook**, filed as evidence.
   - **Seed the frame very subtly**, throughout the texts: at most one hint per scene, and **only in what the narrator says**. Never physical hints of the interview room (no "Could I have some water? Thank you.").
