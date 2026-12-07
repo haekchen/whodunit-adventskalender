@@ -22,7 +22,7 @@ He was green. Properly green, the colour of old pea soup. He was sweating throug
 
 "I don't like any of this."
 
-He had brought a small silver case down with him. It lay on the blanket next to him, and his hand lay on the handle. Every time the ship rolled, the hand closed.
+He had brought a small silver case down with him, not unlike the emergency case on the shelf by my door. It lay on the blanket next to him, and his hand lay on the handle. Every time the ship rolled, the hand closed.
 
 I wrote his name on the card. *Bosch, A.* Then I stopped and looked at it.
 
