@@ -464,6 +464,7 @@ I was wrong about that.
   // ───────── Szene 4 ─────────
   {
     titel: "Robert",
+    audio: "szenen/audio/04-robert.mp3",
     text: `
 **Day 1, 9 a.m.**
 
