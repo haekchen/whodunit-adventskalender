@@ -917,6 +917,7 @@ Everybody on that ship was carrying something. I just didn't know yet what mine 
   // ───────── Szene 7 ─────────
   {
     titel: "Lisa",
+    audio: "szenen/audio/07-lisa.mp3",
     text: `
 I lay in my bunk and listened to the ice. It had been knocking on the hull for an hour, softly, like someone at a door. I knew all its sounds by now. The little taps, the long scrape, the bump that made the cup jump on the shelf.
 
