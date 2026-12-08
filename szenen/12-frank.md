@@ -60,7 +60,9 @@ Mr. Rhodes raised his glass to me from across the room. White suit, silver hair,
 
 I said I'd eaten. I hadn't. He waved at the chair beside him, and somehow I was sitting in it.
 
-Martin brought the dessert. Some sort of tart, with cream. He set it down in front of me without a word and went back to the galley.
+Lisa brought the dessert. Some sort of tart, with cream. She set it down in front of me with a little smile and went on round the table. She was humming. Something slow, under her breath. A girl in a good mood, I thought. At least somebody was.
+
+There was no sign of the cook. The galley door stood open, and nothing moved behind it.
 
 Rhodes watched me pick up the fork.
 
@@ -104,7 +106,7 @@ Mr. Rhodes talked about Kimberley. The heat there. The dust. Shafts so deep a ma
 
 "You have to be firm with the men," he said. "It's the only thing they understand."
 
-Martin had come for the plates. He stood beside my chair a moment longer than he needed to. Then he took them and went back to the galley.
+Martin was back, from wherever he'd been. He came for the plates. He stood beside my chair a moment longer than he needed to. Then he took them and went back to the galley.
 
 After that Rhodes talked about the weather in London, and about a horse he'd once owned. I nodded in the right places.
 

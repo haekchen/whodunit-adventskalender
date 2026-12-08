@@ -27,7 +27,9 @@
 
 ## The killing
 
-- **During dinner**, Robert and Lisa sneak away to a private spot on the **icy deck**. Lisa should be serving; Martin brings the dessert instead.
+- **During dinner**, Robert and Lisa sneak away to a private spot on the **icy deck**. Lisa slips away around the gong; Martin serves the main course alone.
+- **The dessert:** Martin then leaves the galley to go to Sabrina (crew mess, upset after door 9). Lisa comes back from the deck minutes after the shove, finds the galley empty, and **serves the dessert as if nothing happened**. Nobody saw her come in from the cold. Frank, straight from the body, sees her humming and reads it as a good mood (door 12). Martin is back for the plates.
+- **Martin & Sabrina:** each is the other's alibi, but neither can say so without exposing their secret. Both stay silent or lie, so both look guilty. Fair explanation later: they were hiding the relationship, not a murder.
 - ❓ *Suggestion:* the suitcase is there too, because Robert hid it there or is moving it. That's how Lisa sees it and asks who it's for.
 - Argument. Lisa **shoves** him. He slips on the ice, falls and hits his head.
 - **Half accident, half intent.** Lisa flees. She doesn't notice Henry.
