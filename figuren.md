@@ -281,9 +281,9 @@ Albert has made a secret breakthrough in lab-grown diamonds, which threatens Rho
 
 ---
 
-## Sabrina ___ — mechanic
+## Sabrina Keane — mechanic
 
-**Age:** mid-20s · **Role:** crew (mechanic) · **Surname / origin: open**
+**Age:** mid-20s · **Role:** crew (mechanic) · **Origin:** Irish (Dingle; grew up on her father's fishing boat)
 
 **Look**
 - Small and wiry, hair tied up under a scarf, oil on her hands and coveralls, **always a rag in her back pocket.**
@@ -310,7 +310,6 @@ Albert has made a secret breakthrough in lab-grown diamonds, which threatens Rho
 
 **Open**
 - What she does with what she knows about the suitcase.
-- Surname and origin (ideas: Holt, British · Keane, Irish · Lund, Norwegian).
 
 ---
 
