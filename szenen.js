@@ -1083,6 +1083,7 @@ Then I told myself it was the ship.
   // ───────── Szene 8 ─────────
   {
     titel: "Albert",
+    audio: "szenen/audio/08-albert.mp3",
     text: `
 The iceberg appeared at a quarter past nine. I know the time because Mrs. Ashby announced it, as if she had arranged it herself.
 
