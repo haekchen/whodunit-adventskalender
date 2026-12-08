@@ -1203,6 +1203,7 @@ I slept that night with the light on. Not for any reason. I prefer the light.
   // ───────── Szene 9 ─────────
   {
     titel: "Sabrina",
+    audio: "szenen/audio/09-sabrina.mp3",
     text: `
 Sixteen hundred. Port engine, oil pressure good. Starboard engine, oil pressure good. Cooling water four degrees above where I like it, so I opened the seacock another quarter turn. It came down.
 
