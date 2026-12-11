@@ -1406,7 +1406,7 @@ But I couldn't let it go.
 
 Thirty-one years at sea, and I still can't leave a noise alone. I've thought about that a good deal since. Whether things would have gone differently if I could.
 
-I set Iron Mike. I took the torch from its hook. I went out into the cold.
+I set Iron Mike. I took my oilskin from its hook. I went out into the cold.
 
 ---
 
@@ -1434,7 +1434,7 @@ Rhodes watched me pick up the fork.
 
 "You look frozen, Captain."
 
-My hands were cold. I hadn't noticed until he said it. My sleeves were wet where the snow had melted on them. I put my hands in my lap.
+My hands were cold. I hadn't noticed until he said it. My cuffs were wet where the snow had melted on them. I put my hands in my lap.
 
 "It's the bridge," I said. "The heating's never been right up there."
 

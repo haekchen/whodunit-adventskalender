@@ -67,7 +67,7 @@
 - Translucent clue: in his narration Frank describes the sound but misreads it (e.g. "ice in the rigging" or "a loose block"). Only later does the reader connect it to the cane.
 - He finds the body minutes after the killing, and **the suitcase.** He takes it.
 - He doesn't know Henry is hiding a few metres away.
-- Afterwards he goes to the dining room, where dessert is already being served. Rhodes, who secretly knows about the blackmail, sounds him out. **Door 10 tells this night with a gap** where the body and the suitcase should be. The seams: the missing time, his cold hands and wet sleeves.
+- Afterwards he goes to the dining room, where dessert is already being served. Rhodes, who secretly knows about the blackmail, sounds him out. **Door 10 tells this night with a gap** where the body and the suitcase should be. The seams: the missing time, his cold hands and wet cuffs.
 - **He can't report the body:** he'd have to explain why he was there, and he has the suitcase. So he stays silent and lets someone else find the body in the morning (door 11).
 - **When Henry announces the time of death, Frank knows he's lying**, because he saw the body earlier. But he can't say so without exposing himself.
 - Frank's dilemma: he knows the doctor is lying, so does he think Henry is the killer?
