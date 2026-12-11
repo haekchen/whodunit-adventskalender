@@ -1508,7 +1508,7 @@ I told him. I've forgotten what. I remember that he remembered, weeks later, eve
 
 My family were against it, of course. A newspaperman. No money, no people, two rooms above a tobacconist. My father said he'd give it a year. That was nine years ago.
 
-I gave him a watch on the day of his first front page. Silver, with a plain white face. He wore it every day after that. He said a reporter needs to know the time more than anybody, because the presses won't wait for you.
+On the day of his first front page we drank cheap wine on the floor. I gave him a watch. He read the piece out to me three times.
 
 He loved it, the paper. He used to come home with ink on his fingers and the whole day still in his head, and he'd tell it to me in bed until the birds started. Who said what. Who lied. Who thought nobody had noticed. He noticed everything.
 
@@ -1526,7 +1526,7 @@ Some time after ten I heard laughter. It came up through the floor, from the lou
 
 Outside, it was snowing. I could hear it against the porthole, very faint, like someone brushing down a coat.
 
-The singing stopped. Somebody laughed once more. Then nothing.
+The singing stopped. Somebody laughed once more.
 
 I must have fallen asleep after that. I don't remember deciding to.
 
