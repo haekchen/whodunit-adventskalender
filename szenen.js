@@ -1487,6 +1487,7 @@ It was a long time before my hands were warm again.
   // ───────── Szene 11 ─────────
   {
     titel: "Julia",
+    audio: "szenen/audio/11-julia.mp3",
     text: `
 You asked whether we were happy. I don't see what that has to do with anything. But I'll tell you about that night, since you asked about that too.
 
