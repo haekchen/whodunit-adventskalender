@@ -1412,7 +1412,7 @@ I set Iron Mike. I took the torch from its hook. I went out into the cold.
 
 When I came into the dining room, they were on dessert.
 
-The room is built for a hundred and twenty. White tablecloths. Silver. A chandelier over every second table. On a normal voyage you can't hear yourself think in there. Forty conversations, a string trio, the clatter of the stewards.
+On a full run, that room drowns out the engines.
 
 That night I could hear the snow against the portholes.
 
