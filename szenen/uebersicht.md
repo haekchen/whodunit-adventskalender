@@ -40,8 +40,8 @@ From door 11 on, **everyone knows**: the body is found in the morning and the ne
 
 | Door | Narrator | What happens | Planted / clues |
 |---|---|---|---|
-| **11** | ❓ Julia *(proposal)* | **The morning.** Julia wakes alone: Robert's side of the bed hasn't been slept in. At breakfast she asks for him. Frank has the ship searched. The body is found aft, by the deck lockers, **under the night's snow**. Within minutes everyone is on deck. ❓ Who sees him first: *proposal* Sabrina, because she knows the lockers (she told Robert about them in door 9). | Julia's first door (widow, unreliable: she'll hide the notebook) · everyone's first reaction in one place, each a tell · ❓ Sabrina knew where to look → red herring · the case is not there · snow on the body |
-| **12** | ❓ Henry *(proposal)* | **The examination.** Henry examines the body and gives a **false, later time of death**. The broken watch shows the real time: *"Oldest trick in the book."* Frank's coin stops. Henry narrates his own lie. | The watch (dismissed) · Henry sweats · Henry watches Frank (he saw him take the case) · Frank knows Henry is lying · ❓ **snow clue**: dry deck under the body → he lay there since early evening. Henry explains it away |
+| **11** ✅ | Julia | **The night and the morning.** [11-julia.md](11-julia.md), plan: [plan-11.md](plan-11.md). She skips dinner ("a headache"), sits in the library, then lies awake in the cabin. Singing from the lounge. Morning: breakfast, the lounge, the engine room; Sabrina leads her aft and finds the body. The ship's bell, everyone comes. Henry: fracture, "between ten and midnight". Julia: the watch says twenty past six. General confusion. Frank's coin stops. Hook: she goes back to the cabin to do something "before anyone else did" (the notebook). | **Watch: 6:20** (unresolved, not dismissed) · **open locker, empty but snow** · Lisa's breakfast line and her growing role · Albert looks at the locker · Martin looks at Sabrina · Sabrina knew where to look · lounge singing = Lisa, Martin, Sabrina (false-window alibi) · dry deck saved for later |
+| **12** | ❓ | Open. (The examination is now in door 11.) | |
 | ❓ later | Lisa | **Lisa's account of the evening**, with **her own gap**: the gong, then the dessert. Nothing about the main course. Mirrors Frank's gap in door 10. | Replaces the old "narration blurs at the shove" clue |
 | **24** | Lisa → **switch** | First half: ❓ still to discuss (**not** Henry's confession). · **Middle: the narration switches.** A voice ends Lisa's testimony, she signs, she's sent to the rest of the crew. Two policemen alone. One is certain what happened, the other has no idea. *"I believe it happened like this…"* **END.** (Dialogue is a concept, not final.) | **Frame revealed: every door was a testimony to the police in Port Stanley.** → guessing form · 🔊 Audio: a different voice for each policeman |
 
@@ -64,11 +64,11 @@ From door 11 on, **everyone knows**: the body is found in the morning and the ne
 |---|---|---|
 | Lisa | 2, 5, 7, 24 | 4 (+1 ❓) |
 | Frank | 1, 6, 10 | 3 |
-| Henry | 3, 12 ❓ | 2 |
+| Henry | 3 | 1 |
 | Sabrina | 9 | 1 |
 | Albert | 8 | 1 |
 | Martin | — | 0 |
-| Julia | 11 ❓ | 1 |
+| Julia | 11 | 1 |
 | Robert | 4 (notebook) | 1 |
 | Rhodes | — | 0 (stays seen from outside) |
 
@@ -86,8 +86,6 @@ From door 11 on, **everyone knows**: the body is found in the morning and the ne
 
 ## Proposals in this overview (still to confirm)
 
-- Julia narrates door 11 (the morning), Henry door 12 (the examination).
-- Sabrina is the first to see the body (she knows the deck lockers).
-- Snow clue: the deck under the body is dry.
+- Snow clue: the deck under the body is dry (saved for a later door).
 - First half of door 24 (still to discuss).
 - Rhodes doesn't narrate.

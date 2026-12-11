@@ -52,7 +52,7 @@
 ### Henry's false time of death
 - The next morning Henry examines the body and gives a **later time of death**, late in the night instead of during dinner: a time when Lisa was demonstrably somewhere else.
 - ❓ *Suggestion:* after the killing, Lisa goes somewhere with people (crew mess, bar) and **acts normal**. She's an actress, and that's her alibi without her planning it.
-- **The watch:** It shows the truth, but the trope is so overused that the reader won't believe it. Henry can use that: *"A broken watch? That's the oldest trick in the book. Anyone can set a watch."* The truth is out in the open and gets dismissed.
+- **The watch:** It shows the truth, but the trope is so overused that the reader won't believe it. Henry can use that: *"A broken watch? That's the oldest trick in the book. Anyone can set a watch."* The truth is out in the open and gets dismissed. *(Door 11: Julia points out the watch, Henry doesn't rule on it, and it stays unresolved. The "oldest trick" line can come in a later door.)*
 
 ### The cost of the cover-up
 - Henry's false time falls into a window when **someone else has no alibi**. That person becomes the prime suspect. ❓ Martin, Frank or Albert.
@@ -122,11 +122,9 @@ The reader first trusts every narrator. Then the narrators fall one after anothe
 
 ## Open points
 
-- Who falls into Henry's false time window: Martin, Frank or Albert?
+- Who falls into Henry's false time window (10 p.m. to midnight)? Without alibi: Julia, Albert, Rhodes, Frank, Henry. Lisa, Martin and Sabrina were in the lounge.
 - Which illness does Henry have (suggestion: childhood polio)?
-- Who sees the body first in the morning? (proposal: Sabrina, during the search Frank orders after Julia asks for Robert at breakfast)
 - Is the suitcase at the scene of the killing (and is that how Lisa learns it's for Julia)?
 - Does Lisa find out about Sabrina (first crack)?
-- Where is Lisa during the false time window (her unplanned alibi)?
 - What exactly does Henry remove or change before Frank comes?
 - Which reveals happen before door 24?

@@ -2,7 +2,7 @@
 
 The gong for dinner had gone ten minutes before. I heard it from the bridge. I always take my dinner late on this run. Somebody has to mind the ship, and there was nobody else.
 
-The light was almost gone. Grey water, grey ice, a grey line where they met. A little snow had started. Not much. It came at the windows sideways and melted there.
+The light was flat and grey. Grey water, grey ice, a grey line where they met. A little snow had started. Not much. It came at the windows sideways and melted there.
 
 The barometer was lower than the night before. I'd stopped tapping it. It only ever told me the same thing.
 
@@ -110,7 +110,7 @@ Martin was back, from wherever he'd been. He came for the plates. He stood besid
 
 After that Rhodes talked about the weather in London, and about a horse he'd once owned. I nodded in the right places.
 
-Upstairs, Iron Mike held our course through the dark. Nobody was on the bridge. I should have gone back up.
+Upstairs, Iron Mike held our course through the grey. Nobody was on the bridge. I should have gone back up.
 
 I didn't. Not for a while.
 
