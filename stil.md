@@ -82,7 +82,7 @@ The reader should **notice that something is a clue** but **not be able to read 
 - **Distract right after.** Follow a clue with an emotional moment, a sharp line or a scene break.
 - **Let a character misread it.** Someone gives the clue a harmless, wrong explanation, and the reader is tempted to accept it.
 - **Split it.** Half the clue in one scene, the other half many doors later.
-- **One real clue per scene at most**, plus whatever red herrings the scene needs.
+- **At least one real clue per scene**, plus whatever red herrings the scene needs.
 
 > ✓ *The cabin was tidy. A towel on the hook, still damp. Two glasses on the tray, one with lipstick. The porthole frosted over from outside.*
 >

@@ -5,7 +5,7 @@
 ⚠ Spoiler. Draft beat sheets, everything can still change. Short version: [uebersicht.md](uebersicht.md).
 Rules: [../stil.md](../stil.md) · Who knows what: [../wissen.md](../wissen.md) · Solution: [../loesung.md](../loesung.md)
 
-Each door: ~1,000–2,000 words (may run over) · **one real clue** · at most one frame hint (only in what the narrator says) · ends on a hook.
+Each door: ~1,000–2,000 words (may run over) · **at least one real clue** · at most one frame hint (only in what the narrator says) · ends on a hook.
 
 ## Timeline
 
