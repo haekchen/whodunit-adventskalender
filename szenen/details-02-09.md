@@ -1,5 +1,7 @@
 # Doors 2–9 in detail
 
+> **Renumbered (11 Dec):** Frank's night is now **door 10** (was 12). There is no Lisa murder door any more; the killing is never shown. Door 11 is the morning the body is found. Mentions of "door 12" below mean door 10, and "door 10" means the off-page killing. See [uebersicht.md](uebersicht.md).
+
 ⚠ Spoiler. Draft beat sheets, everything can still change. Short version: [uebersicht.md](uebersicht.md).
 Rules: [../stil.md](../stil.md) · Who knows what: [../wissen.md](../wissen.md) · Solution: [../loesung.md](../loesung.md)
 

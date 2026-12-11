@@ -14,6 +14,7 @@
 
 - There is no detective on board. Every door is a **testimony to the police in Port Stanley (Falklands)**.
 - In the middle of door 24 the narration switches: Lisa's testimony ends, two policemen remain. One is certain what happened. The reveal after door 24 is his explanation.
+- **The killing is never shown.** No door is told from inside it. The reader pieces it together from the edges: Frank's night with its gap (door 10), the body in the morning (door 11), and the gaps in later testimonies, Lisa's above all.
 
 ---
 
@@ -28,8 +29,9 @@
 ## The killing
 
 - **During dinner**, Robert and Lisa sneak away to a private spot on the **icy deck**. Lisa slips away around the gong; Martin serves the main course alone.
-- **The dessert:** Martin then leaves the galley to go to Sabrina (crew mess, upset after door 9). Lisa comes back from the deck minutes after the shove, finds the galley empty, and **serves the dessert as if nothing happened**. Nobody saw her come in from the cold. Frank, straight from the body, sees her humming and reads it as a good mood (door 12). Martin is back for the plates.
+- **The dessert:** Martin then leaves the galley to go to Sabrina (crew mess, upset after door 9). Lisa comes back from the deck minutes after the shove, finds the galley empty, and **serves the dessert as if nothing happened**. Nobody saw her come in from the cold. Frank, straight from the body, sees her humming and reads it as a good mood (door 10). Martin is back for the plates.
 - **Martin & Sabrina:** each is the other's alibi, but neither can say so without exposing their secret. Both stay silent or lie, so both look guilty. Fair explanation later: they were hiding the relationship, not a murder.
+- **The morning:** Robert is missed at breakfast, the ship is searched, and the body is found by the deck lockers under the night's snow. **Everyone learns at almost the same moment** (door 11). Nobody, not even the reader, is told about the murder before that.
 - ❓ *Suggestion:* the suitcase is there too, because Robert hid it there or is moving it. That's how Lisa sees it and asks who it's for.
 - Argument. Lisa **shoves** him. He slips on the ice, falls and hits his head.
 - **Half accident, half intent.** Lisa flees. She doesn't notice Henry.
@@ -65,8 +67,8 @@
 - Translucent clue: in his narration Frank describes the sound but misreads it (e.g. "ice in the rigging" or "a loose block"). Only later does the reader connect it to the cane.
 - He finds the body minutes after the killing, and **the suitcase.** He takes it.
 - He doesn't know Henry is hiding a few metres away.
-- Afterwards he goes to the dining room, where dessert is already being served. Rhodes, who secretly knows about the blackmail, sounds him out. **Door 12 tells this night with a gap** where the body and the suitcase should be. The seams: the missing time, his cold hands and wet sleeves.
-- **He can't report the body:** he'd have to explain why he was there, and he has the suitcase. So he stays silent and lets someone else find the body in the morning. ❓ Who?
+- Afterwards he goes to the dining room, where dessert is already being served. Rhodes, who secretly knows about the blackmail, sounds him out. **Door 10 tells this night with a gap** where the body and the suitcase should be. The seams: the missing time, his cold hands and wet sleeves.
+- **He can't report the body:** he'd have to explain why he was there, and he has the suitcase. So he stays silent and lets someone else find the body in the morning (door 11).
 - **When Henry announces the time of death, Frank knows he's lying**, because he saw the body earlier. But he can't say so without exposing himself.
 - Frank's dilemma: he knows the doctor is lying, so does he think Henry is the killer?
 
@@ -122,7 +124,7 @@ The reader first trusts every narrator. Then the narrators fall one after anothe
 
 - Who falls into Henry's false time window: Martin, Frank or Albert?
 - Which illness does Henry have (suggestion: childhood polio)?
-- Who finds the body in the morning?
+- Who sees the body first in the morning? (proposal: Sabrina, during the search Frank orders after Julia asks for Robert at breakfast)
 - Is the suitcase at the scene of the killing (and is that how Lisa learns it's for Julia)?
 - Does Lisa find out about Sabrina (first crack)?
 - Where is Lisa during the false time window (her unplanned alibi)?
