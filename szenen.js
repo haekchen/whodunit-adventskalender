@@ -1365,6 +1365,7 @@ It was.
   // ───────── Szene 10 ─────────
   {
     titel: "Frank",
+    audio: "szenen/audio/10-frank.mp3",
     text: `
 The gong for dinner had gone ten minutes before. I heard it from the bridge. I always take my dinner late on this run. Somebody has to mind the ship, and there was nobody else.
 
