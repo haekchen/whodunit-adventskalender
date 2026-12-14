@@ -16,7 +16,7 @@ Then an older voice came on. He wanted our position, our speed, how many souls a
 
 He didn't laugh. I hadn't meant him to.
 
-When he'd signed off, I took her off autopilot and brought her round myself. I wanted to feel her turn. North, for the Falklands. Three days, maybe four. Behind us the ice went on being white and enormous, and it didn't care one way or the other.
+When he'd signed off, I took her off autopilot and brought her round myself. North, for the Falklands. Three days, maybe four. Behind us the ice went on being white and enormous, and it didn't care one way or the other.
 
 ---
 
@@ -138,9 +138,9 @@ The knife didn't stop. Not once. Which is its own kind of answer, with Martin.
 
 Sabrina was in the engine room, under the starboard engine, with only her boots showing. She slid out when I said her name.
 
-I asked about the evening. She showed me her log. *1815. Port engine, oil pressure good. Starboard engine, oil pressure good.* The numbers were scrawled, not like her. After that, nothing until the next morning.
+I asked about the evening. She showed me her log. *1815. Port engine, oil pressure good. Starboard engine, oil pressure good.* The numbers were scrawled, not like her. The next line was in her usual hand. *2150. Both engines normal. All quiet.* Between the two, nothing.
 
-"And after six fifteen?"
+"And in between?"
 
 "Here." She wiped her hands on her rag. They were clean already. "With the engines."
 
@@ -154,7 +154,7 @@ That evening I wrote two names on the back of a weather form. *Martin. Sabrina.*
 
 I looked at them for a long time. I didn't like them there. I've trusted Sabrina with my engines for years. I drink Martin's coffee every morning, black, and I've never once had to ask for it. Neither of them could tell me where they'd been while the rest of us ate dessert.
 
-I didn't ask myself why that hour mattered so much, when the doctor had signed for ten o'clock. Or I did, and I didn't answer.
+Ten o'clock, the doctor had said. I'd written it in the log myself.
 
 I folded the form and put it in my breast pocket.
 
