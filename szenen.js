@@ -1675,6 +1675,7 @@ I went back to our cabin. There was something I had to do before anyone else did
   // ───────── Szene 12 ─────────
   {
     titel: "Frank",
+    audio: "szenen/audio/12-frank.mp3",
     text: `
 Port Stanley answered on the third call.
 
