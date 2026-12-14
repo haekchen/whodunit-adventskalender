@@ -13,7 +13,7 @@
 ## How the solution is told
 
 - There is no detective on board. Every door is a **testimony to the police in Port Stanley (Falklands)**.
-- In the middle of door 24 the narration switches: Lisa's testimony ends, two policemen remain. One is certain what happened. The reveal after door 24 is his explanation.
+- Door 24 is Frank's testimony: he admits he took the suitcase. In the middle the narration switches: his testimony ends, two policemen remain. One is certain what happened. The reveal after door 24 is his explanation.
 - **The killing is never shown.** No door is told from inside it. The reader pieces it together from the edges: Frank's night with its gap (door 10), the body in the morning (door 11), and the gaps in later testimonies, Lisa's above all.
 
 ---
@@ -102,7 +102,7 @@ The reader first trusts every narrator. Then the narrators fall one after anothe
 4. **That means Henry's time of death is wrong.** The spotlight turns to Henry. He looks like the killer.
 5. **The truth (reveal after door 24):** Henry is the witness and protector. Lisa did it.
 
-❓ Which of these steps happen before door 24, and which only in the reveal, is still to decide when structuring the scenes.
+Steps 1–4 happen by the end of door 24 (Frank falls in door 24 itself, which turns the spotlight on Henry). Step 5 is the reveal. ❓ Where steps 1 and 2 fall in doors 12–23.
 
 ---
 
@@ -127,4 +127,4 @@ The reader first trusts every narrator. Then the narrators fall one after anothe
 - Is the suitcase at the scene of the killing (and is that how Lisa learns it's for Julia)?
 - Does Lisa find out about Sabrina (first crack)?
 - What exactly does Henry remove or change before Frank comes?
-- Which reveals happen before door 24?
+- Where do Albert falling and the missing suitcase land in doors 12–23?
