@@ -162,7 +162,7 @@ I folded the form and put it in my breast pocket.
 
 It was after ten, and still light, the way it stays light down there, when Dr. Bosch came up the bridge ladder.
 
-He'd never been on my bridge before. He stood in the doorway with one hand on the frame. His bow tie was crooked. I'd never seen it crooked. He saw me looking, and straightened it, and then he straightened it again.
+The last time he'd come up, it was about the heating, and he'd walked straight in. This time he stopped in the doorway with one hand on the frame. His bow tie was crooked. I'd never seen it crooked. He saw me looking, and straightened it, and then he straightened it again.
 
 "Captain. You will search this ship."
 
