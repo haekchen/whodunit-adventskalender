@@ -45,7 +45,7 @@ From door 11 on, **everyone knows**: the body is found in the morning and the ne
 | ❓ later | Lisa | **Lisa's account of the evening**, with **her own gap**: the gong, then the dessert. Nothing about the main course. Mirrors Frank's gap in door 10. | Replaces the old "narration blurs at the shove" clue |
 | **24** | Frank → **switch** | [24-frank.md](24-frank.md). First half: **Frank admits he took the case.** He found the body during dinner, so Henry's time of death is a lie (cascade step 3). (**Not** Henry's confession.) · **Middle: the narration switches.** A voice ends Frank's testimony, he signs, he's sent to the rest of the crew. Two policemen alone. One is certain what happened, the other has no idea. *"I believe it happened like this…"* **END.** (Dialogue is a concept, not final.) | **Frank falls:** the case and the gap in door 10 explained · Henry's time of death exposed, spotlight on Henry · **Frame revealed: every door was a testimony to the police in Port Stanley.** → guessing form · 🔊 Audio: a different voice for each policeman |
 
-**Doors 13–23:** open. To be replanned (side plots, Rhodes vs. Martin, Rhodes's failed attempt).
+**Doors 12–23:** open. Seven alternative structures: [plan-12-23-optionen.md](plan-12-23-optionen.md).
 
 **After door 24 (reveal):** The certain policeman explains what happened. Henry didn't do it. He saw it. Lisa did.
 
@@ -62,8 +62,8 @@ From door 11 on, **everyone knows**: the body is found in the morning and the ne
 
 | Narrator | Doors | Count |
 |---|---|---|
-| Lisa | 2, 5, 7, 24 | 4 (+1 ❓) |
-| Frank | 1, 6, 10 | 3 |
+| Lisa | 2, 5, 7 | 3 (+1 ❓) |
+| Frank | 1, 6, 10, 24 | 4 |
 | Henry | 3 | 1 |
 | Sabrina | 9 | 1 |
 | Albert | 8 | 1 |
