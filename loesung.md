@@ -24,6 +24,7 @@
 - Robert used it to blackmail Albert for the suitcase.
 - On the night of the murder she learns **why**: the diamonds are **for Julia**, to keep up the life Julia grew up with. Robert will never leave his wife.
 - What Lisa gave out of love, he uses for his wife. **She was the key, and never part of the future.**
+- **Robert's last notebook entry:** *"L., aft, after the gong. Tell her."* "Her" is Lisa. He meant to end it with her and tell her why: the stones are for Julia. He did, and that is the trigger. Julia reads it as "tell her it's over" (door 22), which is half the truth. The text never spells it out, and the reveal may leave the exact wording open.
 - First crack shortly before: the flirtation with Sabrina (❓ whether and how Lisa finds out). The breaking point: his commitment to Julia.
 
 ## The killing
