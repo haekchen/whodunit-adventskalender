@@ -1856,7 +1856,7 @@ He turned the ring on his finger. Once, all the way round.
     text: `
 I bolted the door at a quarter past eleven. Then I checked the bolt. Then I checked it again, because the first time my hand had not been quite steady, and a thing done with an unsteady hand has not been done.
 
-The case was under my bed. I knelt and looked. It was there, where it belonged.
+The case was under my bed. Where it belonged.
 
 ---
 
