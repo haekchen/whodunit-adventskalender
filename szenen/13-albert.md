@@ -126,8 +126,6 @@ Now he knew there was not.
 
 I took the gun out of the holster. It is a small gun, and old, and I have only ever fired it at a target, in a cellar, in 1938. I lay down on the bunk in my clothes, with the light on, and held it on my chest with both hands.
 
-I thought again of the young doctor, and his answer, and how sure he had looked.
+Somewhere a door closed. I cocked the gun.
 
-Between ten and midnight I was alone, Doctor.
-
-You have hanged me.
+I did not uncock it.
