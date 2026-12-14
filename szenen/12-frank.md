@@ -154,7 +154,7 @@ That evening I wrote two names on the back of a weather form. *Martin. Sabrina.*
 
 I looked at them for a long time. I didn't like them there. I've trusted Sabrina with my engines for years. I drink Martin's coffee every morning, black, and I've never once had to ask for it. Neither of them could tell me where they'd been while the rest of us ate dessert.
 
-Ten o'clock, the doctor had said. I'd written it in the log myself.
+The doctor had said ten o'clock.
 
 I folded the form and put it in my breast pocket.
 
