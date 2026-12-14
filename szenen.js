@@ -1853,6 +1853,7 @@ He turned the ring on his finger. Once, all the way round.
   // ───────── Szene 13 ─────────
   {
     titel: "Albert",
+    audio: "szenen/audio/13-albert.mp3",
     text: `
 I bolted the door at a quarter past eleven. Then I checked the bolt. Then I checked it again, because the first time my hand had not been quite steady, and a thing done with an unsteady hand has not been done.
 
