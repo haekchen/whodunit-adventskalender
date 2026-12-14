@@ -1972,9 +1972,9 @@ I bolted the door behind him. I checked the bolt.
 
 I had said too much. I knew it before he had finished lighting the cigar.
 
-In New Jersey there is a safe, and in the safe there is a lawyer's envelope, and in the envelope there is a page I wrote in the hotel in Ushuaia. It says *To be opened in the event of my death.* There is nothing else on it. The method is not written down anywhere. It is not in a notebook. It is not in a laboratory. It is here, behind my eyes, and nowhere else in the world.
+In the saloon I had told Mr. Rhodes that my notes were in a safe in New Jersey. There is no safe. There are no notes. The method is not written down anywhere. It is here, behind my eyes, and nowhere else in the world.
 
-Since the saloon, that had been my insurance. A man does not murder the only copy of a thing he wants buried, while he believes there is another copy.
+Since the saloon, that lie had been my insurance. A man does not murder the only copy of a thing he wants buried, while he believes there is another copy.
 
 Now he knew there was not.
 
