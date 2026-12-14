@@ -76,7 +76,7 @@ I did not kneel. There was no point in kneeling.
 
 "They are in a safe place," I said.
 
-"Under the bed, I'd have thought. You're a man of habit." He was still smiling. "Unless, of course, a young man walked off with them. At the stern. In front of an iceberg. While somebody else stood at a window upstairs and had a cigar."
+"Under the bed, I'd have thought. You're a man of habit." He was still smiling. "Unless, of course, a young man walked off with them."
 
 I turned my ring. Once, all the way round. Then I turned it again.
 
@@ -124,7 +124,7 @@ Since the saloon, that lie had been my insurance. A man does not murder the only
 
 Now he knew there was not.
 
-I took the gun out of the holster. It is a small gun, and old, and I have only ever fired it at a target, in a cellar, in 1938. I lay down on the bunk in my clothes, with the light on, and held it on my chest with both hands.
+I took the gun out of the holster. It is a small gun, and old, and I have only ever fired it at a target. I lay down on the bunk in my clothes, with the light on, and held it on my chest with both hands.
 
 Somewhere a door closed. I cocked the gun.
 
