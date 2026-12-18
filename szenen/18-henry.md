@@ -78,7 +78,7 @@ You'll want to know that too. Everybody does, in the end.
 
 He nodded. He moved a rook.
 
-That was the evening Robert Ashby died. I went up the after companionway. It was snowing a little. I remember the first flakes on the rail, and that the deck was still black where it had been swept that morning. I remember thinking how quiet it was, with everyone at dinner. I went aft.
+I thought back to the evening Robert Ashby died. I went up the after companionway. It was snowing a little. I remember the first flakes on the rail, and that the deck was still black where it had been swept that morning. I remember thinking how quiet it was, with everyone at dinner. I went aft.
 
 I was back in the infirmary. My cane was wet to the handle.
 
