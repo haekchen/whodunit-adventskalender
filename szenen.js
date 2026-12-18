@@ -655,8 +655,6 @@ They talked as if I were one.
 
 "On the sum."
 
-Dr. Bosch turned the ring on his finger. Once, all the way round.
-
 "My employers pay me a clerk's wage," he said. "Whatever I discover, they will take the credit. Their name on the patent. My name nowhere." He said it very flat, as if he had said it to himself many times. "Offer me a sum I would need three lives to earn and nobody will hear of my breakthrough."
 
 Mr. Rhodes smiled.
@@ -745,7 +743,7 @@ Martin said, "Money," and nothing after that.
 
 I said maybe spies. Maybe a wedding after all, a very secret one. Sabrina laughed. Even Martin's mouth moved a little at the corner.
 
-Only Henry didn't say anything. He looked into his tea as if there were something written at the bottom. He pushed his glasses up. Then he started telling Sabrina about the ice outside, how old it was, how many thousands of years, and she listened, and the moment passed.
+Only Henry didn't say anything. He looked into his tea as if there were something written at the bottom. Then he started telling Sabrina about the ice outside, how old it was, how many thousands of years, and she listened, and the moment passed.
 
 I hummed and ate my soup.
 
@@ -1617,7 +1615,7 @@ Martin came first, in his apron, a cloth still in his hand. He looked at Robert.
 
 The Captain came next. He'd come down from the bridge without his coat. He took one look and said nothing at all. His coin was going over his knuckles, round and back, round and back. I'd seen him do it at dinner. I thought it must steady him.
 
-Mr. Rhodes came out with his cigar. The wind had put it out. He stood there and lit it again, slowly, turning it in the flame until it was burning all the way round. Everybody has their own way of not shaking, I thought.
+Mr. Rhodes came out with his cigar. The wind had put it out. He stood there and lit it again. Everybody has their own way of not shaking, I thought.
 
 Dr. Bosch stopped further back than the others. He didn't look at Robert. He looked at the open locker. He looked at it for a long time, turning the ring on his finger. Some men can't look at the dead, I thought. He was a scientist. Perhaps he'd never seen one.
 
@@ -1653,7 +1651,7 @@ Everyone looked at me. Then at the watch. Henry looked at it too. He didn't say 
 
 "Which is it, Doctor?" Martin said.
 
-Henry pushed his glasses up. "I've told you what I see."
+"I've told you what I see," Henry said.
 
 "At twenty past six we were all at dinner," Mr. Rhodes said.
 
@@ -1745,7 +1743,7 @@ Henry signed under my name. His signature was small and neat, like a schoolboy's
 
 "It's cold in here," he said.
 
-It wasn't. The chart room's the warmest place on the ship. The heating pipe runs right under the table. He pushed his glasses up. There was a shine on his top lip.
+It wasn't. The chart room's the warmest place on the ship. The heating pipe runs right under the table. There was a shine on his top lip.
 
 I've sat across from a lot of men in thirty years. I know what a man looks like when he's holding something. Henry looked like that. I expect I did too.
 
@@ -1811,15 +1809,13 @@ He didn't look up. "Stores."
 
 The knife went on. Thin slices, all the same. I remembered the galley door standing open the night before, and nothing moving behind it. I didn't say so. I just stood there long enough for him to know I'd noticed.
 
-The knife didn't stop. Not once. Which is its own kind of answer, with Martin.
-
 Sabrina was in the engine room, under the starboard engine, with only her boots showing. She slid out when I said her name.
 
 I asked about the evening. She showed me her log. *1815. Port engine, oil pressure good. Starboard engine, oil pressure good.* The numbers were scrawled, not like her. The next line was in her usual hand. *2150. Both engines normal. All quiet.* Between the two, nothing.
 
 "And in between?"
 
-"Here." She wiped her hands on her rag. They were clean already. "With the engines."
+"Here," she said. "With the engines."
 
 "Anyone with you?"
 
@@ -1844,8 +1840,6 @@ The last time he'd come up, it was about the heating, and he'd walked straight i
 "Captain. You will search this ship."
 
 "Search it for what, Dr. Bosch?"
-
-He turned the ring on his finger. Once, all the way round.
 
 "For a thief."
 `,
@@ -2038,7 +2032,7 @@ I didn't mention the gun to anyone.
 
 Lunch was the one table in the middle of the dining room, as always now. Mr. Rhodes. Mrs. Ashby, very upright, eating nothing. Dr. Bosch didn't come. I sat at the end, with my stick hooked over the chair.
 
-Lisa brought the bread. She didn't hum. She said "Doctor" when she put the basket down, and that was all, and she didn't look at me. I looked at her hands. They were steady. I don't know why that was worse.
+Lisa brought the bread. She said "Doctor" when she put the basket down, and that was all, and she didn't look at me. I looked at her hands. They were steady. I don't know why that was worse.
 
 Martin served the fish himself.
 
@@ -2060,7 +2054,7 @@ I don't mean he stood still. Waiters stand still. I mean everything in him stopp
 
 "Ah." Mr. Rhodes let the token go. It swung back against Martin's shirt. "Those are meant to be handed in at the shaft, you know. They're company property."
 
-He took his time relighting his cigar. Nobody else at the table said anything at all.
+Nobody at the table said anything at all.
 
 Martin went back to the galley. Usually, after he's served, you hear the knife going on the board. Onions for supper. Something. That day, for the whole of lunch, there was no sound from the galley at all.
 
@@ -2088,9 +2082,7 @@ Nothing.
 
 "Sabrina, your log has nothing in it between a quarter past six and ten to ten. Three and a half hours. That isn't like you."
 
-She wiped her hands on her rag. They were clean. She looked at the table.
-
-The Captain's coin was going over his knuckles. Round and back.
+She looked at the table.
 
 "One of you," he said, "could clear the other with a single sentence. I'd bet my ship on it. And neither of you will say it."
 
@@ -2106,7 +2098,7 @@ So he'd been down there with her, and close enough for that. When, and what the 
 
 I didn't say anything. I'm not proud of that, but it wasn't hard. I know something about sitting very still while somebody looks for you.
 
-After twenty minutes the Captain let them go. They went out separately, a minute apart. He stood at the porthole for a while with his back to me, and the coin stopped.
+After twenty minutes the Captain let them go. They went out separately, a minute apart. He stood at the porthole for a while with his back to me.
 
 "Well, Henry," he said. "What do you make of that?"
 
@@ -2209,7 +2201,7 @@ No notebook there either.
 
 At four the Captain sent for me.
 
-The crew mess, he said. I knew why. He'd had Martin and Sabrina in there since three. I passed them on the stairs. Sabrina first, wiping her hands on her rag. Then, a minute behind her, Martin, who didn't look at me at all.
+The crew mess, he said. I knew why. He'd had Martin and Sabrina in there since three. I passed them on the stairs. Sabrina first. Then, a minute behind her, Martin, who didn't look at me at all.
 
 I could have told the Captain a thing or two about those two. I didn't. You don't, on a ship. And I didn't know where they'd been that night any more than he did.
 
@@ -2241,9 +2233,7 @@ The Captain listened. His coin went over his knuckles.
 
 "Some of the time."
 
-The coin stopped. Then it went on.
-
-At the end of the table, Henry's pen moved. He wrote something short. Then he pushed his glasses up, and his hand stayed by his face a moment, as if he'd forgotten it there. The crew mess is never warm. There was a shine on his forehead anyway.
+At the end of the table, Henry's pen moved. He wrote something short. The crew mess is never warm. There was a shine on his forehead anyway.
 
 "And the dessert?" the Captain said.
 
@@ -2251,7 +2241,7 @@ At the end of the table, Henry's pen moved. He wrote something short. Then he pu
 
 I meant it nicely. I did. He'd looked so cold.
 
-The coin stopped again. This time it stayed stopped.
+The coin stopped. This time it stayed stopped.
 
 "So I did," he said. "Thank you, Lisa. That'll be all."
 
@@ -2273,7 +2263,7 @@ While he waited, he looked round the galley the way he looks at everything. The 
 
 "Bultfontein," he said to Martin. Pleasantly, the way you'd name a horse. "I've been trying to place that number since lunch. Shaft four. We closed it in sixty-six. A fall, as I recall, or the water came in. One loses track." He held out his glass, and I put the ice in it. Two pieces. My hand was very steady. He didn't look at me. "A shocking waste. It took us a year to get that shaft working again."
 
-The knife went on. Thin slices, all the same.
+The knife went on.
 
 "He was nineteen," Martin said.
 
@@ -2306,13 +2296,127 @@ And then, small and dry, the sound of a page turning.
   },
   // ───────── Szene 16 ─────────
   {
-    titel: "Voluptate nostrud voluptate do",
+    titel: "Sabrina",
     text: `
-Lorem ut est amet esse aliqua dolore reprehenderit adipiscing in do qui labore tempor cupidatat nisi veniam non. Ut mollit exercitation non duis eiusmod voluptate mollit nulla reprehenderit. Cillum mollit mollit aute non velit culpa enim incididunt.
+Fifteen thirty. Port engine, oil pressure good. Starboard engine, oil pressure good.
 
-Consequat consectetur sint culpa nisi cillum deserunt elit aute elit dolore. Labore sunt sed ex ea aute sit ex aliquip mollit do nulla ea et. Eiusmod duis reprehenderit officia sint lorem eiusmod culpa ad aliquip nulla irure ea cillum aliqua. Quis laboris ullamco laborum fugiat amet tempor velit quis velit esse ipsum ipsum voluptate dolor. Sint id minim proident adipiscing commodo ex ea occaecat mollit do dolor ut pariatur ullamco velit sed minim. Officia cillum quis minim ex cupidatat consequat aute cupidatat.
+I wrote it in the log. Then I sat on the toolbox and looked at the numbers for a while. They were fine. They're always fine. That's what I like about numbers.
 
-Laboris minim laboris dolore aute sit sunt aliqua aliqua veniam sunt ea. Minim commodo magna officia commodo veniam ut esse ea non elit minim incididunt ad. Sed in velit consectetur non dolor exercitation excepteur aute deserunt exercitation duis. Sit exercitation enim adipiscing lorem dolor incididunt sunt anim ex reprehenderit cupidatat cillum sit non commodo anim.
+The Captain had kept us twenty minutes in the crew mess. It felt longer. The doctor at the end of the table. Martin on the other bench. Me looking at the table, because there was nowhere else to look.
+
+I came straight back down afterwards. Down here nobody asks you anything. The engines don't care where you were.
+
+---
+
+Twenty-one forty. Martin came down the ladder.
+
+He doesn't come down here. Not when anyone's awake. But he came, fast, the way he does nothing else, and he stood by starboard with his back to me.
+
+You don't whisper in an engine room. You can't. You lean in close and say it under the noise, and nobody three feet away hears a word. So that's what we did.
+
+"Yesterday morning," Martin said. "Mrs. Ashby came to you. Not to me. Not to the Captain. You."
+
+"She was looking everywhere."
+
+"And you went aft. Straight to the lockers."
+
+"Somebody had to look somewhere."
+
+"You didn't look," he said. "You went."
+
+I could have told him then. Why I knew. That a man had come down this ladder two days ago, and asked me where on this ship nobody goes, and I'd told him. The lockers by the stern rail. I'd said it like I was telling him where we keep the grease.
+
+But then I'd have had to tell him the rest. The hand on my arm. The engine room getting small. And me standing there wiping clean fingers and saying nothing, which is the part I still can't…
+
+I didn't tell him.
+
+"Where were you?" I said instead. "When the tart went out."
+
+He looked at me for a long time.
+
+"You know where I was."
+
+I didn't answer that. I'm not going to answer it for you either.
+
+"And before that?"
+
+"Cooking."
+
+"All of it?"
+
+He didn't say anything. Starboard did her little knock, the one like a man clearing his throat. I counted three of them.
+
+We stood there, close enough to hear each other breathe, and neither of us said the next thing. I think we were both afraid of the answer. I think we were both afraid it would be the same answer.
+
+---
+
+Then he started talking.
+
+I didn't ask him to. He just started, with his eyes on the port engine, as if he were telling it and not me.
+
+"He came to the galley," Martin said. "Rhodes. For ice."
+
+He told me what Mr. Rhodes had said. Shaft four. A shocking waste. A year to get it working again. He said it all in Mr. Rhodes's voice, the slow one, and Martin can't do voices. It was worse than if he could.
+
+"Then he knew the risks," Martin said.
+
+"His name was Peter," he said.
+
+In two years he had never told me the name.
+
+He told me the rest then. Peter was nineteen. He went down at Bultfontein because the pay was better than the docks, and Martin was at sea, and there was nobody to tell him not to. Shaft four. There was a fall, and after the fall the water came in. Seven men were below. The company sealed the shaft with them still inside, because the water was coming up and the rest of the mine was worth more than seven men.
+
+"They pumped it out," Martin said. "A year later. They went back to work. Over him."
+
+The token came to his mother in an envelope. With Peter's last week's pay. Less one day.
+
+"Which day?" I said. I didn't mean to.
+
+"The day he died. He didn't finish it."
+
+That was all. He stopped.
+
+I've known Martin two years. I've never heard him say that many words at once. I counted them afterwards, lying awake. I won't tell you the number. It doesn't matter. It was more than everything else he'd ever said to me put together.
+
+"He smokes on the stern," Martin said. "Every morning. Before anyone's up."
+
+"How do you know that?"
+
+"I'm up."
+
+Then he went back up the ladder. I stood with my hand on starboard's casing, feeling her run, until my hand was too hot to keep there.
+
+I should have asked him what he meant. I thought about the engines instead. I always do.
+
+---
+
+Zero-one-ten. Rounds.
+
+The ice had been knocking on the bow all evening. Small stuff, but a lot of it. I went forward to check the bilges in the forepeak. It's a long walk through the lower passage, and the bulbs are far apart.
+
+At the end of the passage, where the ladder goes up to the fo'c'sle, there was a torch.
+
+The Captain. In his shirtsleeves, with his oilskin rolled up under one arm, round something heavy. A toolbox, I thought. Or the big lamp from the bridge. He went up the ladder slowly, carrying it, and I heard the hatch to the chain locker go back.
+
+Checking the hull, I thought. Where the anchor chain comes in, you can see the plates from inside. If the ice had done anything to her, that's where it would show. A good captain looks himself. He doesn't send someone.
+
+I liked him for it. I still do, mostly.
+
+I didn't go up to help. He hadn't asked. And I didn't want to have to say why I was awake.
+
+I checked the bilges. Dry. I went back the long way.
+
+---
+
+Zero-five-thirty. I hadn't slept.
+
+I went along the crew passage to Martin's cabin. The door was on the hook, open an inch, the way he leaves it.
+
+His bunk was empty. The blanket was folded square at the foot, the way he folds it when he gets up. I put my hand on the pillow. It was cold.
+
+I went to the galley.
+
+The stove was cold too. Martin lights it at five. Every day, for two years, Martin has lit the stove at five.
 `,
   },
   // ───────── Szene 17 ─────────

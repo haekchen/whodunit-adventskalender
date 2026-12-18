@@ -70,6 +70,8 @@ Never name the feeling. Show what the body does.
 | **Sabrina** | Wipes clean hands on her rag. Looks at the floor, or at a machine. |
 | **Rhodes** | Smiles wider. Takes his time relighting the cigar. |
 
+**Don't wear them out.** A subtle tell or clue that one narrator has noticed should not be noticed and pointed out again by other narrators, door after door. Repeating it kills the subtlety. Let a tell come back rarely, and mostly unremarked.
+
 ---
 
 ## 4. Clues: translucent

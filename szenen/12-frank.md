@@ -68,7 +68,7 @@ Henry signed under my name. His signature was small and neat, like a schoolboy's
 
 "It's cold in here," he said.
 
-It wasn't. The chart room's the warmest place on the ship. The heating pipe runs right under the table. He pushed his glasses up. There was a shine on his top lip.
+It wasn't. The chart room's the warmest place on the ship. The heating pipe runs right under the table. There was a shine on his top lip.
 
 I've sat across from a lot of men in thirty years. I know what a man looks like when he's holding something. Henry looked like that. I expect I did too.
 
@@ -134,15 +134,13 @@ He didn't look up. "Stores."
 
 The knife went on. Thin slices, all the same. I remembered the galley door standing open the night before, and nothing moving behind it. I didn't say so. I just stood there long enough for him to know I'd noticed.
 
-The knife didn't stop. Not once. Which is its own kind of answer, with Martin.
-
 Sabrina was in the engine room, under the starboard engine, with only her boots showing. She slid out when I said her name.
 
 I asked about the evening. She showed me her log. *1815. Port engine, oil pressure good. Starboard engine, oil pressure good.* The numbers were scrawled, not like her. The next line was in her usual hand. *2150. Both engines normal. All quiet.* Between the two, nothing.
 
 "And in between?"
 
-"Here." She wiped her hands on her rag. They were clean already. "With the engines."
+"Here," she said. "With the engines."
 
 "Anyone with you?"
 
@@ -167,7 +165,5 @@ The last time he'd come up, it was about the heating, and he'd walked straight i
 "Captain. You will search this ship."
 
 "Search it for what, Dr. Bosch?"
-
-He turned the ring on his finger. Once, all the way round.
 
 "For a thief."

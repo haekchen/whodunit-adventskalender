@@ -68,7 +68,7 @@ No notebook there either.
 
 At four the Captain sent for me.
 
-The crew mess, he said. I knew why. He'd had Martin and Sabrina in there since three. I passed them on the stairs. Sabrina first, wiping her hands on her rag. Then, a minute behind her, Martin, who didn't look at me at all.
+The crew mess, he said. I knew why. He'd had Martin and Sabrina in there since three. I passed them on the stairs. Sabrina first. Then, a minute behind her, Martin, who didn't look at me at all.
 
 I could have told the Captain a thing or two about those two. I didn't. You don't, on a ship. And I didn't know where they'd been that night any more than he did.
 
@@ -100,9 +100,7 @@ The Captain listened. His coin went over his knuckles.
 
 "Some of the time."
 
-The coin stopped. Then it went on.
-
-At the end of the table, Henry's pen moved. He wrote something short. Then he pushed his glasses up, and his hand stayed by his face a moment, as if he'd forgotten it there. The crew mess is never warm. There was a shine on his forehead anyway.
+At the end of the table, Henry's pen moved. He wrote something short. The crew mess is never warm. There was a shine on his forehead anyway.
 
 "And the dessert?" the Captain said.
 
@@ -110,7 +108,7 @@ At the end of the table, Henry's pen moved. He wrote something short. Then he pu
 
 I meant it nicely. I did. He'd looked so cold.
 
-The coin stopped again. This time it stayed stopped.
+The coin stopped. This time it stayed stopped.
 
 "So I did," he said. "Thank you, Lisa. That'll be all."
 
@@ -132,7 +130,7 @@ While he waited, he looked round the galley the way he looks at everything. The 
 
 "Bultfontein," he said to Martin. Pleasantly, the way you'd name a horse. "I've been trying to place that number since lunch. Shaft four. We closed it in sixty-six. A fall, as I recall, or the water came in. One loses track." He held out his glass, and I put the ice in it. Two pieces. My hand was very steady. He didn't look at me. "A shocking waste. It took us a year to get that shaft working again."
 
-The knife went on. Thin slices, all the same.
+The knife went on.
 
 "He was nineteen," Martin said.
 

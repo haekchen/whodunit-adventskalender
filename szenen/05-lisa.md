@@ -100,8 +100,6 @@ They talked as if I were one.
 
 "On the sum."
 
-Dr. Bosch turned the ring on his finger. Once, all the way round.
-
 "My employers pay me a clerk's wage," he said. "Whatever I discover, they will take the credit. Their name on the patent. My name nowhere." He said it very flat, as if he had said it to himself many times. "Offer me a sum I would need three lives to earn and nobody will hear of my breakthrough."
 
 Mr. Rhodes smiled.
@@ -190,7 +188,7 @@ Martin said, "Money," and nothing after that.
 
 I said maybe spies. Maybe a wedding after all, a very secret one. Sabrina laughed. Even Martin's mouth moved a little at the corner.
 
-Only Henry didn't say anything. He looked into his tea as if there were something written at the bottom. He pushed his glasses up. Then he started telling Sabrina about the ice outside, how old it was, how many thousands of years, and she listened, and the moment passed.
+Only Henry didn't say anything. He looked into his tea as if there were something written at the bottom. Then he started telling Sabrina about the ice outside, how old it was, how many thousands of years, and she listened, and the moment passed.
 
 I hummed and ate my soup.
 

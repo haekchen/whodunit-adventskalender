@@ -46,7 +46,7 @@ I didn't mention the gun to anyone.
 
 Lunch was the one table in the middle of the dining room, as always now. Mr. Rhodes. Mrs. Ashby, very upright, eating nothing. Dr. Bosch didn't come. I sat at the end, with my stick hooked over the chair.
 
-Lisa brought the bread. She didn't hum. She said "Doctor" when she put the basket down, and that was all, and she didn't look at me. I looked at her hands. They were steady. I don't know why that was worse.
+Lisa brought the bread. She said "Doctor" when she put the basket down, and that was all, and she didn't look at me. I looked at her hands. They were steady. I don't know why that was worse.
 
 Martin served the fish himself.
 
@@ -68,7 +68,7 @@ I don't mean he stood still. Waiters stand still. I mean everything in him stopp
 
 "Ah." Mr. Rhodes let the token go. It swung back against Martin's shirt. "Those are meant to be handed in at the shaft, you know. They're company property."
 
-He took his time relighting his cigar. Nobody else at the table said anything at all.
+Nobody at the table said anything at all.
 
 Martin went back to the galley. Usually, after he's served, you hear the knife going on the board. Onions for supper. Something. That day, for the whole of lunch, there was no sound from the galley at all.
 
@@ -96,9 +96,7 @@ Nothing.
 
 "Sabrina, your log has nothing in it between a quarter past six and ten to ten. Three and a half hours. That isn't like you."
 
-She wiped her hands on her rag. They were clean. She looked at the table.
-
-The Captain's coin was going over his knuckles. Round and back.
+She looked at the table.
 
 "One of you," he said, "could clear the other with a single sentence. I'd bet my ship on it. And neither of you will say it."
 
@@ -114,7 +112,7 @@ So he'd been down there with her, and close enough for that. When, and what the 
 
 I didn't say anything. I'm not proud of that, but it wasn't hard. I know something about sitting very still while somebody looks for you.
 
-After twenty minutes the Captain let them go. They went out separately, a minute apart. He stood at the porthole for a while with his back to me, and the coin stopped.
+After twenty minutes the Captain let them go. They went out separately, a minute apart. He stood at the porthole for a while with his back to me.
 
 "Well, Henry," he said. "What do you make of that?"
 

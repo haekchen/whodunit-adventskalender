@@ -128,7 +128,7 @@ Martin came first, in his apron, a cloth still in his hand. He looked at Robert.
 
 The Captain came next. He'd come down from the bridge without his coat. He took one look and said nothing at all. His coin was going over his knuckles, round and back, round and back. I'd seen him do it at dinner. I thought it must steady him.
 
-Mr. Rhodes came out with his cigar. The wind had put it out. He stood there and lit it again, slowly, turning it in the flame until it was burning all the way round. Everybody has their own way of not shaking, I thought.
+Mr. Rhodes came out with his cigar. The wind had put it out. He stood there and lit it again. Everybody has their own way of not shaking, I thought.
 
 Dr. Bosch stopped further back than the others. He didn't look at Robert. He looked at the open locker. He looked at it for a long time, turning the ring on his finger. Some men can't look at the dead, I thought. He was a scientist. Perhaps he'd never seen one.
 
@@ -164,7 +164,7 @@ Everyone looked at me. Then at the watch. Henry looked at it too. He didn't say 
 
 "Which is it, Doctor?" Martin said.
 
-Henry pushed his glasses up. "I've told you what I see."
+"I've told you what I see," Henry said.
 
 "At twenty past six we were all at dinner," Mr. Rhodes said.
 
