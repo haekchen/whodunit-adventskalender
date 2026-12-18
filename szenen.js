@@ -2602,7 +2602,7 @@ My bishop was in my hand. I put it down on the square I'd meant. I'm almost sure
 
 "That's true." He moved a knight. "Anyone could."
 
-"The body tells you more than a watch. Rigor begins in the small muscles of the face and jaw. It moves down through the trunk, then the limbs. In the cold it slows, of course, which is why I gave a window rather than…" I heard myself. I stopped. "I gave a window."
+"The body tells you more than a watch. Rigor begins in the small muscles of the face and jaw. It moves down through the trunk, then the limbs. In the cold it slows, of course, which is why I gave a window rather than… I gave a window."
 
 "You did."
 
