@@ -2268,23 +2268,19 @@ He never comes to the galley. Guests don't. He stood in the doorway in his white
 
 "Ice, if you have it," he said. To me. I went to the cold box.
 
-He didn't leave. He watched Martin's knife for a while.
+While he waited, he looked round the galley the way he looks at everything. The stove. The pans. The back of Martin's neck, and the cord on it.
 
-"Your brother," he said. "At Bultfontein. Which shaft?"
+"Bultfontein," he said to Martin. Pleasantly, the way you'd name a horse. "I've been trying to place that number since lunch. Shaft four. We closed it in sixty-six. A fall, as I recall, or the water came in. One loses track." He held out his glass, and I put the ice in it. Two pieces. My hand was very steady. He didn't look at me. "A shocking waste. It took us a year to get that shaft working again."
 
-The knife went on. "Four."
+The knife went on. Thin slices, all the same.
 
-"Four. Yes. A deep one." He swirled his glass. "And how did it happen?"
+"He was nineteen," Martin said.
 
-"A fall."
+Mr. Rhodes swirled the ice in his glass and listened to it.
 
-"Ah." Mr. Rhodes nodded, the way a doctor nods. "Every man who goes down knows what's below him. They're told. We make very sure they're told." He held out his glass, and I put the ice in it. Two pieces. My hand was very steady. "How old was he?"
+"Then he knew the risks," he said.
 
-"Nineteen."
-
-"Then he knew the risks," Mr. Rhodes said.
-
-He smiled at me, and said thank you for the ice, and went.
+He thanked me for the ice, and went.
 
 The knife had stopped on the board.
 
