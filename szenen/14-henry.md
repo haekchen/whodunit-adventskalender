@@ -66,7 +66,7 @@ I don't mean he stood still. Waiters stand still. I mean everything in him stopp
 
 "My brother."
 
-"Ah." Mr. Rhodes let the token go. It swung back against Martin's shirt. "They don't often come back up, those. It's a hard place, Bultfontein. I'm sorry for it."
+"Ah." Mr. Rhodes let the token go. It swung back against Martin's shirt. "Those are meant to be handed in at the shaft, you know. They're company property."
 
 He took his time relighting his cigar. Nobody else at the table said anything at all.
 
