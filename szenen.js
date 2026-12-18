@@ -2423,6 +2423,7 @@ The stove was cold too. Martin lights it at five. Every day, for two years, Mart
   // ───────── Szene 17 ─────────
   {
     titel: "Martin",
+    audio: "szenen/audio/17-martin.mp3",
     text: `
 You asked what I was doing on the stern. I'll tell you what I did. That's what I know.
 

@@ -21,7 +21,8 @@ When a door's text changes after it was recorded, the change goes here until the
 | 14 | Henry | ✅ | ⚠ **Outdated** (18 Dec) |
 | 15 | Lisa | ✅ | ⚠ **Outdated** (18 Dec) |
 | 16 | Sabrina | ✅ | Up to date |
-| 17–23 | | — | Not written yet |
+| 17 | Martin | ✅ | Up to date |
+| 18–23 | | — | Not written yet |
 | 24 | Frank | — | Not final. Reminder: a different voice for each policeman |
 
 ---
