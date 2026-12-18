@@ -1990,6 +1990,7 @@ I did not uncock it.
   // ───────── Szene 14 ─────────
   {
     titel: "Henry",
+    audio: "szenen/audio/14-henry.mp3",
     text: `
 Dr. Bosch didn't come to breakfast. Lisa knocked at nine with a tray, and nobody answered, and she came and found me instead of the Captain. I don't know why. I didn't ask.
 
