@@ -2260,7 +2260,7 @@ I told the Captain exactly what I've told you. Every word.
 
 ---
 
-In the evening I was in the galley for real, with the bread for supper. Martin was at the board. Onions again. He cuts them so thin you can read through them.
+In the evening I was in the galley, with the bread for supper. Martin was at the board. Onions again. He cuts them so thin you can read through them.
 
 Mr. Rhodes came to the galley door.
 
