@@ -64,7 +64,7 @@ You'll want to know that too. Everybody does, in the end.
 
 "I don't go to dinner. I'm not a guest."
 
-"Before it, then. After it."
+"I know. So where were you while they were eating?"
 
 "I ate in the infirmary. Soup. I read for a while. A journal." That was true. "Then I went up on deck. For some air."
 
