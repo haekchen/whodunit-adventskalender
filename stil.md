@@ -72,6 +72,8 @@ Never name the feeling. Show what the body does.
 
 **Don't wear them out.** A subtle tell or clue that one narrator has noticed should not be noticed and pointed out again by other narrators, door after door. Repeating it kills the subtlety. Let a tell come back rarely, and mostly unremarked.
 
+**Worn-out motifs.** The nearly empty ship (rows of empty chairs, white tables, a room for forty with two people in it) has been used enough. Don't use it again unless a scene really needs it.
+
 ---
 
 ## 4. Clues: translucent
