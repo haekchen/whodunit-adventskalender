@@ -2559,6 +2559,7 @@ Mr. Rhodes didn't get up. He sat in the snow, in his ruined suit, and smiled up 
   // ───────── Szene 18 ─────────
   {
     titel: "Henry",
+    audio: "szenen/audio/18-henry.mp3",
     text: `
 "We missed our game this morning, Doc."
 
