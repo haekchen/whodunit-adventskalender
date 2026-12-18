@@ -2297,6 +2297,7 @@ And then, small and dry, the sound of a page turning.
   // ───────── Szene 16 ─────────
   {
     titel: "Sabrina",
+    audio: "szenen/audio/16-sabrina.mp3",
     text: `
 Fifteen thirty. Port engine, oil pressure good. Starboard engine, oil pressure good.
 
