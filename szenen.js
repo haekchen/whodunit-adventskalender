@@ -2101,7 +2101,7 @@ Sabrina wasn't looking at Martin. She was looking at Martin's hands, flat on the
 
 Martin had no business in the engine room. None at all.
 
-I understood it then. Not all of it. Enough. They weren't hiding what they'd done that evening. They were hiding each other.
+So he'd been down there with her, and close enough for that. When, and what the two of them had been doing while the dessert went out, the mark didn't say. Only that whatever it was, they were in it together.
 
 I didn't say anything. I'm not proud of that, but it wasn't hard. I know something about sitting very still while somebody looks for you.
 
