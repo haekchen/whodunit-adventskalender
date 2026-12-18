@@ -2139,6 +2139,7 @@ He smiled at me, very kindly, and wished me good night.
   // ───────── Szene 15 ─────────
   {
     titel: "Lisa",
+    audio: "szenen/audio/15-lisa.mp3",
     text: `
 There is a kind of film where the girl searches a house.
 
