@@ -2819,24 +2819,6 @@ After ten I sang in the lounge, for Martin and Sabrina and a bottle we shouldn't
 Tonight, when I came down from the lounge, Henry was standing at my door.
 
 He had his stick, and his cardigan buttoned up wrong, and he looked as if he'd been standing there a long time, working out what to say. He's like that. He rehearses. I've seen his lips move in the corridor.
-
-"Lisa," he said. "I wanted to say. If anybody asks you. The police, in Stanley." He stopped. Started again. "You were in the galley all evening. I saw you there."
-
-I looked at him.
-
-The infirmary is at the other end of the ship. Two decks down.
-
-I didn't ask him anything. It was a present. You don't ask a man where he got a present. You say thank you.
-
-So I stood on my toes and kissed his cheek.
-
-He went white. Not red, the way he goes when I say good morning. White, all the way down to his collar, as if I'd hit him. He said good night. He said it twice. Then he went off down the corridor, slowly, on his stick.
-
-I went in and lay down in my clothes.
-
-I ran, that night. That's the thing I keep coming back to. I ran all the way, the whole length of the deck, and I didn't look back once.
-
-If I had, maybe I'd have seen him get up.
 `,
   },
   // ───────── Szene 20 ─────────
