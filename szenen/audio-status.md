@@ -21,7 +21,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 14 | Henry | ✅ | ⚠ **Outdated** (18 Dec) |
 | 15 | Lisa | ✅ | ⚠ **Outdated** (18 Dec) |
 | 16 | Martin | ✅ | Up to date (new recording 20 Dec) |
-| 17 | Sabrina | ✅ | Up to date (new recording 21 Dec). The old `16-sabrina.mp3` no longer matches any door |
+| 17 | Sabrina | ✅ | Up to date (new recording 21 Dec) |
 | 18 | Henry | ✅ | Up to date |
 | 19 | Lisa | — | No recording yet |
 | 20–23 | | — | Not written yet |
