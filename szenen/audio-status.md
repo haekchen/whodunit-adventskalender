@@ -20,8 +20,8 @@ When a door's text changes after it was recorded, the change goes here until the
 | 13 | Albert | ✅ | Up to date |
 | 14 | Henry | ✅ | ⚠ **Outdated** (18 Dec) |
 | 15 | Lisa | ✅ | ⚠ **Outdated** (18 Dec) |
-| 16 | Sabrina | ✅ | Up to date |
-| 17 | Martin | ✅ | Up to date |
+| 16 | Martin | ✅ | ⚠ **Outdated** (20 Dec): old door 17 recording, renamed to `16-martin.mp3` |
+| 17 | Sabrina | — | **New text** (20 Dec), no recording yet. The old `16-sabrina.mp3` no longer matches any door |
 | 18 | Henry | ✅ | Up to date |
 | 19 | Lisa | — | No recording yet |
 | 20–23 | | — | Not written yet |
@@ -38,6 +38,15 @@ Please check whether your recording already has these. If it does, mark door 1 �
 - Added after "Seven o'clock. Time for chess.": *"I remember that, because it was the last quiet morning we had."*
 - Henry's science lines were rewritten (graphite, fifty kilobars, cubic lattice, grit for drill bits, "a German at an industrial lab in America whose last papers were very…").
 - Broken-off speech now ends with "…" instead of a dash. (Only matters if the voice reads them differently.)
+
+### Door 16 (Martin): 20 Dec, doors 16 and 17 swapped
+
+- This is the old door 17 (Martin). The recording was renamed from `17-martin.mp3` to `16-martin.mp3`.
+- Added after "That's what I know.": *"But first Peter. Or the rest won't make sense."* and a new section about Peter (Bultfontein, shaft four, the envelope, "a shocking waste"), then *"He smokes on the stern. Every morning…"* up to *"I light the stove at five."*
+
+### Door 17 (Sabrina): 20 Dec, rewritten
+
+- Completely new text (the old door 16 was rewritten and moved here). Needs a new recording.
 
 ### Door 5 (Lisa): 18 Dec, repeated tells cut
 

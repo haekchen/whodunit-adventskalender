@@ -30,8 +30,8 @@
 ## The killing
 
 - **During dinner**, Robert and Lisa sneak away to a private spot on the **icy deck**. Lisa slips away around the gong; Martin serves the main course alone.
-- **The dessert:** Martin then leaves the galley to go to Sabrina (crew mess, upset after door 9). Lisa comes back from the deck minutes after the shove, finds the galley empty, and **serves the dessert as if nothing happened**. Nobody saw her come in from the cold. Frank, straight from the body, sees her humming and reads it as a good mood (door 10). Martin is back for the plates.
-- **Martin & Sabrina:** each is the other's alibi, but neither can say so without exposing their secret. Both stay silent or lie, so both look guilty. Fair explanation later: they were hiding the relationship, not a murder.
+- **The dessert:** Martin then leaves the galley to look for Sabrina (it is the anniversary of his brother's death), and can't find her anywhere (door 17). Lisa comes back from the deck minutes after the shove, finds the galley empty, and **serves the dessert as if nothing happened**. Nobody saw her come in from the cold. Frank, straight from the body, sees her humming and reads it as a good mood (door 10). Martin is back for the plates.
+- **Martin & Sabrina** *(changed 20 Dec)*: they were **not** together. Martin was searching for her; Sabrina, shaken after door 9, was somewhere alone and outside (her coat was wet), and never says where. After the fight (door 16) Martin tells Frank she was with him, but privately he suspects her (door 17). Both look guilty. Fair explanation later: he was hiding the relationship, she was hiding Robert's assault, not a murder.
 - **The morning:** Robert is missed at breakfast, the ship is searched, and the body is found by the deck lockers under the night's snow. **Everyone learns at almost the same moment** (door 11). Nobody, not even the reader, is told about the murder before that.
 - ❓ *Suggestion:* the suitcase is there too, because Robert hid it there or is moving it. That's how Lisa sees it and asks who it's for.
 - Argument. Lisa **shoves** him. He slips on the ice, falls and hits his head.

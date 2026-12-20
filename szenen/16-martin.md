@@ -1,8 +1,24 @@
-# Door 17 — Martin
+# Door 16 — Martin
 
 You asked what I was doing on the stern. I'll tell you what I did. That's what I know.
 
+But first Peter. Or the rest won't make sense.
+
 ---
+
+Peter was my brother. He was nineteen. He went down at Bultfontein because the pay was better than the docks. I was at sea. There was nobody to tell him not to.
+
+Shaft four. There was a fall, and after the fall the water came in. Seven men were below. The company sealed the shaft with them still inside. The water was coming up, and the rest of the mine was worth more than seven men.
+
+A year later they pumped it out. They went back to work. Over him.
+
+The token came to my mother in an envelope, with his last week's pay. Less one day.
+
+Mr. Rhodes called it a shocking waste. He meant the shaft.
+
+---
+
+He smokes on the stern. Every morning, before anyone's up. One cigar at the rail, with a blanket over the white suit. I know because I'm up. I light the stove at five.
 
 I went up at four. I didn't light the stove.
 
