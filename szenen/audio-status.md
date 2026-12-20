@@ -21,7 +21,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 14 | Henry | ✅ | ⚠ **Outdated** (18 Dec) |
 | 15 | Lisa | ✅ | ⚠ **Outdated** (18 Dec) |
 | 16 | Martin | ✅ | Up to date (new recording 20 Dec) |
-| 17 | Sabrina | — | **New text** (20 Dec), no recording yet. The old `16-sabrina.mp3` no longer matches any door |
+| 17 | Sabrina | ✅ | Up to date (new recording 21 Dec). The old `16-sabrina.mp3` no longer matches any door |
 | 18 | Henry | ✅ | Up to date |
 | 19 | Lisa | — | No recording yet |
 | 20–23 | | — | Not written yet |
@@ -38,10 +38,6 @@ Please check whether your recording already has these. If it does, mark door 1 �
 - Added after "Seven o'clock. Time for chess.": *"I remember that, because it was the last quiet morning we had."*
 - Henry's science lines were rewritten (graphite, fifty kilobars, cubic lattice, grit for drill bits, "a German at an industrial lab in America whose last papers were very…").
 - Broken-off speech now ends with "…" instead of a dash. (Only matters if the voice reads them differently.)
-
-### Door 17 (Sabrina): 20 Dec, rewritten
-
-- Completely new text (the old door 16 was rewritten and moved here). Needs a new recording.
 
 ### Door 5 (Lisa): 18 Dec, repeated tells cut
 

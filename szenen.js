@@ -2449,6 +2449,7 @@ Mr. Rhodes didn't get up. He sat in the snow, in his ruined suit, and smiled up 
   // ───────── Szene 17 ─────────
   {
     titel: "Sabrina",
+    audio: "szenen/audio/17-sabrina.mp3",
     text: `
 Zero-one-ten. Rounds.
 
