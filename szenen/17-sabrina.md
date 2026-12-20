@@ -126,7 +126,7 @@ Starboard knocked. I counted three.
 
 He didn't ask where I'd been. He'd asked it, really, by not asking.
 
-I didn't tell him. I'm not going to tell you either.
+I didn't tell him.
 
 ---
 
