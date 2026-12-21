@@ -2832,9 +2832,9 @@ And the balcony. The jacarandas. The two chairs.
 
 He had asked me which side of the street. For the morning sun.
 
-In that moment I knew he would never leave his wife.
+That was when I knew. He was never going to leave her. Not for me, not for anybody.
 
-Shocked and full of anger, I ran back to my cabin.
+Hurt and furious, I turned and ran. All the way back to my cabin, with my face burning in the cold and my breath coming in pieces.
 
 ---
 
