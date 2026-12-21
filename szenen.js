@@ -3013,6 +3013,7 @@ I went forward to check on something.
   // ───────── Szene 21 ─────────
   {
     titel: "Julia",
+    audio: "szenen/audio/21-julia.mp3",
     text: `
 I kept it in my hatbox. Under the green felt hat, the one I never wear. It sat there for four days, and I didn't open it once.
 
