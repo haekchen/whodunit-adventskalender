@@ -28,7 +28,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 21 | Julia | ✅ | Up to date (recorded 21 Dec) |
 | 22 | Lisa | ✅ | Up to date (recorded 21 Dec) |
 | 23 | Martin | ✅ | Up to date (recorded 21 Dec) |
-| 24 | Frank | — | No recording yet. Reminder: a different voice for each policeman |
+| 24 | Frank | ½ | Frank's part recorded (`24-frank-teil1.mp3`, not linked yet). Waiting for the policemen's part (a different voice for each); then join both with 1 s of silence into `24-frank.mp3` |
 
 ---
 
