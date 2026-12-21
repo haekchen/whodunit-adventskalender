@@ -3496,7 +3496,15 @@ I told myself he was dead. I want you to understand that. I told myself, because
 
 I closed the lid.
 
-I'd like to tell you I stood there and fought it out with myself. I didn't. I closed the lid, and I put the case under my oilskin, and I went forward. Something knocked once more, somewhere behind me. A loose block, I thought. I never did find it.
+I'd like to tell you I stood there and fought it out with myself. I didn't. I closed the lid, and I put the case under my oilskin, and I went forward.
+
+I'd gone ten steps when I heard it behind me.
+
+One knock. Wood on wood, close by. Not the rigging. Lower than that, down at deck level, near the lockers. Then nothing. Not a second one. As if whatever made it had stopped itself.
+
+I stood there with the case under my coat and my heart going like a pump. I looked back. Lockers, the rail, the snow coming down, and him. Nothing else.
+
+A loose block, I told myself. Ice in a fitting. I didn't go back to look. I've looked for that block since, every way I know how. I never did find it.
 
 I put the case under my bunk. I went down to the dining room. Mr. Rhodes asked me to sit, and I sat, and the girl brought me the tart. My cuffs were wet. My hands didn't warm up till midnight.
 
