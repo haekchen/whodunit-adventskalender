@@ -11,8 +11,9 @@ window.KALENDER = {
   // VORSCHAU: true  → Testmodus, alle Türchen lassen sich öffnen und
   //                   oben erscheint eine Leiste zum Simulieren eines Datums.
   //           false → echter Betrieb mit Datumssperre.
-  // ⚠️ Vor dem Verschicken unbedingt auf false stellen!
-  vorschau: false,
+  // Steht automatisch auf true, wenn die Seite lokal läuft (localhost),
+  // und auf false auf der echten Seite (GitHub Pages).
+  vorschau: ["localhost", "127.0.0.1"].includes(location.hostname),
 
   // PAPIER (nur Version 1, Eismeer): Was bleibt von einem geöffneten Türchen?
   //   true  → Das Loch zeigt dauerhaft Papier mit der braunen Zahl, die Klappe
