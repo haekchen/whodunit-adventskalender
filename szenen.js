@@ -2980,9 +2980,9 @@ Steps on the deck below. Two people. Voices, a man and a woman, torn up by the w
 
 Then the voices went. The steps too.
 
-I'd always told it to myself as one thing. Voices, a noise, the cold. It wasn't one thing. The voices went first. I'd turned back to the sea. I'd watched a floe go by. I'd checked the heading, and lit a cigarette.
+I'd always told it to myself as one thing, all of a piece. It wasn't. The voices went first. Then I'd turned back to the sea. I'd watched a floe go by. I'd checked the heading, and lit a cigarette, and smoked half of it.
 
-And only then, after all that, the sound. Muffled. Wooden. Once, and once more.
+That's a long time, on a quiet ship.
 
 I stood there with the cigarette going out in my fingers.
 
