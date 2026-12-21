@@ -146,7 +146,7 @@
     return (
       '<section class="raetsel" aria-labelledby="raetsel-titel">' +
       '<h3 id="raetsel-titel">Deine Theorie</h3>' +
-      '<p class="raetsel-intro">Wer ist der Mörder, und wie wurde die Tat begangen? Schreib deine Vermutung auf und schick sie dem Kapitän.</p>' +
+      '<p class="raetsel-intro">Wer ist der Mörder, und wie wurde die Tat begangen? Schreib deine Vermutung auf und schick sie der Polizei.</p>' +
       '<form id="theorie-form" class="raetsel-form" novalidate>' +
       '<label for="theorie-wer">Wer war es?</label>' +
       '<input id="theorie-wer" name="wer" type="text" autocomplete="off" required>' +
