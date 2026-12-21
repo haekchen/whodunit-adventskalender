@@ -72,7 +72,7 @@ I kept that boy at my side for three days. The crew mess. The bridge. The chessb
 
 So we played chess. He resigned a rook up. He knew something. I knew something. Neither of us said it.
 
-I've lain awake over it every night since. I've run it forward and back, like a bad fix. I can't make it come out. That's yours now.
+I've lain awake over it every night since. That's yours now.
 
 ---
 
