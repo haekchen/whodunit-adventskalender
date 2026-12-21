@@ -28,7 +28,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 21 | Julia | ✅ | Up to date (recorded 21 Dec) |
 | 22 | Lisa | ✅ | Up to date (recorded 21 Dec) |
 | 23 | Martin | ✅ | Up to date (recorded 21 Dec) |
-| 24 | Frank | — | Not final. Reminder: a different voice for each policeman |
+| 24 | Frank | — | No recording yet. Reminder: a different voice for each policeman |
 
 ---
 
