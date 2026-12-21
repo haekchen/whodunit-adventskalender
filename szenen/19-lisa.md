@@ -92,7 +92,7 @@ At the bottom of the stairs from the boat deck I had to stop. Somebody was comin
 
 Mrs. Ashby. In her camel coat, with no hat, and snow in her hair. Her face was wet. From the snow, I thought. She held the rail with both hands, like a woman on a ship for the first time.
 
-I stepped back into the doorway of the linen room and stood very still. She went past so close I could smell her scent. She didn't see me. She didn't see anything. She went along the corridor and into her cabin, and I heard the door.
+I stepped back into the doorway of the linen room and stood very still. She went past so close I could smell her. She didn't see me. She didn't see anything. She went along the corridor and into her cabin, and I heard the door.
 
 Then I ran on.
 
