@@ -156,7 +156,7 @@
       '<button type="submit" class="knopf">Theorie abschicken</button>' +
       "</form>" +
       '<div class="raetsel-eingang" id="theorie-eingang" hidden>' +
-      '<p class="raetsel-bestaetigung">Deine Theorie ist beim Kapitän eingegangen.</p>' +
+      '<p class="raetsel-bestaetigung">Deine Theorie ist bei der Polizei eingegangen.</p>' +
       '<blockquote class="raetsel-zitat" id="theorie-zitat"></blockquote>' +
       '<form id="codewort-form" class="raetsel-form" novalidate>' +
       '<label for="codewort">Hast du ein Codewort bekommen?</label>' +
