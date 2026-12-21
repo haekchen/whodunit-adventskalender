@@ -2889,6 +2889,7 @@ I closed the door and leaned on it. I was smiling. I couldn't have told you why.
   // ───────── Szene 20 ─────────
   {
     titel: "Frank",
+    audio: "szenen/audio/20-frank.mp3",
     text: `
 I unlocked Mr. Rhodes's cabin at eight in the morning. The key had been in my pocket all night. I'd felt it there every time I turned over.
 
