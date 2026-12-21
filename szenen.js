@@ -3165,6 +3165,7 @@ I knew exactly who I was going to show it to.
   // ───────── Szene 22 ─────────
   {
     titel: "Lisa",
+    audio: "szenen/audio/22-lisa.mp3",
     text: `
 The last night before Stanley, Martin made a stew. Nobody had asked for anything else. Nobody had asked for anything at all, for days.
 
