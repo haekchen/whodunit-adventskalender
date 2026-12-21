@@ -3198,7 +3198,7 @@ The cold came out like a breath. The light was one bulb in a cage. Shelves, crat
 
 And on the top shelf, at the back, under a sheet, the long shape.
 
-I didn't look at it. I looked at the butter. I took two blocks, and I said thank you to nobody, out loud, and I came out and shut the door and slid the bolt. Then I jammed the spanner back under the handle, exactly as it had been. I don't know why. It seemed important that everything stayed exactly as it had been.
+I didn't look at it. I looked at the butter. I took two blocks and came out and shut the door and slid the bolt. I put the spanner back under the handle, the way I'd found it.
 
 Martin took the butter without a word.
 
