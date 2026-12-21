@@ -18,9 +18,13 @@ The cold room is at the end of the galley, behind a heavy white door with a bolt
 
 The bolt was across. Under the handle somebody had jammed a spanner. A big one, the kind from the engine room, as long as my arm. It was wedged in so hard the door couldn't have moved in a hurricane.
 
-I pulled at it. Nothing. I pulled with both hands. Nothing.
+I pulled at it. Nothing. I pulled with both hands, with my foot against the wall. Nothing.
 
-So I kicked it. Twice, in my good shoes, which you shouldn't do. The second time it came loose and fell on the floor with a noise like a church bell. I picked it up. It was heavy and cold, and there was something dark on the jaws. I thought oil, or rust. I stood it against the wall.
+"Martin."
+
+He put down the knife and came over, wiping his hands on his apron. He took the spanner in one hand and pulled once, hard, and it came out. He leaned it against the wall. There was something dark on the jaws. I thought oil, or rust.
+
+He went back to his onion.
 
 I wasn't thinking about the spanner. I was thinking about the door.
 
@@ -32,9 +36,9 @@ The cold came out like a breath. The light was one bulb in a cage. Shelves, crat
 
 And on the top shelf, at the back, under a sheet, the long shape.
 
-I didn't look at it. I looked at the butter. I took two blocks and came out and shut the door and slid the bolt. I put the spanner back under the handle, the way I'd found it.
+I didn't look at it. I looked at the butter. I took two blocks and came out and shut the door and slid the bolt.
 
-Martin took the butter without a word.
+Martin came over and put the spanner back under the handle. He struck it twice with the heel of his hand, until it sat. Then he took the butter from me without a word.
 
 ---
 
