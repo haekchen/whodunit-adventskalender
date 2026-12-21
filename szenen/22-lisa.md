@@ -104,27 +104,67 @@ I nodded. I couldn't do anything else. I nodded like a doll in the back window o
 
 He did get the chance. He told me by the lockers, with the snow falling on the stones. *They're for Julia.* She was right, and she didn't know how right she was, and she was sitting in my chair being kind to me about it.
 
-I thought about the light in the window. Eleven o'clock, small and yellow, moving towards the stern. Somebody was out there at eleven. Somebody who wasn't me. Maybe he got up. Maybe he was sitting by the lockers with his head in his hands, and somebody came with a torch.
+You can cry, in a scene like that, or you can do something. I've seen enough pictures. When the girl has nothing left, she turns detective.
 
-I held on to that. I held on to it the way you hold the rail in a swell.
+"When did you do that?" I said. I pointed at the violet lines. "The underlining."
 
-"Did you go?" she asked. "After the gong. Did you see him?"
+She looked at them as if somebody else had drawn them. "Yesterday."
 
-"No," I said. "No, señora. I was in the galley. All evening. You can ask the doctor."
+"Not before?"
+
+"I didn't open it before yesterday."
+
+"But you knew he'd be somewhere, señora. After the gong. And you didn't come down to dinner."
+
+"I had a headache."
+
+"Everybody said." I folded my hands on my knee, the way the inspector does in the last reel, in the drawing room, with everybody on the sofas. "Where did you go, with your headache?"
+
+"The library." She said it at once. "And then our cabin."
+
+"The library window looks straight down on the stern."
+
+Something moved in her face. Only a little. "It was dark by then."
+
+"Not at the gong. Not quite."
+
+She smoothed her coat over her knees. Once, and then again, though there was nothing there to smooth.
+
+"I didn't look out of the window, Lisa."
+
+"And after the library? Did you go out at all?"
+
+"In the snow?" she said. "Why would anyone go out in the snow?"
+
+I didn't answer. I could have. I could have said: because I saw you. On the stairs from the boat deck, with snow in your hair, holding the rail with both hands. But to say where I saw her, I'd have had to say where I was coming from.
+
+So I said nothing, and I let her hear me say nothing. That works on the stage too.
+
+She closed the book on her finger. "Did you go?" she asked. "After the gong. Did you see him?"
+
+"No, señora. I was in the galley. All evening. You can ask the doctor."
 
 I don't know why I said the doctor. It just came.
 
+"The doctor," she said.
+
+"He saw me there."
+
 She looked at me for a long moment. Then she looked down at the book.
 
-*After the gong.* She'd underlined it. Twice.
+"If I'd known where he was going, Lisa…" She stopped.
 
-She knew where he'd be. She knew when. And she didn't come down to dinner. *A headache,* everybody said. And later, on the stairs from the boat deck, a woman in a camel coat with snow in her hair, holding the rail with both hands.
+"Yes?"
 
-You can see the whole of the stern from the boat deck.
+"I'd have gone down there myself."
 
-I looked at her hands on the little black book. She looked at mine on my knees. I don't know what she saw. I know what I saw.
+She heard it as soon as it was out. I watched her hear it. The colour came up in her neck, under the scarf, and her hand went there, the hand with the violet finger.
 
-Neither of us said anything at all.
+"To stop him," she said. "I meant, to stop him."
+
+"Of course, señora."
+
+Neither of us said anything after that.
 
 "Well," she said. She put the band back round it, and put it in her handbag, and shut the clasp. "I'm keeping it. In case you wondered. I wouldn't want you to have to look for it any more."
 
@@ -136,7 +176,9 @@ She stood up. At the door she turned round, and smiled at me, the smile from the
 
 ---
 
-I don't know what she did with it. Maybe she gave it to you. Maybe it's at the bottom of the sea by now. I hope so. I'd hope so even if my name wasn't in it.
+You know what I saw on the stairs that night. I've told you. I'd ask her what she was doing up there. And I'd ask her why a woman with a headache underlines *after the gong*, twice.
+
+I don't know what she did with the book. Maybe she gave it to you. Maybe it's at the bottom of the sea by now. I hope so. I'd hope so even if my name wasn't in it.
 
 After she'd gone, I washed the two cups from the morning that were still by my sink. I dried them and put them on the shelf, the handles to the right, the way my mother does.
 
