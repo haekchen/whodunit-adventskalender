@@ -20,7 +20,7 @@ The bolt was across. Under the handle somebody had jammed a spanner. A big one, 
 
 I pulled at it. Nothing. I pulled with both hands. Nothing.
 
-So I kicked it. Twice, in my good shoes, which you shouldn't do. The second time it came loose and fell on the floor with a noise like a church bell. I picked it up. It was heavy and cold, and there was something dark on the jaws. Oil, or rust. I stood it against the wall.
+So I kicked it. Twice, in my good shoes, which you shouldn't do. The second time it came loose and fell on the floor with a noise like a church bell. I picked it up. It was heavy and cold, and there was something dark on the jaws. I thought oil, or rust. I stood it against the wall.
 
 I wasn't thinking about the spanner. I was thinking about the door.
 
