@@ -3264,7 +3264,7 @@ On the page opposite, something else had been crossed out. A few lines, in the s
 
 "He meant to end it," Mrs. Ashby said. "Didn't he? That's what this is. He was going to take you aside after the gong, and tell you it was over. That it was always going to be me."
 
-She said it quite kindly. As if she were telling me the time.
+She said it kindly. A little too kindly, for a wife saying it to the other woman.
 
 "He was going to tell you," she said. "And then he didn't get the chance. So I thought somebody ought to. I'm sorry, Lisa. I am. I know what he was like. I know how he listened."
 
