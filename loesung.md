@@ -123,7 +123,7 @@ Steps 1–4 happen by the end of door 24 (Frank falls in door 24 itself, which t
 
 ## Open points
 
-- Who falls into Henry's false time window (10 p.m. to midnight)? Without alibi: Julia, Albert, Rhodes, Frank, Henry. Lisa, Martin and Sabrina were in the lounge.
+- Who falls into Henry's false time window (10 p.m. to midnight)? Without alibi: Julia, Albert, Rhodes, Frank, Henry. Lisa, Martin and Sabrina were in the lounge. *Planned 21 Dec: Albert (sleeping powder) and an unknown torch on the stern at eleven (Frank), see [szenen/plan-12-23.md](szenen/plan-12-23.md).*
 - Which illness does Henry have (suggestion: childhood polio)?
 - Is the suitcase at the scene of the killing (and is that how Lisa learns it's for Julia)?
 - Does Lisa find out about Sabrina (first crack)?
