@@ -16,11 +16,7 @@ I'm not telling you that so you'll feel sorry for me. I'm telling you so you'll 
 
 ---
 
-The gong had gone. I was on the bridge wing, and I heard them on the deck below. Two people. A man and a woman. Then the voices stopped, and a while after that I heard a sound. Wooden. Twice.
-
-I set Iron Mike and went down.
-
-I've told you that much before. I told you I went to the dining room after. That's true too. I left out the middle.
+You know about the noise. I've told it to you before, and I told it to you true. What I left out is what came between the bridge and the dining room.
 
 I went aft. The snow was only starting. A little, on the rail, on the lockers. Not enough to cover anything.
 
