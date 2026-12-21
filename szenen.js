@@ -3526,7 +3526,7 @@ I'd felt that man's wrist at twenty-five past six.
 
 I couldn't say so. You see that. To say the doctor was wrong, I'd have to say how I knew. And to say how I knew, I'd have to say what I was doing on the stern, and what I'd carried off it.
 
-So I said nothing. My coin stopped, that's all. I don't think anybody noticed. I don't think anybody was looking at me.
+So I said nothing. I had my coin in my fingers. I held on to it, and I listened to the others argue about the watch.
 
 ---
 
