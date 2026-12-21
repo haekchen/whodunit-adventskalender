@@ -2838,8 +2838,6 @@ Hurt and furious, I turned and ran. All the way back to my cabin, with my face b
 
 ---
 
-I went the passenger way, because it's shorter, and nobody uses it at dinner.
-
 At the bottom of the stairs from the boat deck I had to stop. Somebody was coming down.
 
 Mrs. Ashby. In her camel coat, with no hat, and snow in her hair. Her face was wet. From the snow, I thought. She held the rail with both hands, like a woman on a ship for the first time.
