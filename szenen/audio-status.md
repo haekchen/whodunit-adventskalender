@@ -22,7 +22,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 15 | Lisa | ✅ | ⚠ **Outdated** (18 Dec) |
 | 16 | Martin | ✅ | Up to date (new recording 20 Dec) |
 | 17 | Sabrina | ✅ | Up to date (new recording 21 Dec) |
-| 18 | Henry | ✅ | Up to date |
+| 18 | Henry | ✅ | ⚠ **Outdated** (21 Dec) |
 | 19 | Lisa | — | No recording yet |
 | 20–23 | | — | Not written yet |
 | 24 | Frank | — | Not final. Reminder: a different voice for each policeman |
@@ -38,6 +38,10 @@ Please check whether your recording already has these. If it does, mark door 1 �
 - Added after "Seven o'clock. Time for chess.": *"I remember that, because it was the last quiet morning we had."*
 - Henry's science lines were rewritten (graphite, fifty kilobars, cubic lattice, grit for drill bits, "a German at an industrial lab in America whose last papers were very…").
 - Broken-off speech now ends with "…" instead of a dash. (Only matters if the voice reads them differently.)
+
+### Door 18 (Henry): 21 Dec, one sentence pair added
+
+- In the second paragraph, after *"a sedative this time, and he took it."* and before *"Then Mr. Rhodes, in his cabin…"*, added: *"The box on the second shelf was a few powders short of my ledger. I made a note."*
 
 ### Door 5 (Lisa): 18 Dec, repeated tells cut
 

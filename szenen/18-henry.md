@@ -2,7 +2,7 @@
 
 "We missed our game this morning, Doc."
 
-It was nine in the evening. I'd been on my feet since the shot. Dr. Bosch, first: a sedative this time, and he took it. Then Mr. Rhodes, in his cabin, with the Captain at the door and the key in the Captain's pocket. Bruising to the larynx. A burst vessel in the left eye. He'd live. He thanked me very courteously and asked whether I played bridge.
+It was nine in the evening. I'd been on my feet since the shot. Dr. Bosch, first: a sedative this time, and he took it. The box on the second shelf was a few powders short of my ledger. I made a note. Then Mr. Rhodes, in his cabin, with the Captain at the door and the key in the Captain's pocket. Bruising to the larynx. A burst vessel in the left eye. He'd live. He thanked me very courteously and asked whether I played bridge.
 
 Then the bridge, because the Captain wanted me there while he radioed Stanley. Then supper in the chart room, because the Captain was eating there and said I might as well.
 
