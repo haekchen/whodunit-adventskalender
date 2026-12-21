@@ -3467,6 +3467,7 @@ His hands were empty. I'd seen what they held the night before.
   // ───────── Szene 24 ─────────
   {
     titel: "Frank",
+    audio: "szenen/audio/24-frank.mp3",
     text: `
 You've heard them all by now. The cook, the girl, the doctor. Mine's the last, so I'll make it a short one.
 
