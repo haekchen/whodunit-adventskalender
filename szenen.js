@@ -3270,7 +3270,7 @@ She said it quite kindly. As if she were telling me the time.
 
 I nodded. I couldn't do anything else. I nodded like a doll in the back window of a car.
 
-She was right. More right than she knew. I thought of snow, falling on something that shone.
+She was right. More right than she knew.
 
 You can cry, in a scene like that, or you can do something. I've seen enough pictures. When the girl has nothing left, she turns detective.
 
