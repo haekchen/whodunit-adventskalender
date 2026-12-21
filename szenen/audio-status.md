@@ -52,6 +52,8 @@ Please check whether your recording already has these. If it does, mark door 1 �
 - *"He stood there and lit it again, slowly, turning it in the flame until it was burning all the way round."* → *"He stood there and lit it again."*
 - *Henry pushed his glasses up. "I've told you what I see."* → *"I've told you what I see," Henry said.*
 
+**21 Dec, added** (the body, after "snow on his shoulders and in his hair."): *"His face was clean, almost polished, the way it looked in the mornings after he'd shaved."*
+
 ### Door 12 (Frank): 18 Dec, repeated tells cut
 
 - *"He pushed his glasses up. There was a shine on his top lip."* → *"There was a shine on his top lip."*

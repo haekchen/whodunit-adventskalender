@@ -110,7 +110,7 @@ Sabrina stopped. She put her arm out across me, the way you do in a motorcar whe
 
 I walked into it. Then I walked past it.
 
-He was lying on his back, with his face turned towards the sea, as if he'd heard something out there. There was snow on his shoulders and in his hair. There was snow in the fold of his collar. One hand lay open on the deck beside him, bare.
+He was lying on his back, with his face turned towards the sea, as if he'd heard something out there. There was snow on his shoulders and in his hair. His face was clean, almost polished, the way it looked in the mornings after he'd shaved. There was snow in the fold of his collar. One hand lay open on the deck beside him, bare.
 
 The watch was on that wrist. The glass was cracked straight across. The hands had stopped at twenty past six.
 
