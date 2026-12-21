@@ -116,7 +116,7 @@ Around eleven, between two songs, there was a light in the glass. Not mine. Down
 
 I forgot the first line of the next song. Martin looked up. I laughed and started again.
 
-I sang until one in the morning, and they clapped, and I was very good. That was the night. That was all of it.
+I sang until one in the morning, and they clapped, and I was very good. That was the night.
 
 ---
 
