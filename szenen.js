@@ -3096,7 +3096,7 @@ Then, the same night, later. Three words and a time.
 
 And under it: *I shouldn't.*
 
-I already knew. Not about that night. About another one. I'd stood at the end of that corridor myself, under the little red light, and seen what there was to see. I won't tell you about that either. Lisa doesn't know I saw. I'd like to keep it that way, for now.
+I turned that page quite quickly. I don't know why I'm telling you that.
 
 He was right, though. He shouldn't have.
 
