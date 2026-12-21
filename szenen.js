@@ -2866,11 +2866,9 @@ Around eleven, between two songs, there was a light in the glass. Not mine. Down
 
 I forgot the first line of the next song. Martin looked up. I laughed and started again.
 
-I sang until one in the morning, and they clapped, and I was very good. That was the night.
+I sang until one in the morning, and they clapped, and I was very good.
 
----
-
-Tonight, when I came down from the lounge, Henry was standing at my door.
+When I came down from the lounge, Henry was standing at my door.
 
 He had his stick, and his cardigan buttoned up wrong, and he looked as if he'd been standing there a long time, working out what to say. He's like that. He rehearses. I've seen his lips move in the corridor.
 
