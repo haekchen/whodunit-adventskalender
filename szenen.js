@@ -2749,6 +2749,7 @@ At the door I looked back. The Captain was sitting alone in the lamplight. He'd 
   // ───────── Szene 19 ─────────
   {
     titel: "Lisa",
+    audio: "szenen/audio/19-lisa.mp3",
     text: `
 They locked him in his cabin at nine in the morning. By the evening the whole ship had decided.
 
