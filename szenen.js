@@ -2882,7 +2882,7 @@ He looked at me. Then at the door, then at me again. His mouth opened a little. 
 
 That was all. He stood there a moment longer, as if there were more. Then he turned and went back along the corridor, slowly, the stick first and then his foot, the way he walks. I listened to him all the way to the stairs.
 
-Whatever he'd rehearsed, he kept it.
+I closed the door and leaned on it. Some men say it with roses. Henry says it with good night.
 `,
   },
   // ───────── Szene 20 ─────────
