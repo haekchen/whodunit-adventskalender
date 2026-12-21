@@ -15,7 +15,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 8 | Albert | ✅ | Up to date |
 | 9 | Sabrina | ✅ | Up to date |
 | 10 | Frank | ✅ | Up to date |
-| 11 | Julia | ✅ | ⚠ **Outdated** (18 Dec) |
+| 11 | Julia | ✅ | Up to date (new recording 21 Dec) |
 | 12 | Frank | ✅ | ⚠ **Outdated** (18 Dec) |
 | 13 | Albert | ✅ | Up to date |
 | 14 | Henry | ✅ | ⚠ **Outdated** (18 Dec) |
@@ -46,13 +46,6 @@ Please check whether your recording already has these. If it does, mark door 1 �
 
 - Cut: *"Dr. Bosch turned the ring on his finger. Once, all the way round."* (before "My employers pay me a clerk's wage…")
 - Cut: *"He pushed his glasses up."* (Henry, between "…something written at the bottom." and "Then he started telling Sabrina about the ice…")
-
-### Door 11 (Julia): 18 Dec, repeated tells cut
-
-- *"He stood there and lit it again, slowly, turning it in the flame until it was burning all the way round."* → *"He stood there and lit it again."*
-- *Henry pushed his glasses up. "I've told you what I see."* → *"I've told you what I see," Henry said.*
-
-**21 Dec, added** (the body, after "snow on his shoulders and in his hair."): *"His face was clean, almost polished, the way it looked in the mornings after he'd shaved."*
 
 ### Door 12 (Frank): 18 Dec, repeated tells cut
 
