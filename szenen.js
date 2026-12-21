@@ -3272,7 +3272,7 @@ I nodded. I couldn't do anything else. I nodded like a doll in the back window o
 
 She was right. More right than she knew.
 
-You can cry, in a scene like that, or you can do something. I've seen enough pictures. When the girl has nothing left, she turns detective.
+Then, the way it sometimes comes back on the stage, I found my line.
 
 "When did you do that?" I said. I pointed at the violet lines. "The underlining."
 
