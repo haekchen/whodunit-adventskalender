@@ -3260,6 +3260,8 @@ She opened it again, near the back. The last page with writing on it. One line.
 
 There were two lines under it. Violet. The same violet. They were very straight. She must have used a ruler, or a very steady hand.
 
+On the page opposite, something else had been crossed out. A few lines, in the same violet, back and forth and back again, until the paper had gone shiny. You couldn't have read a word of it.
+
 "He meant to end it," Mrs. Ashby said. "Didn't he? That's what this is. He was going to take you aside after the gong, and tell you it was over. That it was always going to be me."
 
 She said it quite kindly. As if she were telling me the time.
@@ -3279,6 +3281,14 @@ She looked at them as if somebody else had drawn them. "Yesterday."
 "Not before?"
 
 "I didn't open it before yesterday."
+
+"And that?" I pointed at the page opposite, the shiny one.
+
+She laid her hand flat over it. "That has nothing to do with you."
+
+"Then who?"
+
+"Nobody you need to worry about, Lisa."
 
 "But you knew he'd be somewhere, señora. After the gong. And you didn't come down to dinner."
 
