@@ -3228,7 +3228,7 @@ Mrs. Ashby. In her camel coat, with a scarf, as if she'd come from a long way aw
 
 "No, thank you."
 
-She sat in my one chair with her handbag on her knees. She opened it. She took out a little book with black cloth covers and an elastic band, and the corners gone soft.
+She sat in my one chair with her handbag on her knees. She opened it. On top lay a man's handkerchief, white, folded very small, with *R.A.* in the corner in blue thread. She moved it aside, the way you move a sleeping cat. Underneath was a little book with black cloth covers and an elastic band, and the corners gone soft.
 
 For three days I'd been looking for leather. I'd had it in my head as leather. That's funny, isn't it? You make a picture of a thing, and then you look for the picture, and the thing sits in somebody's handbag the whole time.
 

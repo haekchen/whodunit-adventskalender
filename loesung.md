@@ -45,6 +45,7 @@
 - Henry saw the two of them sneaking away. Jealousy made him follow them, and that's how he learns about the affair on the night of the murder.
 - He witnesses the killing. Lisa doesn't notice him.
 - **Out of love he starts covering it up** (e.g. removing traces of Lisa, making it look like a drunken fall).
+  - *Decided 21 Dec:* he wipes Lisa's red lipstick off Robert's mouth with Robert's own handkerchief (white, *R.A.* in blue thread) and keeps it. Planted in door 22 (Julia carries one of his), noticed missing in door 23, explained in the reveal.
 - **His cane taps on the deck.** That tapping is what makes Frank come over (see Frank).
 - **Frank approaches.** Henry has to stop before he's finished. **He can't run with his cane**, so he hides nearby, holds still, and has to watch.
 - **Henry sees Frank find the body and take the suitcase.** From now on Henry knows Frank's secret.
