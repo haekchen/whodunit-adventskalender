@@ -106,7 +106,7 @@ I nodded. I couldn't do anything else. I nodded like a doll in the back window o
 
 She was right. More right than she knew.
 
-Then, the way it sometimes comes back on the stage, I found my line.
+I sat up straighter. When my voice came back, it was quite steady.
 
 "When did you do that?" I said. I pointed at the violet lines. "The underlining."
 
