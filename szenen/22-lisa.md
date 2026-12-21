@@ -186,7 +186,7 @@ She stood up. At the door she turned round, and smiled at me, the smile from the
 
 You know what I saw on the stairs that night. I've told you. I'd ask her what she was doing up there. And I'd ask her why a woman with a headache underlines *after the gong*, twice.
 
-I don't know what she did with the book. Maybe she gave it to you. Maybe it's at the bottom of the sea by now. I hope so. I'd hope so even if my name wasn't in it.
+I don't know what she did with the book. Maybe she gave it to you. Maybe it's at the bottom of the sea by now.
 
 After she'd gone, I washed the two cups from the morning that were still by my sink. I dried them and put them on the shelf, the handles to the right, the way my mother does.
 
