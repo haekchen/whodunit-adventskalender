@@ -3272,7 +3272,7 @@ I nodded. I couldn't do anything else. I nodded like a doll in the back window o
 
 She was right. More right than she knew.
 
-I sat up straighter. When my voice came back, it was quite steady.
+I found I was looking at her hands, not at the book.
 
 "When did you do that?" I said. I pointed at the violet lines. "The underlining."
 
