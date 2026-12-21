@@ -112,8 +112,8 @@ I went below and forward, through the lower passage, the long way. The engine ro
 
 "I'll keep an eye out."
 
-She went back to the nut. I went on.
+She bent to the engine again, and I left her to it.
 
-I had a dead man, a lying doctor, and nobody else.
+I had a dead man, a day to Stanley, and nobody else.
 
 I went forward to check on something.
