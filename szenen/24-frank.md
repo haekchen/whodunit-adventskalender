@@ -64,7 +64,7 @@ So I said nothing. I had my coin in my fingers. I held on to it, and I listened 
 
 After that I did the only thing I could think of. I went looking for who'd been on deck at dinner, since I knew that was the hour that mattered. I couldn't tell anybody why.
 
-The cook was out of his galley. The engineer was nowhere. Mr. Rhodes was at the table, and I believed him. The German left before the tart. The wife had a headache. The girl brought the tart. Every one of them came to nothing, or to something I couldn't use.
+The cook was out of his galley. The engineer was nowhere. Mr. Rhodes was at the table, and I believed him. The German left before the tart. The wife had a headache. The girl, nobody saw till she brought the tart. Every one of them came to nothing, or to something I couldn't use.
 
 And the doctor. The doctor had lied, and I didn't know why.
 
