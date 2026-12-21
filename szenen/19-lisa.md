@@ -32,7 +32,7 @@ I thought she meant Mr. Rhodes. I nearly laughed. *Who hasn't he tried it with,*
 
 "Mr. Rhodes?" I asked.
 
-"Mr. Ashby." She still didn't look up. "In the engine room. The night he… Before dinner. He'd had a drink. He said I was wasted down there. He put his hand…" She stopped. "Then he said sorry. That's all. I wanted somebody to know. I didn't want it to be Martin."
+"Mr. Ashby." She still didn't look up. "In the engine room. The night he… Before dinner. He'd had a drink. Only he wasn't drunk the way men get drunk. He was slow. He kept blinking, like he was falling asleep standing up. He said I was wasted down there. He put his hand…" She stopped. "Then he said sorry. That's all. I wanted somebody to know. I didn't want it to be Martin."
 
 You know the scene. The heroine hears the thing that breaks her heart, and she doesn't let it show. She lifts her chin. She makes a joke. The audience knows, and she knows the audience knows, and that's what makes them cry.
 
@@ -88,6 +88,20 @@ Shocked and full of anger, I ran back to my cabin.
 
 ---
 
+I went the passenger way, because it's shorter, and nobody uses it at dinner.
+
+At the bottom of the stairs from the boat deck I had to stop. Somebody was coming down.
+
+Mrs. Ashby. In her camel coat, with no hat, and snow in her hair. Her face was wet. From the snow, I thought. She held the rail with both hands, like a woman on a ship for the first time.
+
+I stepped back into the doorway of the linen room and stood very still. She went past so close I could smell her scent. She didn't see me. She didn't see anything. She went along the corridor and into her cabin, and I heard the door.
+
+Then I ran on.
+
+You can see the whole of the stern from the boat deck. I know. I've stood up there for the icebergs. I didn't think about it that night. I've thought about it since.
+
+---
+
 I sat on my bunk. I don't know how long.
 
 Then I got up and looked in the mirror over the sink. My face was white and my mouth was smudged, where he'd kissed me. I washed my face. I did my lipstick again, the red one, very carefully, the way you do before you go on. You can't go on with a smudged mouth.
@@ -98,10 +112,28 @@ It was empty. Nobody at the stove. The tart was on the counter, already cut, wit
 
 So I put on my apron, and I took out the tart.
 
-After ten I sang in the lounge, for Martin and Sabrina and a bottle we shouldn't have opened. I sang until one in the morning, and they clapped, and I was very good. That was the night. That was all of it.
+After ten I sang in the lounge, for Martin and Sabrina and a bottle we shouldn't have opened. I sang to the window, the way I always do.
+
+Around eleven, between two songs, there was a light in the glass. Not mine. Down on the after deck, small and yellow in the grey, moving. A torch. It went slowly towards the stern, and stopped there a long time. Then it went out.
+
+I forgot the first line of the next song. Martin looked up. I laughed and started again.
+
+I sang until one in the morning, and they clapped, and I was very good. That was the night. That was all of it.
 
 ---
 
 Tonight, when I came down from the lounge, Henry was standing at my door.
 
 He had his stick, and his cardigan buttoned up wrong, and he looked as if he'd been standing there a long time, working out what to say. He's like that. He rehearses. I've seen his lips move in the corridor.
+
+"Henry," I said. "It's late."
+
+"Yes."
+
+He looked at me. Then at the door, then at me again. His mouth opened a little. I waited. In the films this is where the shy one says it, all at once, and the music comes up.
+
+"Good night, Lisa," he said.
+
+That was all. He stood there a moment longer, as if there were more. Then he turned and went back along the corridor, slowly, the stick first and then his foot, the way he walks. I listened to him all the way to the stairs.
+
+Whatever he'd rehearsed, he kept it.
