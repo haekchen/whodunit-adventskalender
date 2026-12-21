@@ -168,9 +168,7 @@ She looked at me for a long moment. Then she looked down at the book.
 
 "I'd have gone down there myself."
 
-She heard it as soon as it was out. I watched her hear it. The colour came up in her neck, under the scarf, and her hand went there, the hand with the violet finger.
-
-"To stop him," she said. "I meant, to stop him."
+She looked at the porthole. "To stop him."
 
 "Of course, señora."
 
