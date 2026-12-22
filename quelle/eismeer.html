@@ -77,6 +77,17 @@
   .seite { flex: 1; min-height: 0; color: var(--tinte); overflow-y: auto; overscroll-behavior: contain; }
   .seite .szene { max-width: 1060px; margin: 0 auto; box-sizing: border-box; }
   .seite .szene-blatt + .szene-blatt { margin-top: 18px; }
+  /* Hörbuch-Player, bleibt beim Lesen oben stehen */
+  .hoerbuch {
+    position: sticky; top: 0; z-index: 3; box-sizing: border-box; max-width: 1060px; margin: 0 auto 10px; padding: 10px 16px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+    background: var(--papier); border-radius: 4px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+  .hoerbuch label { font-family: var(--f-display); font-style: italic; font-weight: 600; font-size: 1.4rem; }
+  .hoerbuch select { height: 32px; font: inherit; color: var(--tinte); background: #fffbea; border: 1px solid var(--tinte-hell); border-radius: 2px; color-scheme: light; }
+  .hoerbuch select:focus-visible { outline: 2px solid var(--rotbraun); outline-offset: 2px; }
+  .hoerbuch .szene-audio { flex: 1 1 300px; }
+  .seite .szene-blatt { scroll-margin-top: 80px; }
   .buch-inhalt ul { margin: 0; padding: 0; list-style: none; line-height: 2; }
   .buch-inhalt a { color: var(--rotbraun); }
 
@@ -417,6 +428,7 @@
     body.mit-vorschau .buehne { padding-bottom: calc(clamp(12px, 3vh, 28px) + 84px); }
     .position { text-align: left; }
     .haupt-nav button { padding: 0 9px; }
+    .seite .szene-blatt { scroll-margin-top: 140px; }
     .haupt-nav form { width: 100%; margin: 6px 0 0; padding: 0; }
     .haupt-nav input { flex: 1; min-width: 0; }
     .vorschau-leiste label:not(.vorschau-papier) { display: none; }

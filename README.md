@@ -3,7 +3,7 @@
 Ein digitaler Adventskrimi in 24 Szenen: ein 3D-Dampfboot im Eismeer mit 24 Türchen.
 Türchen *n* öffnet sich am *n*. Dezember (deutsche Zeit). Am 24. schickt sie ihre
 Theorie ab. Außerdem erscheint oben eine Navigationsleiste: Kalender, Auflösung (mit Teaserbild)
-und ganzes Buch. Die letzten beiden öffnen sich erst mit dem Passwort in der Leiste.
+und ganzes Buch (mit Hörbuch). Die letzten beiden öffnen sich erst mit dem Passwort in der Leiste.
 Die Seite ist rein statisch und läuft auf GitHub Pages.
 
 ## Dateien

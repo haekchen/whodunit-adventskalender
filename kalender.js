@@ -228,10 +228,25 @@
   function buchHtml() {
     const kapitel = cfg.szenen.map((s, i) => ({ id: "kapitel-" + (i + 1), nr: i + 1 + ". ", s }));
     kapitel.push({ id: "kapitel-aufloesung", nr: "", s: cfg.tag24.aufloesung });
-    return '<article class="szene"><nav class="szene-blatt buch-inhalt" aria-label="Inhalt"><ul>' +
+    const hoerbar = kapitel.filter((k) => k.s.audio);
+    return '<div class="hoerbuch"><label for="hoerbuch-kapitel">Hörbuch</label><select id="hoerbuch-kapitel">' +
+      hoerbar.map((k) => '<option value="' + esc(k.s.audio) + '">' + esc(k.nr + k.s.titel) + "</option>").join("") + "</select>" +
+      audioHtml(hoerbar[0].s.audio) + "</div>" +
+      '<article class="szene"><nav class="szene-blatt buch-inhalt" aria-label="Inhalt"><ul>' +
       kapitel.map((k) => '<li><a href="#' + k.id + '">' + esc(k.nr + k.s.titel) + "</a></li>").join("") + "</ul></nav>" +
       kapitel.map((k, i) => blattHtml(k.id, i < 24 ? "Szene " + (i + 1) + " · " + (i + 1) + ". Dezember" : "", k.s)).join("") +
       "</article>";
+  }
+
+  // Hörbuch: ein Player für alle Kapitel, am Ende eines Kapitels läuft das nächste weiter
+  function hoerbuchVerdrahten(box) {
+    const wahl = box.querySelector("select"), a = box.querySelector("audio");
+    const lade = () => { a.src = wahl.value; a.play().catch(() => {}); };
+    audioVerdrahten(box.querySelector(".szene-audio"));
+    wahl.addEventListener("change", lade);
+    a.addEventListener("ended", () => {
+      if (wahl.selectedIndex < wahl.options.length - 1) { wahl.selectedIndex++; lade(); }
+    });
   }
 
   // nav: die Leiste, seite: Bereich für Auflösung/Buch, kalenderTeile: was dort verschwindet
@@ -245,7 +260,9 @@
     function zeige(name) {
       if (name !== aktiv) {
         aktiv = name;
+        seite.querySelectorAll("audio").forEach((a) => a.pause()); // ein entferntes <audio> spielt sonst weiter
         seite.innerHTML = inhalt[name] ? inhalt[name]() : "";
+        if (name === "buch") hoerbuchVerdrahten(seite.querySelector(".hoerbuch"));
         seite.scrollTop = 0;
       }
       seite.hidden = name === "kalender";
