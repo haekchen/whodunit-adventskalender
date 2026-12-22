@@ -29,7 +29,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 22 | Lisa | ✅ | Up to date (recorded 21 Dec) |
 | 23 | Martin | ✅ | Up to date (recorded 21 Dec) |
 | 24 | Frank | ✅ | Up to date (Frank + policemen, joined with 1 s silence, 21 Dec) |
-| Reveal | Inspector, Constable, narrator | — | No recording yet. Same two police voices as door 24 |
+| Reveal | Inspector, Constable, narrator | ✅ | Up to date (22 Dec). Made with Kokoro (free, local), not ElevenLabs: Inspector bm_george, Constable bm_daniel, narrator bf_emma. The police voices differ from door 24 |
 
 ---
 

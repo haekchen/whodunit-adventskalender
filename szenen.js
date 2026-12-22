@@ -49,6 +49,7 @@ window.KALENDER = {
     // shortcut: steht lesbar im Quelltext, verschlüsseln falls jemand dort nachsieht.
     aufloesung: {
       titel: "The Reveal",
+      audio: "szenen/audio/25-reveal.mp3",
       text: `
 "I believe it happened like this…"
 

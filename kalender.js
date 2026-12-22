@@ -221,7 +221,8 @@
       '<div class="szene-text">' + absaetze(s.text) + "</div>" + (anhang || "") + "</div>";
   }
   function aufloesungHtml() {
-    return '<article class="szene">' + blattHtml("aufloesung", "", cfg.tag24.aufloesung,
+    return '<div class="hoerbuch">' + audioHtml(cfg.tag24.aufloesung.audio) + "</div>" +
+      '<article class="szene">' + blattHtml("aufloesung", "", cfg.tag24.aufloesung,
       '<figure class="raetsel-teaser"><img src="' + esc(cfg.tag24.teaserBild || platzhalterTeaser()) + '" alt="Ein erster Blick auf dein Weihnachtsgeschenk">' +
       "<figcaption>Ein erster Blick auf dein Weihnachtsgeschenk.</figcaption></figure>") + "</article>";
   }
@@ -262,6 +263,7 @@
         aktiv = name;
         seite.querySelectorAll("audio").forEach((a) => a.pause()); // ein entferntes <audio> spielt sonst weiter
         seite.innerHTML = inhalt[name] ? inhalt[name]() : "";
+        if (name === "aufloesung") audioVerdrahten(seite.querySelector(".szene-audio"));
         if (name === "buch") hoerbuchVerdrahten(seite.querySelector(".hoerbuch"));
         seite.scrollTop = 0;
       }
