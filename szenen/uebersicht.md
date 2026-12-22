@@ -47,7 +47,7 @@ From door 11 on, **everyone knows**: the body is found in the morning and the ne
 
 **Doors 12–23:** open. Seven alternative structures: [plan-12-23-optionen.md](plan-12-23-optionen.md).
 
-**After door 24 (reveal):** The certain policeman explains what happened. Henry didn't do it. He saw it. Lisa did.
+**After door 24 (reveal):** ✅ *Written 22 Dec:* [25-reveal.md](25-reveal.md), shown on the website after the codeword. The certain policeman explains what happened. Henry didn't do it. He saw it. Lisa did.
 
 ### The testimony frame
 - Doors 1–24 are **statements to the police in Port Stanley (Falkland Islands)**, given after the voyage. The reader only learns this in door 24.

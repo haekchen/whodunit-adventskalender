@@ -122,6 +122,19 @@ Steps 1–4 happen by the end of door 24 (Frank falls in door 24 itself, which t
 
 ---
 
+## Decided in the reveal (22 Dec)
+
+- **Lockers:** Sabrina did send Robert there. Door 9 now has him leave well before the gong, so he can hide the case, tell Lisa and write in the notebook.
+- **Notebook:** Julia had been reading it for days (page turning, door 15) and lied out of shame.
+- **Glass with the white ring:** Albert's own. He drank soda water with a powder in it. Robert was only drunk.
+- **How Rhodes knew:** he overheard the blackmail from the library window (cigar smoke, door 8) and later saw Robert hide the case.
+- **Lisa's gap as proof:** she never says what Robert did when she ran, because he was already down.
+- **Handkerchief:** found in Henry's jacket, *R.A.*, a pink stain that wouldn't wash out.
+- **Robert died within a minute or two.** Neither Frank nor Henry could have saved him.
+- **Ending:** no confession. They hear Lisa humming and go to fetch her. The crossword answer is "goodbye".
+
+---
+
 ## Open points
 
 - Who falls into Henry's false time window (10 p.m. to midnight)? Without alibi: Julia, Albert, Rhodes, Frank, Henry. Lisa, Martin and Sabrina were in the lounge. *Planned 21 Dec: Albert (sleeping powder) and an unknown torch on the stern at eleven (Frank), see [szenen/plan-12-23.md](szenen/plan-12-23.md).*

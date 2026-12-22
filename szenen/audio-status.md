@@ -13,7 +13,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 6 | Frank | ✅ | Up to date |
 | 7 | Lisa | ✅ | Up to date |
 | 8 | Albert | ✅ | Up to date |
-| 9 | Sabrina | ✅ | Up to date |
+| 9 | Sabrina | ✅ | ⚠ **Outdated** (22 Dec) |
 | 10 | Frank | ✅ | Up to date |
 | 11 | Julia | ✅ | Up to date (new recording 21 Dec) |
 | 12 | Frank | ✅ | ⚠ **Outdated** (18 Dec) |
@@ -29,6 +29,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 22 | Lisa | ✅ | Up to date (recorded 21 Dec) |
 | 23 | Martin | ✅ | Up to date (recorded 21 Dec) |
 | 24 | Frank | ✅ | Up to date (Frank + policemen, joined with 1 s silence, 21 Dec) |
+| Reveal | Inspector, Constable, narrator | — | No recording yet. Same two police voices as door 24 |
 
 ---
 
@@ -69,3 +70,10 @@ Please check whether your recording already has these. If it does, mark door 1 �
 - *"The coin stopped again. This time it stayed stopped."* → *"The coin stopped. This time it stayed stopped."*
 - *"He wrote something short. Then he pushed his glasses up, and his hand stayed by his face a moment, as if he'd forgotten it there. The crew mess…"* → *"He wrote something short. The crew mess…"*
 - *"The knife went on. Thin slices, all the same."* → *"The knife went on."*
+
+### Door 9 (Sabrina): 22 Dec, Robert leaves before the gong
+
+- Cut: *"Then the dinner gong. You can just hear it down here if the engines are slow. A faint bronze sound through the deckhead, like something happening in another house."* (after "for a long time.")
+- *"He picked up his jacket."* → *"Then he picked up his jacket."*
+- *"Duty calls," he said.* → *"I should go and dress for dinner," he said.*
+- Added before "Eighteen fifteen.": *"Eighteen-oh-five. The dinner gong. You can just hear it down here if the engines are slow. A faint bronze sound through the deckhead, like something happening in another house."*

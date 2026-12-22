@@ -190,6 +190,7 @@
     function zeigeTeaser() {
       root.querySelector("#teaser-bild").src = cfg.tag24.teaserBild || platzhalterTeaser();
       teaser.hidden = false;
+      root.querySelector("#aufloesung").hidden = false;
       cform.hidden = true;
     }
 
@@ -276,7 +277,13 @@
       "</header>" +
       '<div class="szene-text">' + absaetze(s.text) + "</div>" +
       (n === 24 ? tag24Html() : "") +
-      "</div></article>";
+      "</div>" +
+      // eigene Doppelseite, sonst mischen sich die Spalten mit Franks Text
+      (n === 24
+        ? '<div class="szene-blatt" id="aufloesung" hidden><header><h2>' + esc(cfg.tag24.aufloesung.titel) + "</h2></header>" +
+          '<div class="szene-text">' + absaetze(cfg.tag24.aufloesung.text) + "</div></div>"
+        : "") +
+      "</article>";
     dialog.querySelector(".szene-zu").addEventListener("click", () => dialog.close());
     if (n === 24) tag24Verdrahten(dialog);
     if (s.audio) audioVerdrahten(dialog.querySelector(".szene-audio"));

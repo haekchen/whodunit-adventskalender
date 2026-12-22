@@ -118,17 +118,17 @@ He didn't say anything. He looked at the empty doorway for a long time.
 
 ---
 
-Then the dinner gong. You can just hear it down here if the engines are slow. A faint bronze sound through the deckhead, like something happening in another house.
+Then he picked up his jacket.
 
-He picked up his jacket.
-
-"Duty calls," he said. He smiled at me, but it wasn't the same smile. "Thank you for the tour. Truly."
+"I should go and dress for dinner," he said. He smiled at me, but it wasn't the same smile. "Thank you for the tour. Truly."
 
 He went up the ladder, faster than he'd come down.
 
 I told your colleague all this. He wrote it down. He didn't ask about the engines.
 
 ---
+
+Eighteen-oh-five. The dinner gong. You can just hear it down here if the engines are slow. A faint bronze sound through the deckhead, like something happening in another house.
 
 Eighteen fifteen. Port engine, oil pressure good. Starboard engine, oil pressure good. I wrote it in the log. My hand was shaking, so the numbers are ugly. You can look. They're still true.
 
