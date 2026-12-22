@@ -9,7 +9,7 @@
   const SPEICHER = {
     geoeffnet: "adventskalender-" + cfg.jahr + "-geoeffnet",
     theorie: "adventskalender-" + cfg.jahr + "-theorie",
-    teaser: "adventskalender-" + cfg.jahr + "-teaser",
+    passwort: "adventskalender-" + cfg.jahr + "-passwort",
     simulation: "adventskalender-" + cfg.jahr + "-simulation",
     papier: "adventskalender-" + cfg.jahr + "-papier",
   };
@@ -141,7 +141,7 @@
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
 
-  /* ── Tag 24: Formular & Codewort ── */
+  /* ── Tag 24: Formular ── */
   function tag24Html() {
     return (
       '<section class="raetsel" aria-labelledby="raetsel-titel">' +
@@ -158,17 +158,7 @@
       '<div class="raetsel-eingang" id="theorie-eingang" hidden>' +
       '<p class="raetsel-bestaetigung">Deine Theorie ist bei der Polizei eingegangen.</p>' +
       '<blockquote class="raetsel-zitat" id="theorie-zitat"></blockquote>' +
-      '<form id="codewort-form" class="raetsel-form" novalidate>' +
-      '<label for="codewort">Hast du ein Codewort bekommen?</label>' +
-      '<div class="raetsel-zeile"><input id="codewort" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">' +
-      '<button type="submit" class="knopf">Einlösen</button></div>' +
-      '<p class="raetsel-fehler" id="codewort-fehler" hidden></p>' +
-      "</form>" +
       "</div>" +
-      '<figure class="raetsel-teaser" id="teaser" hidden>' +
-      '<img id="teaser-bild" alt="Ein erster Blick auf dein Weihnachtsgeschenk">' +
-      "<figcaption>Ein erster Blick auf dein Weihnachtsgeschenk.</figcaption>" +
-      "</figure>" +
       "</section>"
     );
   }
@@ -178,25 +168,15 @@
     const eingang = root.querySelector("#theorie-eingang");
     const zitat = root.querySelector("#theorie-zitat");
     const fehler = root.querySelector("#theorie-fehler");
-    const cform = root.querySelector("#codewort-form");
-    const cfehler = root.querySelector("#codewort-fehler");
-    const teaser = root.querySelector("#teaser");
 
     function zeigeEingang(t) {
       form.hidden = true;
       eingang.hidden = false;
       zitat.innerHTML = "<p><strong>" + esc(t.wer) + "</strong></p>" + absaetze(t.wie);
     }
-    function zeigeTeaser() {
-      root.querySelector("#teaser-bild").src = cfg.tag24.teaserBild || platzhalterTeaser();
-      teaser.hidden = false;
-      root.querySelector("#aufloesung").hidden = false;
-      cform.hidden = true;
-    }
 
     const gespeichert = lies(SPEICHER.theorie, null);
     if (gespeichert) zeigeEingang(gespeichert);
-    if (lies(SPEICHER.teaser, false)) zeigeTeaser();
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
@@ -231,22 +211,83 @@
       schreib(SPEICHER.theorie, theorie);
       zeigeEingang(theorie);
     });
+  }
 
-    cform.addEventListener("submit", async (e) => {
+  /* ── Navigationsleiste ab dem 24. Dezember: Kalender, Auflösung, ganzes Buch ── */
+  function blattHtml(id, kopf, s, anhang) {
+    return '<div class="szene-blatt" id="' + id + '"><header>' +
+      (kopf ? '<p class="szene-kopf">' + esc(kopf) + "</p>" : "") +
+      "<h2>" + esc(s.titel) + "</h2></header>" +
+      '<div class="szene-text">' + absaetze(s.text) + "</div>" + (anhang || "") + "</div>";
+  }
+  function aufloesungHtml() {
+    return '<article class="szene">' + blattHtml("aufloesung", "", cfg.tag24.aufloesung,
+      '<figure class="raetsel-teaser"><img src="' + esc(cfg.tag24.teaserBild || platzhalterTeaser()) + '" alt="Ein erster Blick auf dein Weihnachtsgeschenk">' +
+      "<figcaption>Ein erster Blick auf dein Weihnachtsgeschenk.</figcaption></figure>") + "</article>";
+  }
+  function buchHtml() {
+    const kapitel = cfg.szenen.map((s, i) => ({ id: "kapitel-" + (i + 1), nr: i + 1 + ". ", s }));
+    kapitel.push({ id: "kapitel-aufloesung", nr: "", s: cfg.tag24.aufloesung });
+    return '<article class="szene"><nav class="szene-blatt buch-inhalt" aria-label="Inhalt"><ul>' +
+      kapitel.map((k) => '<li><a href="#' + k.id + '">' + esc(k.nr + k.s.titel) + "</a></li>").join("") + "</ul></nav>" +
+      kapitel.map((k, i) => blattHtml(k.id, i < 24 ? "Szene " + (i + 1) + " · " + (i + 1) + ". Dezember" : "", k.s)).join("") +
+      "</article>";
+  }
+
+  // nav: die Leiste, seite: Bereich für Auflösung/Buch, kalenderTeile: was dort verschwindet
+  function navigation(nav, seite, kalenderTeile, beimKalender) {
+    const form = nav.querySelector("form"), feld = form.querySelector("input"), fehler = nav.querySelector(".nav-fehler");
+    const knoepfe = Array.from(nav.querySelectorAll("[data-seite]"));
+    const inhalt = { aufloesung: aufloesungHtml, buch: buchHtml };
+    let aktiv = "kalender";
+    const offen = () => freigeschaltet(24) && lies(SPEICHER.passwort, false) === true;
+
+    function zeige(name) {
+      if (name !== aktiv) {
+        aktiv = name;
+        seite.innerHTML = inhalt[name] ? inhalt[name]() : "";
+        seite.scrollTop = 0;
+      }
+      seite.hidden = name === "kalender";
+      kalenderTeile.forEach((t) => { t.hidden = name !== "kalender"; });
+      knoepfe.forEach((k) => {
+        if (k.dataset.seite === name) k.setAttribute("aria-current", "page");
+        else k.removeAttribute("aria-current");
+      });
+    }
+    function pruefen() {
+      const frei = offen();
+      nav.hidden = !freigeschaltet(24);
+      form.hidden = frei;
+      knoepfe.forEach((k) => {
+        const zu = k.dataset.seite !== "kalender" && !frei;
+        k.classList.toggle("zu", zu);
+        k.setAttribute("aria-label", k.textContent.trim() + (zu ? ", verschlossen" : ""));
+      });
+      zeige(frei ? aktiv : "kalender");
+    }
+
+    knoepfe.forEach((k) => k.addEventListener("click", () => {
+      if (k.classList.contains("zu")) { hinweis("Noch verschlossen. Gib oben das Passwort ein."); feld.focus(); return; }
+      zeige(k.dataset.seite);
+      if (k.dataset.seite === "kalender") beimKalender();
+    }));
+    feld.addEventListener("input", () => { fehler.hidden = true; });
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const wort = root.querySelector("#codewort").value.trim().toLowerCase();
+      const wort = feld.value.trim().toLowerCase();
       if (!wort) return;
       let ok = false;
       try { ok = (await sha256(wort)) === cfg.tag24.codewortHash; } catch (err) {}
-      if (ok) {
-        cfehler.hidden = true;
-        schreib(SPEICHER.teaser, true);
-        zeigeTeaser();
-      } else {
-        cfehler.textContent = "Dieses Codewort stimmt nicht.";
-        cfehler.hidden = false;
-      }
+      fehler.hidden = ok;
+      if (!ok) { feld.select(); return; }
+      feld.value = "";
+      schreib(SPEICHER.passwort, true);
+      pruefen();
+      hinweis("Auflösung und Buch sind jetzt offen.");
     });
+    window.addEventListener("kalender:aenderung", pruefen);
+    pruefen();
   }
 
   /* ── Szenen-Dialog ── */
@@ -277,13 +318,7 @@
       "</header>" +
       '<div class="szene-text">' + absaetze(s.text) + "</div>" +
       (n === 24 ? tag24Html() : "") +
-      "</div>" +
-      // eigene Doppelseite, sonst mischen sich die Spalten mit Franks Text
-      (n === 24
-        ? '<div class="szene-blatt" id="aufloesung" hidden><header><h2>' + esc(cfg.tag24.aufloesung.titel) + "</h2></header>" +
-          '<div class="szene-text">' + absaetze(cfg.tag24.aufloesung.text) + "</div></div>"
-        : "") +
-      "</article>";
+      "</div></article>";
     dialog.querySelector(".szene-zu").addEventListener("click", () => dialog.close());
     if (n === 24) tag24Verdrahten(dialog);
     if (s.audio) audioVerdrahten(dialog.querySelector(".szene-audio"));
@@ -378,13 +413,13 @@
     });
     leiste.querySelector("#vorschau-reset").addEventListener("click", () => {
       schreib(SPEICHER.geoeffnet, []);
-      try { localStorage.removeItem(SPEICHER.theorie); localStorage.removeItem(SPEICHER.teaser); } catch (e) {}
+      try { localStorage.removeItem(SPEICHER.theorie); localStorage.removeItem(SPEICHER.passwort); } catch (e) {}
       melde();
     });
   }
 
   window.Kalender = {
     cfg, heute, freigeschaltet, tageBis, geoeffnet, merkeGeoeffnet,
-    gesperrtText, papierBleibt, zeigeSzene, hinweis, vorschauLeiste, esc, position,
+    gesperrtText, papierBleibt, zeigeSzene, hinweis, vorschauLeiste, navigation, esc, position,
   };
 })();

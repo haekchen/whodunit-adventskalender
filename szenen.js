@@ -37,15 +37,15 @@ window.KALENDER = {
     // Leer lassen = die Antwort wird nur im Browser gespeichert.
     formularAdresse: "",
 
-    // SHA-256-Hash des Codeworts, das du ihr schickst, wenn die Lösung stimmt.
+    // SHA-256-Hash des Passworts für die Navigationsleiste (öffnet Auflösung und Buch).
     // Aktuell: "polarstern" (Groß-/Kleinschreibung egal).
     codewortHash: "9855483da3d6768e38a08e7f55648bb9c25e5fc566d1c9ef60f543d5cc932c54",
 
-    // Bild, das nach dem richtigen Codewort erscheint (Dateiname oder Adresse).
+    // Bild unter der Auflösung (Dateiname oder Adresse).
     // Leer lassen = Platzhalter.
     teaserBild: "",
 
-    // Die Auflösung. Erscheint erst nach dem richtigen Codewort.
+    // Die Auflösung. Öffnet sich erst mit dem Passwort in der Navigationsleiste.
     // shortcut: steht lesbar im Quelltext, verschlüsseln falls jemand dort nachsieht.
     aufloesung: {
       titel: "The Reveal",

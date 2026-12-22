@@ -2,7 +2,8 @@
 
 Ein digitaler Adventskrimi in 24 Szenen: ein 3D-Dampfboot im Eismeer mit 24 Türchen.
 Türchen *n* öffnet sich am *n*. Dezember (deutsche Zeit). Am 24. schickt sie ihre
-Theorie ab, und mit dem richtigen Codewort sieht sie das Teaserbild.
+Theorie ab. Außerdem erscheint oben eine Navigationsleiste: Kalender, Auflösung (mit Teaserbild)
+und ganzes Buch. Die letzten beiden öffnen sich erst mit dem Passwort in der Leiste.
 Die Seite ist rein statisch und läuft auf GitHub Pages.
 
 ## Dateien
@@ -26,7 +27,7 @@ Die Seite ist rein statisch und läuft auf GitHub Pages.
   **Auf der Live-Seite muss `vorschau: false` stehen**, sonst kann sie alles sofort lesen.
 - **`papierBleibt`**: `true` = geöffnete Türchen bleiben als Papier mit Zahl stehen;
   `false` = das Papier verblasst nach dem Schließen, nur eine feine Linie bleibt.
-- **`codewortHash`**: SHA-256-Hash des Codeworts, klein geschrieben eingeben:
+- **`codewortHash`**: SHA-256-Hash des Passworts für die Navigationsleiste, klein geschrieben eingeben:
   ```
   echo -n "wort" | sha256sum
   ```
@@ -46,7 +47,7 @@ python3 -m http.server
 ```
 
 Dann http://localhost:8000 öffnen. Nicht einfach die Datei doppelklicken: Die
-Codewort-Prüfung funktioniert nur über https oder localhost.
+Passwort-Prüfung funktioniert nur über https oder localhost.
 Zum Ausprobieren `vorschau: true` setzen, **vor dem Hochladen wieder auf `false`**.
 
 ## index.html neu erzeugen

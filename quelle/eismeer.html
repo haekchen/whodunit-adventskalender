@@ -52,6 +52,34 @@
   }
   body.mit-vorschau .buehne { padding-bottom: calc(clamp(12px, 3vh, 28px) + 52px); }
 
+  /* Navigationsleiste, erscheint am 24. Dezember */
+  .haupt-nav {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    padding: 8px 12px; background: rgba(5, 14, 22, 0.78); border: 1px solid var(--glas-rand); border-radius: 4px;
+    font-family: var(--f-mono); font-size: 0.8rem;
+  }
+  .haupt-nav button {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px;
+    font: inherit; color: var(--eis); background: transparent; border: 1px solid transparent; border-radius: 2px; cursor: pointer;
+  }
+  .haupt-nav button:hover { background: var(--see); }
+  .haupt-nav button[aria-current] { color: var(--laterne); border-color: var(--laterne); }
+  .haupt-nav button.zu { color: var(--eis-gedaempft); }
+  .haupt-nav button:not(.zu) .schloss { display: none; }
+  .haupt-nav form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-left: auto; padding-left: 40px; }
+  .haupt-nav input {
+    width: 150px; height: 36px; box-sizing: border-box; padding: 0 10px;
+    font: inherit; font-size: 1rem; color: var(--eis); background: var(--see); border: 1px solid var(--glas-rand); border-radius: 2px;
+  }
+  .haupt-nav form button { border-color: var(--glas-rand); }
+  .haupt-nav button:focus-visible, .haupt-nav input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .nav-fehler { color: #ffb4b4; }
+  .seite { flex: 1; min-height: 0; color: var(--tinte); overflow-y: auto; overscroll-behavior: contain; }
+  .seite .szene { max-width: 1060px; margin: 0 auto; box-sizing: border-box; }
+  .seite .szene-blatt + .szene-blatt { margin-top: 18px; }
+  .buch-inhalt ul { margin: 0; padding: 0; list-style: none; line-height: 2; }
+  .buch-inhalt a { color: var(--rotbraun); }
+
   .kopf {
     display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 6px 24px;
     width: 100%;
@@ -344,14 +372,11 @@
     resize: vertical;
   }
   .raetsel-form input:focus, .raetsel-form textarea:focus { outline: 2px solid var(--rotbraun); outline-offset: 1px; }
-  .raetsel-zeile { display: flex; gap: 8px; }
-  .raetsel-zeile input { flex: 1; min-width: 0; }
   .knopf {
     justify-self: start; margin-top: 8px; padding: 10px 18px;
     font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
     color: var(--papier); background: var(--leder); border: 0; border-radius: 2px; cursor: pointer;
   }
-  .raetsel-zeile .knopf { margin-top: 0; }
   .knopf:hover { background: var(--rotbraun); }
   .knopf:focus-visible { outline: 2px solid var(--rotbraun); outline-offset: 2px; }
   .knopf:disabled { opacity: 0.6; cursor: wait; }
@@ -391,6 +416,9 @@
   @media (max-width: 560px) {
     body.mit-vorschau .buehne { padding-bottom: calc(clamp(12px, 3vh, 28px) + 84px); }
     .position { text-align: left; }
+    .haupt-nav button { padding: 0 9px; }
+    .haupt-nav form { width: 100%; margin: 6px 0 0; padding: 0; }
+    .haupt-nav input { flex: 1; min-width: 0; }
     .vorschau-leiste label:not(.vorschau-papier) { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -405,6 +433,16 @@
 <canvas id="welt" aria-hidden="true"></canvas>
 
 <main class="buehne">
+  <nav class="haupt-nav" id="haupt-nav" aria-label="Seiten" hidden>
+    <button type="button" data-seite="kalender">Kalender</button>
+    <button type="button" data-seite="aufloesung">Auflösung<svg class="schloss" width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M2.5 6V4a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="0.5" y="5.6" width="10" height="7" rx="1.2" fill="currentColor"/></svg></button>
+    <button type="button" data-seite="buch">Ganzes Buch<svg class="schloss" width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M2.5 6V4a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="0.5" y="5.6" width="10" height="7" rx="1.2" fill="currentColor"/></svg></button>
+    <form novalidate>
+      <span class="nav-fehler" role="alert" hidden>Stimmt nicht.</span>
+      <input type="text" placeholder="Passwort" aria-label="Passwort" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="submit">Öffnen</button>
+    </form>
+  </nav>
   <header class="kopf">
     <div>
       <h1 id="schiffsname">S.S. Albatros</h1>
@@ -414,6 +452,7 @@
   <div class="raster-rahmen">
     <div class="raster" id="raster" role="list" aria-label="Adventskalender"></div>
   </div>
+  <div class="seite" id="seite" tabindex="-1" hidden></div>
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -459,6 +498,7 @@
     // window.welt ist vor dem Start der 3D-Szene das <canvas id="welt"> selbst
     if (!window.welt || typeof window.welt.ausschnitt !== "function") return;
     const f = b.querySelector(".form").getBoundingClientRect();
+    if (!f.width) return; // Kalender gerade ausgeblendet
     const c = window.welt.ausschnitt({ left: f.left, top: f.top, width: f.width, height: f.height });
     if (!c) return;
     c.className = "abbild";
@@ -523,6 +563,8 @@
   window.addEventListener("kalender:aenderung", aktualisieren);
   window.addEventListener("welt:bereit", aktualisieren);
   if (K.cfg.vorschau) { document.body.classList.add("mit-vorschau"); K.vorschauLeiste({ papier: true }); }
+  K.navigation(document.getElementById("haupt-nav"), document.getElementById("seite"),
+    [document.querySelector(".kopf"), document.querySelector(".raster-rahmen")], aktualisieren);
   aktualisieren();
 })();
 
