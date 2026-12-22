@@ -35,7 +35,7 @@ window.KALENDER = {
   tag24: {
     // Optional: Adresse eines Formulardienstes (z. B. https://formspree.io/f/xxxx).
     // Leer lassen = die Antwort wird nur im Browser gespeichert.
-    formularAdresse: "",
+    formularAdresse: "https://formspree.io/f/xvkrvkea",
 
     // SHA-256-Hash des Passworts für die Navigationsleiste (öffnet Auflösung und Buch).
     // Aktuell: "polarstern" (Groß-/Kleinschreibung egal).
