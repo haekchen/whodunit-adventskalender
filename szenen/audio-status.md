@@ -24,7 +24,7 @@ When a door's text changes after it was recorded, the change goes here until the
 | 17 | Sabrina | ✅ | Up to date (new recording 21 Dec) |
 | 18 | Henry | ✅ | Up to date (new recording 21 Dec) |
 | 19 | Lisa | ✅ | Up to date (recorded 21 Dec) |
-| 20 | Frank | ✅ | Up to date (recorded 21 Dec) |
+| 20 | Frank | ✅ | ⚠ **Outdated** (22 Dec) |
 | 21 | Julia | ✅ | Up to date (recorded 21 Dec) |
 | 22 | Lisa | ✅ | Up to date (recorded 21 Dec) |
 | 23 | Martin | ✅ | Up to date (recorded 21 Dec) |
@@ -69,3 +69,7 @@ Please check whether your recording already has these. If it does, mark door 1 �
 - *"The coin stopped again. This time it stayed stopped."* → *"The coin stopped. This time it stayed stopped."*
 - *"He wrote something short. Then he pushed his glasses up, and his hand stayed by his face a moment, as if he'd forgotten it there. The crew mess…"* → *"He wrote something short. The crew mess…"*
 - *"The knife went on. Thin slices, all the same."* → *"The knife went on."*
+
+### Door 20 (Frank): 22 Dec, handkerchief added
+
+- *"Henry stood up when I came out."* → *"Henry was on the bench, wiping his glasses with a handkerchief. A good one. He put it away and stood up when I came out."*

@@ -2970,7 +2970,7 @@ I locked it.
 
 ---
 
-Henry stood up when I came out. I told him he could go down to the infirmary, and that I'd send for him at noon. He nodded and went. I stood in the passage until I couldn't hear him any more.
+Henry was on the bench, wiping his glasses with a handkerchief. A good one. He put it away and stood up when I came out. I told him he could go down to the infirmary, and that I'd send for him at noon. He nodded and went. I stood in the passage until I couldn't hear him any more.
 
 I'd kept that boy at my elbow for three days. The crew mess, the bridge, the chart room, the chessboard. Not for his company, though I like his company.
 
